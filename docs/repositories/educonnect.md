@@ -1,90 +1,80 @@
-# EduConnect
+# EduConnect — Source-backed Project Audit
 
-## Role
+## Identity
+- Repository: https://github.com/AliShah1029384756/EduConnect
+- Case study: https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html
+- Browser preview: https://alishah1029384756.github.io/AliShah1029384756/demos/educonnect/ — standalone sample-data demo, not connected to backend/auth/email.
+- Category: Education Technology / Student Support Platform.
+- Canonical role: Earlier student-support product, distinct from EduCore, FAST-NUCES Resources, SchoolIEP, Spanish Seekho and AutiSmart.
+- Attribution: README identifies maintainer; exact solo/team contribution needs confirmation before formal claims.
 
-Earlier education-support full-stack project and an important predecessor in the user's education-domain product work.
+## Purpose and features
+Prototype combining forum discussion, counseling requests, learning resources/bookmarks, profile management, progress tracking and admin tools. Source includes signup/signin, bcryptjs/JWT, role checks, forum CRUD subset, counseling booking/status management, resource filtering/bookmarks, profile update/image upload, tracker entries/summary, admin user/session endpoints, static frontend and GET /health.
 
-## Purpose
+## Source inspected
+app.js, package.json/package-lock.json, .env.example, .gitignore, config/multer.js, all eight controllers, auth/error middleware, all eight route modules, utils/store.js, utils/errorResponse.js, public HTML pages and JavaScript feature modules.
 
-EduConnect was designed to unify student discussion, counseling, learning resources, profiles, and progress context in one role-aware platform.
+## Critical architecture correction
+app.js conditionally calls mongoose.connect(MONGODB_URI), but controllers import db from utils/store.js, which exports in-memory arrays/maps. No Mongoose models or feature-level database queries were found. Feature data is therefore **not persisted in MongoDB**; users, posts, sessions, bookmarks and tracker entries reset on process restart. Multiple instances do not share state. Store seeds one admin and one forum post; hard-coded admin credentials exist in source.
 
-## Core Features
+## Technology inventory
+| Layer | Evidence |
+|---|---|
+| Runtime/language | Node.js / JavaScript CommonJS; version not pinned |
+| Server | Express ^4.21.2 |
+| ODM/connection | Mongoose ^7.8.7; connection attempt only, no model-backed feature persistence |
+| Password hashing | bcryptjs ^2.4.3 |
+| JWT | jsonwebtoken ^9.0.0 |
+| Async wrapper | express-async-handler ^1.2.0 |
+| Environment | dotenv ^16.5.0 |
+| Security | helmet ^8.1.0; express-rate-limit ^7.5.0; express-mongo-sanitize ^2.2.0; xss-clean ^0.1.4; hpp ^0.2.3 |
+| Other middleware | cors ^2.8.5; cookie-parser ^1.4.7 |
+| Upload | multer ^1.4.5-lts.2 |
+| Email | nodemailer ^6.9.1 declared; no transporter/send call |
+| Frontend | HTML, CSS, vanilla JS, Bootstrap 5.3.0 CDN |
+| Dev tool | nodemon ^3.1.10 |
+| Storage | In-memory arrays/maps; uploads to public/uploads |
+| Tests | No suite; npm test is a placeholder failure |
+| Hosting | GitHub Pages sample preview only; backend deployment unverified |
+| IDE/editor | Unknown — verify |
 
-- Authentication/access control
-- Forum/community threads
-- Counseling requests
-- Resource discovery/bookmarking
-- Progress tracking/analytics
-- Profile management
-- Admin monitoring
+## API areas
+Auth: signup/signin/forgot-password/reset-password/check-token. Forum: list/create/delete. Counseling: list/book/update/delete. Profile: read/update/upload. Resources: search/bookmarks. Tracker: read/add/summary. Admin: dashboard/users/role changes/delete/sessions. Mail: confirmation/reset placeholders. Health: /health.
 
-## Technology
+## Security and implementation findings
+- JWT expires after 8 hours; controller and middleware fall back to literal dev-secret if JWT_SECRET is absent.
+- Public signup permits self-selection of counselor role without approval.
+- Seed admin credentials are hard-coded in utils/store.js.
+- Frontend stores JWT in localStorage.
+- cors() has no explicit origin allowlist.
+- Admin UI offers role value user; backend only accepts student/counselor/admin.
+- Counselors can update all counseling requests; privacy boundary needs review.
+- Multer limit is 5 MB but no MIME/content allowlist; uploads are publicly served.
+- Some frontend renderers use innerHTML; output encoding needs systematic review.
+- Error handler may include stack traces outside production mode.
 
-- Node.js
-- Express.js
-- MongoDB/Mongoose
-- HTML/CSS/JavaScript frontend
-- JWT/bcrypt authentication
-- Security middleware including Helmet/rate limiting and request sanitization
-- Nodemailer/multer utilities
+## Email/reset reality
+Nodemailer is declared but no transporter/send operation exists. Mail controllers return placeholders. Forgot-password creates a process-local reset token but neither returns nor emails it; UI claims a link was sent. Tokens disappear on restart and expire after 30 minutes. End-to-end reset/email confirmation is not implemented.
 
-## Architecture
+## Provisional evaluation
+- Domain relevance: strong EdTech/student-support concept.
+- Feature breadth: moderate; multiple workflows represented in source.
+- Architecture: modular routes/controllers/middleware is a positive foundation.
+- Technical depth: beginner-to-intermediate full-stack prototype.
+- Persistence maturity: low; feature data remains in memory.
+- Security maturity: not production-ready.
+- Testing maturity: low; no automated suite.
+- Portfolio suitability: supporting EdTech/backend case study, not a production-ready flagship claim.
+- Numeric ranking: unassigned pending runtime tests, attribution and evidence.
 
-Modular Express application using route boundaries, controllers, middleware, utilities, public frontend assets, and configuration/DB connectivity.
+## Improvement priority
+1. Replace utils/store.js with Mongoose schemas and persistent queries.
+2. Remove hard-coded admin credentials and JWT fallback; provision admin securely.
+3. Add counselor approval and audited role management.
+4. Complete secure password reset and real email delivery.
+5. Harden uploads, CORS, validation, authorization and output encoding.
+6. Add automated tests and CI.
+7. Run API, restart-persistence, security, accessibility and mobile checks.
 
-## Relationship to Later Projects
-
-EduConnect is an **earlier education-support project**, not the same product as EduCore, SchoolIEP, or AutiSmart.
-
-It is useful as evidence of the evolution of the user's thinking around education workflows:
-
-`EduConnect → education-support workflows → SchoolIEP / broader learning products`
-
-The final profile should avoid implying that these projects are one codebase unless that is actually true.
-
-## Audit
-
-README was already professional and no obvious TODO marker was found. The repository should be treated as a historical/standalone project unless a future audit identifies a concrete improvement worth making.
-
-## Portfolio relevance (qualitative context only — not a formal score)
-
-Useful as an earlier education-focused full-stack project that shows product evolution; this is not a formal ranking.
-
-## Status
-
-**AUDITED / DOCUMENTED**
-
-
-## Taxonomy and ecosystem relationships
-
-- **Primary category:** Education, Learning Hubs & Resources.
-- **Secondary tags:** EdTech, student support, counseling workflow, community forum, full-stack application, role-aware access.
-- **Canonical repository:** https://github.com/AliShah1029384756/EduConnect
-- **Portfolio case study:** https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html
-- **Browser preview:** https://alishah1029384756.github.io/AliShah1029384756/demos/educonnect/ — standalone sample-data preview; README explicitly says authentication, email and backend are not connected.
-- **Canonical role:** Earlier full-stack student-support platform. Keep separate from EduCore resource discovery, Spanish Seekho language learning, SchoolIEP and the AutiSmart team FYP.
-- **Source evidence:** Current README describes Express route/controller/middleware architecture, MongoDB/Mongoose, JWT/bcrypt, security middleware, forum, counseling requests, resource bookmarks, progress and admin monitoring.
-- **Important implementation boundary:** `package.json` has a placeholder test script that exits with an error. No automated test suite or production backend deployment is established by this inspection.
-- **Formal ranking:** Not assigned under the central ranking framework; prior qualitative positioning is not a verified score.
-- **Remaining checks:** Inspect route/controller behavior, authorization boundaries, validation, security middleware, database setup, environment configuration, tests and runtime deployment. Treat counseling as coordination/support workflow, not clinical advice or diagnosis.
-
-## Detailed technology and tooling inventory
-
-| Category | Verified item | Role / evidence | Version |
-|---|---|---|---|
-| Backend runtime | Node.js | Server runtime; README and backend project structure | Exact version Unknown — verify |
-| Backend framework | Express.js | Route/controller/middleware application structure | Exact version Unknown — verify |
-| Database | MongoDB | Persistent application data store | Server version/configuration Unknown — verify |
-| ODM | Mongoose | MongoDB model/schema integration | Exact version Unknown — verify |
-| Frontend | HTML, CSS, JavaScript | Public frontend assets | No framework confirmed in current record |
-| Authentication | JSON Web Tokens (JWT) | Token-based authentication mechanism described by README/source summary | Package/version and exact flow require code review |
-| Password security | bcrypt | Password hashing dependency/use described by README/source summary | Exact version and call sites require code review |
-| Security middleware | Helmet, rate limiting, request sanitization utilities | HTTP security headers and request protection; exact packages/configuration need source verification | Unknown — verify |
-| Email utility | Nodemailer | Email utility integration described in project documentation | Provider/configuration and actual delivery tests Unknown — verify |
-| File upload utility | Multer | File upload handling utility described in project documentation | Storage destination and validation Unknown — verify |
-| Developer platform | GitHub | Source repository | Not applicable |
-| Demo hosting | GitHub Pages | Static sample-data preview only; not the connected backend/auth/email application | Not applicable |
-| Test tooling | Placeholder test script exits with an error | package.json evidence noted in project audit; no automated test suite established | — |
-| IDE/editor and local developer tools | Unknown — verify | No specific IDE or local debugging tool established | — |
-
-**Tooling boundary:** The GitHub Pages preview is a separate sample-data presentation and does not prove the original Node/Express/MongoDB backend is deployed. Package versions, exact middleware names/configuration, environment setup, database schema, API route coverage and actual email/upload behavior require further source inspection.
+## Verification
+Source inspection completed for app bootstrap, manifest, controllers, routes, middleware, store, upload config and key frontend scripts/pages. README expanded. Application source unchanged. Runtime/tests/security/mobile QA not performed. Backend deployment not established.
