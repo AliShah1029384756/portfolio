@@ -307,3 +307,14 @@ The following child games now have individual source-backed records. Arcade Lab 
 | Neon Maze | [Source audit](repositories/arcade-lab-neon-maze.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/neon-maze/README.md) |
 
 **Current child audit coverage:** 19 of 28 complete; 9 remain. Bubble Blast's prior source audit was already present; this batch completed its missing child README. Air Hockey and Brick Breaker were confirmed already documented and were not counted twice. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and central indexes changed; game source and mechanics remain untouched.
+
+
+### Arcade Lab — Child Game Audit Batch 07 (23 Dec 2026)
+
+| Child game | Individual source audit | Game README |
+|---|---|---|
+| Memory Match | [Source audit](repositories/arcade-lab-memory-match.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/memory-match/README.md) |
+| Pixel Jumper | [Source audit](repositories/arcade-lab-pixel-jumper.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/pixel-jumper/README.md) |
+| Reflex Race | [Source audit](repositories/arcade-lab-reflex-race.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/reflex-race/README.md) |
+
+**Current child audit coverage:** 22 of 28 complete; 6 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and central indexes changed; game source and mechanics remain untouched.
