@@ -128,3 +128,14 @@ These are source-level technology associations only. They do not establish brows
 | Sling Puck | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, mouse/touch events, ResizeObserver, Web Audio API | Local/CPU elastic-launch puck game with collision handling and responsive canvas; no backend/persistent scores found. |
 
 These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
+
+
+## Arcade Lab — Child-game technology evidence, batch 05 (23 Dec 2026)
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| 2048 | HTML, CSS, vanilla JavaScript, DOM grid, Pointer Events, localStorage, Web Audio API | 4×4 number-merging puzzle with keyboard/swipe input, undo and locally persisted best score; no backend identified. |
+| Bounce Quest | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, keyboard events, localStorage, Web Audio API | Three-level platform game with touch controls, gravity/platform collision, hazard respawn and local best-time persistence; visibility pause implemented. |
+| Fruit Frenzy | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, ResizeObserver, localStorage, Web Audio API, optional Vibration API | Four-mode swipe arcade game with combo scoring, bombs, special fruit and per-mode local best scores; no backend identified. |
+
+These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
