@@ -19,3 +19,14 @@ Feature it below the strongest healthcare, education, systems, and platform proj
 ## Status
 
 **DONE / SUPPORTING PROJECT**
+
+
+## Taxonomy and archive relationship
+
+- **Primary category:** University & Coursework.
+- **Secondary tags:** Full-stack web, e-commerce coursework, frontend/backend integration, database workflows.
+- **Standalone repository:** https://github.com/AliShah1029384756/ecommerce-website
+- **Academic archive:** https://github.com/AliShah1029384756/university-course-projects/tree/main/ECommerce%20Website
+- **Canonical role:** Standalone repository is the primary technical showcase; the academic collection is a reference/archive copy.
+- **Formal ranking:** Not assigned under the central ranking framework. Prior qualitative curation notes are not verified scores.
+- **Remaining checks:** Reconcile current repository source with archive snapshot, validate core shopping/checkout workflows, identify any simulated or disabled integrations and confirm coursework attribution.
