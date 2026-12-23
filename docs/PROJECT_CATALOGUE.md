@@ -112,7 +112,7 @@ These items were identified from active repositories, live URLs and recent proje
 | Deliverable | Source / live destination | Purpose | Documentation action |
 |---|---|---|---|
 | Arcade Lab | [Repository](https://github.com/AliShah1029384756/Arcade-Lab) · [Live site](https://alishah1029384756.github.io/Arcade-Lab/) | Parent platform; 28 standalone browser game folders across arcade, strategy and sports | [Parent audit](./repositories/arcade-lab.md); child game records to follow |
-| Individual Arcade Lab games | `games/<slug>/` within Arcade Lab repository | Distinct game mechanics, rules, controls and play experiences | Create child records for substantial games; group minor exercises with links |
+| Individual Arcade Lab games | `games/<slug>/` within Arcade Lab repository | 28 distinct game folders with separate mechanics, rules, controls and play experiences | [Bubble Blast child audit](./repositories/arcade-lab-bubble-blast.md); 27 other child audits pending |
 
 ### Education and learning products
 
