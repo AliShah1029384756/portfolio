@@ -1,0 +1,235 @@
+# GitHub Professionalization & Remediation Register
+
+> **Version:** 1.0 — 23 December 2026  
+> **Purpose:** Single source of truth for every known cleanup, correction, duplicate, removal candidate, security concern, documentation gap, quality check and repository-standardization task before the owner's GitHub account is considered professionally ready.  
+> **Execution rule:** This is an audit/remediation plan, not authorization to delete repositories, rewrite history, remove assets, rotate production credentials, or change project code without reviewing the item and its impact first.
+
+## 1. Mission and completion standard
+
+The goal is to professionalize the GitHub account without destroying useful history, breaking live websites, erasing student/team attribution, or making unsupported claims.
+
+A repository is **Professionalized** only when its identity, ownership, purpose, README, description/topics, source tree, setup, tests/CI, security, license, deployment, evidence and archive relationships have been checked. A commit alone does not prove that a live deployment or runtime works.
+
+### Remediation statuses
+
+- **Confirmed — action required:** A specific inconsistency, risk or defect is evidenced in repository files or previous project QA.
+- **Candidate — verify before action:** Likely cleanup target, but deleting/renaming/merging requires checking usage, history, ownership or stakeholder approval.
+- **QA required:** No defect is asserted; behavior or quality has not yet been independently tested.
+- **Keep / protect:** Do not remove or merge. Preserve as a distinct deliverable or important evidence.
+- **External / student-owned:** Document attribution and links only; do not alter another person's repository without explicit authorization.
+
+### Priorities
+
+- **P0 — Security / privacy / data loss:** Address before public promotion or further use.
+- **P1 — Public correctness / broken user journey:** Fix before calling a live product professionally ready.
+- **P2 — Repository hygiene / maintainability:** Improve after P0/P1.
+- **P3 — Polish / optional enhancements:** Nice-to-have, not a release blocker.
+
+---
+
+## 2. Confirmed findings and remediation tickets
+
+### P0 — Security, privacy and attribution
+
+| ID | Repository / area | Finding | Required action | Status |
+|---|---|---|---|---|
+| SEC-01 | `university-course-projects/ECommerce Database` | Archived C# forms contain hard-coded Oracle connection details; a Seller login handler does not verify the entered password. | Treat any exposed credential as compromised: identify whether it is live, rotate/revoke it, remove secrets from current source, use local environment/configuration, parameterize SQL, repair authentication, and decide whether Git-history scrubbing is necessary. Do not publish the credential itself. | Confirmed — P0 |
+| SEC-02 | `university-course-projects/Retail Management System` | Multiple forms contain hard-coded Oracle connection details; Admin login is hard-coded and Seller login checks seller name without validating password. | Rotate/revoke exposed credentials; remove hard-coded secrets; repair authentication and parameter binding; test using a disposable database. | Confirmed — P0 |
+| SEC-03 | `university-course-projects/Inventory Management System` | README documents a fixed default administrator credential. | Remove or replace the fixed credential before any real use; label the project as coursework, not production authentication. | Confirmed — P0 |
+| SEC-04 | `CareBridge` (student-owned) | README warns that the demo admin page is unprotected and must not be publicly deployed as-is. | Keep local/demo-only until authentication, authorization, CSRF, HTTPS, privacy, audit and backup controls are reviewed. Preserve student ownership. | Confirmed — P0 / External |
+| SEC-05 | `AutiSmart-Self-Test-` and `Fyp-Autismart` | Child-related profiles, images, assessments and communication imply sensitive-data risks; security/privacy/runtime evidence is incomplete. | Review authz, storage rules, image handling, logs, retention, secrets, consent and data deletion. Never use real child data in public demos. Keep personal experiment and team FYP separate. | Confirmed risk — P0 |
+| SEC-06 | `syed-muhammad-ali-naqvi` README | Public README currently lists FYP-I A+ and FYP-II A- grades. The owner's public-profile rule excludes grades/transcript details. | Remove grade references from public README and any public metadata/assets where repeated; preserve project/team attribution. | Confirmed — P0 |
+| SEC-07 | `Arcade-Lab/games/bubble-blast` | README says this game is adapted from a third-party MIT-licensed project. | Preserve upstream attribution and the exact license/notice; verify the license file is present in the game folder and add a clear third-party notices index. Do not imply original authorship of upstream code. | QA required — P0 |
+| SEC-08 | All repositories | Secret exposure, real user data, private academic records and credentials have not been exhaustively scanned across every branch/history. | Run a repository-wide current-file and Git-history secret scan before the account is declared clean. Review `.env`, tokens, keys, database dumps, logs, uploads and personal data. | QA required — P0 |
+
+### P1 — Public correctness, broken journeys and content integrity
+
+| ID | Repository / area | Finding | Required action | Status |
+|---|---|---|---|---|
+| PUB-01 | `taco-de-paris-website/website-02` | Recent QA found cart labels remaining in Spanish while English mode is selected. | Complete localization for cart, checkout, validation, empty states, totals and order confirmation in Spanish, English and French; test language switching without losing cart state. | Confirmed — P1 |
+| PUB-02 | `bithat-boys-school-website` | README and `MISSING_INFO.md` still show `bithat.info@gmail.com`; the owner later supplied `info.bithatschool@gmail.com` as the corrected address. | Reconcile with school-approved contact details, then update README, website, structured data and contact links consistently. Do not publish until approval is reconfirmed. | Confirmed inconsistency — P1 |
+| PUB-03 | `Arcade-Lab` | Owner reports that the WhatsApp link-share preview image stopped appearing after it had previously been configured. | Audit `og:image`, Twitter metadata, absolute image URL, image availability, social-preview workflow and cached preview behavior; verify with external preview tools after deployment. | Confirmed reported issue — P1 |
+| PUB-04 | `Arcade-Lab/README.md` | The `games/fruit-frenzy/` folder exists, but Fruit Frenzy is absent from the current README's playable-game index. | Inspect actual game entry point and release readiness; then either list it accurately or mark it as hidden/in-development. | Confirmed index mismatch — P1 |
+| PUB-05 | `Arcade-Lab/GAME-ROADMAP.md` | Roadmap contains stale/duplicated concepts (Bounce-style Adventure, Space Impact-style Shooter, repeated Pixel Jumper and Neon Maze) after corresponding games already exist. It also retains Pool and Chess ideas the owner has said are not wanted. | Remove duplicate planned entries; remove rejected future ideas from the active roadmap; keep only genuinely distinct, owner-approved candidates. Do not delete any existing game. | Confirmed roadmap cleanup — P1 |
+| PUB-06 | `Arcade-Lab` | Roadmap marks many games as browser-QA pending; README presents the collection as polished/playable. | Reconcile per-game release status. Add only games that pass real desktop/mobile rules, controls, restart, scoring, safe-area and no-stuck-state checks to the “ready” list. | Confirmed status gap — P1 |
+| PUB-07 | `taco-de-paris-website/website-02` | A mobile navigation issue was reported in a previous QA conversation; current fix status needs live verification. | Re-test menu visibility, open/close, focus, overlay, scroll lock and touch behavior on narrow Android screens; do not assume an earlier source fix proves live deployment. | QA required — P1 |
+| PUB-08 | `university-course-projects` | Repository description surfaced by GitHub says “17+” projects, while the current README badge and folder index contain 16 project folders. | Update repository description to the verified count or use count-neutral wording. Keep the README index and archive count synchronized. | Confirmed metadata mismatch — P1 |
+| PUB-09 | `Spanish-Seekho` | `AGENTS.md` defines an approved 168-module target (28 per level), while earlier portfolio documentation used a 183-page figure. README describes only the current A1/A2/B1 starter pathways. | Recount actual lesson routes/pages and distinguish implemented lessons, planned 168-module target, helper pages and non-lesson pages. Never advertise the target as complete or as official CEFR accreditation. | Confirmed count/claim reconciliation — P1 |
+| PUB-10 | `syed-muhammad-ali-naqvi` vs `ali-3d-profile` | Two repositories appear to serve overlapping personal 3D-profile purposes; current canonical source and legacy status have not been formally resolved. | Compare histories, deployment URLs, current source and unique work. Choose one active canonical project; label the other as legacy/archive or merge only after a safe migration plan. Do not delete either yet. | Candidate — P1 |
+| PUB-11 | `university-course-projects` | `Snake Game/snake.asm` header credits Lukasz (Cepa) Cepowski (2004); ownership/permission and reason for inclusion are not established. | Preserve attribution; verify license/permission and academic relevance. If unnecessary or unauthorized, remove from public archive only after confirming it is not required coursework evidence. | Candidate — P1 |
+| PUB-12 | `Computer Networks/CN_proj` and `chess-game` | Two similarly named multiplayer chess implementations exist. They are distinct codebases; the standalone `chess-game` repo duplicates the archive's `Chess Game/` folder, while `CN_proj` is a separate implementation. | Keep two canonical project identities: one for `chess-game` + its archive copy, and one for CN_proj. Do not count the duplicate archive copy as a third project. | Confirmed relationship — Keep / protect |
+
+### P2 — Duplicate records, repository hygiene and documentation
+
+| ID | Repository / area | Finding | Required action | Status |
+|---|---|---|---|---|
+| DOC-01 | This archive: `docs/repositories/ClinicOS.md` and `clinicOS.md` | Two records exist with case-only filename differences and conflicting detail/status. This can cause Windows/macOS checkout collisions and ambiguous links. | Merge the richer source-backed record into one lowercase kebab-case canonical file (proposed `clinicos.md`); update all links/catalogue/tracker; verify; then remove the redundant record. | Confirmed duplicate — P2 |
+| DOC-02 | This archive: `docs/repositories/schoolIEP.md` and `schooliep.md` | Two records exist with case-only filename differences and conflicting completeness/status. | Merge into one lowercase kebab-case canonical file (proposed `school-iep.md`); update all links/catalogue/tracker; verify; then remove the redundant record. | Confirmed duplicate — P2 |
+| DOC-03 | `docs/REPOSITORY_TRACKER.md` | Header/table still describes an older 31-repository snapshot, while current connected GitHub inventory search surfaced 40 repositories. | Replace the stale “current 31” claim with a dated inventory snapshot and maintain current owner-owned vs external/student-owned distinctions. | Confirmed stale inventory — P2 |
+| DOC-04 | `docs/PROJECT_CATALOGUE.md` | Original 46-entry portfolio registry is still a reconciliation source, not a complete final inventory; some older entries may be duplicate, collection or subproject entries. | Continue project-by-project reconciliation; maintain one canonical record per distinct deliverable, not per folder or repository. | In progress — P2 |
+| REPO-01 | `bank-testing` | Root listing includes a 56,874,568-byte MP4, plus `.idea` and `target` directories even though `.gitignore` lists IDE/build exclusions. | Inspect whether the video is essential test evidence and whether IDE/build output is tracked. Move video to a release/external evidence location or Git LFS if justified; remove generated build/IDE files from tracking after preserving source evidence. | Confirmed hygiene candidate — P2 |
+| REPO-02 | `auth-app` | `.gitignore` currently ignores only `node_modules/` and `mochawesome-report/`; no standard environment, logs, coverage, OS/IDE exclusions are present. | Inspect source for secrets and add appropriate ignore patterns (including safe `.env.example` exception) only after checking actual config files. | Confirmed gap — P2 |
+| REPO-03 | `TEST-PR1` | Repository currently contains only a 39-byte README according to the root listing. | Confirm whether this is a temporary test repository. If no meaningful code/history/dependency exists, archive or delete after owner approval; otherwise rename and document its actual purpose. | Candidate — P2 |
+| REPO-04 | `student-learning-agent` | Repository has no visible LICENSE in root listing, while the related `personal-ai-agent` includes MIT. | Decide and add an explicit license only after confirming ownership and third-party dependency/code terms. | QA required — P2 |
+| REPO-05 | `Arcade-Lab` | No root LICENSE appeared in the inspected root listing; at least one game contains adapted MIT-licensed material. | Decide whether to license original project code, preserve third-party notices separately, and document mixed-license boundaries. Never apply one blanket license over third-party assets without checking their terms. | QA required — P2 |
+| REPO-06 | Main portfolio repository `AliShah1029384756` | Two workflows named `fix-navigation.yml` and `recover-live-css.yml` exist; their current purpose and whether they remain safe/needed have not been revalidated. | Inspect triggers, permissions, write scopes, hard-coded paths and current relevance. Disable/remove obsolete workflows only after verifying they are not part of current recovery/deployment. | QA required — P2 |
+| REPO-07 | Repository metadata across account | Older descriptions, topics, homepages, licenses and status labels may not match current project state. | Standardize repository descriptions/topics/homepage URLs, default branch, visibility, license and archive status after per-repo verification. | Audit required — P2 |
+| REPO-08 | All active repositories | No complete account-wide proof yet of consistent README sections, setup instructions, screenshots, tests, CI, issue/PR templates, release notes or security policy. | Apply the repository-type checklist in Section 4; do not force identical templates onto static sites, coursework archives, AI prototypes and libraries. | Audit required — P2 |
+
+---
+
+## 3. Duplicate, merge, archive and removal decisions
+
+| Item | Correct treatment | Do not do |
+|---|---|---|
+| ClinicOS archive records | Merge into one canonical record; remove case-only duplicate after references are updated. | Do not merge ClinicOS source code with AutiSmart. |
+| SchoolIEP archive records | Merge into one canonical record; remove case-only duplicate after references are updated. | Do not merge SchoolIEP source code with EduConnect or AutiSmart. |
+| `chess-game` repository + `university-course-projects/Chess Game/` | One project, two storage locations; retain archive evidence and identify canonical source. | Do not count or document them as two separate implementations. |
+| `university-course-projects/Computer Networks/CN_proj/` | Separate networked chess implementation and separate coursework record. | Do not merge it with `chess-game`. |
+| TACO DE PARIS Website 01 + Website 02 | Two distinct website deliverables in one repository; keep separate folders, plans, records and deployment checks. | Do not overwrite Website 01 while polishing Website 02. |
+| `syed-muhammad-ali-naqvi` + `ali-3d-profile` | Potential legacy/current overlap; compare before choosing canonical repo. | Do not delete either until the active source/deployment is proven. |
+| `TEST-PR1` | Archive/delete only after owner confirms it has no purpose/history to preserve. | Do not delete merely because it looks small. |
+| Third-party Snake source | Preserve attribution and license; remove only if inclusion is unnecessary or permission is inadequate. | Never present as original user work. |
+| Student-owned repositories | Keep student ownership and mentorship relationship explicit. | Do not modify or claim ownership of another student's repository without permission. |
+
+---
+
+## 4. Professional repository baseline
+
+Apply the checks appropriate to each repository type.
+
+### Identity and presentation
+- [ ] Clear repository name, description and purpose.
+- [ ] Correct owner/contributor/student/team/client attribution.
+- [ ] Topics reflect actual technologies and domain; no keyword stuffing.
+- [ ] Homepage points to the correct live site/demo, if one exists.
+- [ ] README begins with a concise product summary and status.
+- [ ] Screenshots/GIFs are current, optimized and genuinely from the project.
+- [ ] Feature list matches current code; no planned feature presented as shipped.
+- [ ] Setup, prerequisites, configuration, run, build and test instructions work.
+- [ ] Known limitations and demo-vs-original boundaries are explicit.
+- [ ] License and third-party attributions are correct.
+
+### Code and repository hygiene
+- [ ] No secrets, tokens, credentials, private data, database dumps or logs.
+- [ ] Correct `.gitignore` for language/framework, OS, IDE, build outputs and local env.
+- [ ] No unnecessary generated bundles, build directories, IDE metadata or huge media blobs.
+- [ ] Stable folder naming and consistent lowercase/kebab-case paths where practical.
+- [ ] Remove dead/duplicate assets only after confirming references.
+- [ ] Lockfiles and dependency manifests are consistent.
+- [ ] No unused dependencies, dead workflows or placeholder scripts left unexplained.
+- [ ] No broken internal/external links in README or documentation.
+
+### Engineering quality
+- [ ] Build/typecheck/lint/test commands are real and documented.
+- [ ] CI validates the actual project; no misleading green badge.
+- [ ] Input validation, error states and edge cases checked.
+- [ ] Security/authentication/authorization reviewed where relevant.
+- [ ] Accessibility, keyboard use, reduced motion and responsive behavior tested.
+- [ ] Performance and large assets reviewed.
+- [ ] Browser compatibility and deployment path verified.
+- [ ] Release status and known issues are honest.
+
+### GitHub operations
+- [ ] Default branch and branch naming are sensible.
+- [ ] GitHub Actions permissions are least-privilege.
+- [ ] Workflows run only on intended events and paths.
+- [ ] Dependabot/security alerts reviewed where supported.
+- [ ] Issue and pull-request templates added when collaboration is relevant.
+- [ ] CONTRIBUTING.md / CODE_OF_CONDUCT.md added only when the project accepts contributions.
+- [ ] SECURITY.md added for projects that need a vulnerability-reporting path.
+- [ ] Releases/tags used for meaningful shipped versions, not artificial activity.
+- [ ] Repository archived only when truly inactive and preserved intentionally.
+
+---
+
+## 5. Dated repository inventory snapshot
+
+Connected GitHub repository search surfaced the following **40 repositories** under the owner's account on 23 December 2026. This is a dated snapshot, not a claim that every repository has been fully audited or is currently active.
+
+| # | Repository | Initial professionalization focus |
+|---:|---|---|
+| 1 | `html-practice-project` | Beginner-project README, scope, code hygiene and whether to keep public |
+| 2 | `EduConnect` | Placeholder test script; backend/auth/security/runtime verification |
+| 3 | `AutiSmart-Self-Test-` | Sensitive-data security, model provenance, experiment status, separate from team FYP |
+| 4 | `portfolio` | This central knowledge/remediation archive; keep catalogue/tracker synchronized |
+| 5 | `todo-app` | README, screenshots, accessibility, storage behavior, license |
+| 6 | `calculator` | README, edge cases, keyboard/mobile, license |
+| 7 | `notes-app` | Persistence, export/privacy, accessibility, README |
+| 8 | `expense-tracker` | Local data privacy, validation, calculations, README |
+| 9 | `quiz-app` | Scoring/answer flow, accessibility, README |
+| 10 | `weather-app` | API key handling, error states, API availability, README |
+| 11 | `rest-api` | Validation, error handling, tests, API documentation, secrets |
+| 12 | `AliShah1029384756` | Main public portfolio: links, metadata, social preview, workflows, mobile QA |
+| 13 | `web-dev-learning-track` | Curriculum accuracy, broken links, content ownership, license |
+| 14 | `high-impact-student-projects` | Guide freshness, sources, duplicate content, contribution governance |
+| 15 | `university-course-projects` | 16-folder index, attribution, secrets, third-party code and project links |
+| 16 | `ClinicOS` | Security/runtime review; archive duplicate documentation record |
+| 17 | `SchoolIEP` | Security/runtime review; archive duplicate documentation record |
+| 18 | `fast-nuces-resources` | Link freshness, non-official status, mobile/accessibility |
+| 19 | `university-course-projects-hub` | Counts/links, mobile, accessibility, demo boundaries |
+| 20 | `web-dev-learning-hub` | Curriculum consistency, broken links, mobile/accessibility |
+| 21 | `high-impact-student-projects-hub` | Link integrity, count synchronization, mobile/accessibility |
+| 22 | `ecommerce-website` | Coursework attribution, checkout/database behavior, tests |
+| 23 | `chess-game` | Duplicate archive mapping, multiplayer/security/runtime |
+| 24 | `compiler-project` | Reproducible build, generated artifacts, samples/tests |
+| 25 | `p2p-communication-system` | Network/security claims, peer identity, transfer integrity |
+| 26 | `bus-schedule-optimizer` | Algorithm tests, assumptions, input/output examples |
+| 27 | `educore-open-learning-hub` | Resource-link freshness, count discrepancy, accessibility |
+| 28 | `bank-testing` | 56.8 MB video and tracked build/IDE artifacts review |
+| 29 | `auth-app` | Expand .gitignore, verify test suite and security setup |
+| 30 | `syed-muhammad-ali-naqvi` | Remove public grades; resolve overlap with current 3D profile repo |
+| 31 | `Fyp-Autismart` | Team attribution, sensitive-data/security review, reproducible setup |
+| 32 | `personal-ai-agent` | API key handling, tool permissions, tests, setup and safety boundaries |
+| 33 | `student-learning-agent` | License decision, API key handling, tests and overlap with personal AI agent |
+| 34 | `TEST-PR1` | Confirm purpose; archive/delete candidate |
+| 35 | `VisionSpeak` | Windows setup, model provenance, camera/voice runtime, privacy |
+| 36 | `Spanish-Seekho` | Curriculum count reconciliation, PWA/offline, RTL/TTS/accessibility |
+| 37 | `bithat-boys-school-website` | Correct approved contact email, school content approval, notices/SEO/mobile |
+| 38 | `Arcade-Lab` | Social preview, Fruit Frenzy index, roadmap cleanup, per-game QA, licenses |
+| 39 | `taco-de-paris-website` | Website 01 protection, Website 02 localization/mobile menu, content validation |
+| 40 | `ali-3d-profile` | Current 3D profile canonical source, mobile/WebGL/performance, social preview |
+
+**External deliverables not included in the 40 owner repositories:** the friend portfolio at `aaa234-design/aaa234-design` and student-owned repositories such as SmartAttend AI, CareBridge, BODY ATLAS, Facial Expression, WordWise and AI Smart IQ Analyzer. Keep their project records and attribution; treat source cleanup as external work requiring permission.
+
+---
+
+## 6. Execution plan — repository-by-repository
+
+1. **Safety first:** scan for exposed secrets and private data; address SEC-01 to SEC-08.
+2. **Public correctness:** resolve school contact, TACO Website 02 localization/mobile QA, Arcade social preview and roadmap/index mismatches, public grades, and stale project counts.
+3. **Archive cleanup:** merge case-only ClinicOS/SchoolIEP records; reconcile the 31-vs-40 tracker; resolve candidate 3D profile overlap; decide TEST-PR1 and third-party Snake inclusion.
+4. **Large/binary and hygiene:** bank-testing artifacts, auth-app ignore rules, licenses, dead files, broken links and generated outputs.
+5. **Repository standards:** improve one repository at a time with type-specific README, description/topics, setup, tests, CI, security, licensing and release evidence.
+6. **Verification:** run relevant builds/tests, inspect GitHub Actions, verify live deployments, test mobile journeys and record actual results.
+7. **Profile finish:** only after the repositories are stable, update GitHub profile README, pinned repositories, portfolio links and public project rankings.
+
+### Per-repository completion record
+
+For each repository, record:
+- Baseline commit and default branch.
+- Files inspected and issues found.
+- Approved changes and files changed.
+- Removed/archived items with reason and preservation path.
+- Build/test/CI results (only those actually run).
+- Live deployment verification, where applicable.
+- Remaining known limitations.
+- Final status: **Professionalized / Documented / Archived / External / Blocked**.
+
+## 7. Non-negotiable safeguards
+
+- Never delete a repository, branch, workflow, source file, media asset or history merely because it appears unused.
+- Never rewrite Git history until a secret-removal plan and backup are confirmed.
+- Never merge distinct project identities just because they share a topic or repository.
+- Never overwrite TACO Website 01 while changing Website 02.
+- Never mix the personal AutiSmart experiment with the final team FYP.
+- Never claim a browser simulation is the original backend application.
+- Never attribute student work to the mentor.
+- Never publish private grades, credentials, child data or unapproved institutional information.
+- Never call a repository “production-ready” without actual build/runtime/security evidence.
+
+## 8. Current audit coverage
+
+This first register combines source-backed repository inspection, existing project records and previously reported live-site QA. It is **not yet the final 40-repository source audit**. The inventory is complete only to the connected GitHub search snapshot; per-repository metadata, full file tree, branch history, secret scan, Actions, license and runtime checks still need to be performed.
+
+**Next execution batch:** P0 security/privacy and public-grade cleanup, then P1 live website defects. No destructive cleanup is approved by this document alone.
