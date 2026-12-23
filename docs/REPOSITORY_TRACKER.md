@@ -297,3 +297,30 @@ Evidence and attribution safeguards:
 - No rankings assigned; live/mobile QA, deployment path and stakeholder approval remain open.
 
 Next sequence: continue the client/friend/community inventory beyond these known deliverables, then move to the education and learning-hub parent records. Do not begin source-code redesigns as part of this documentation-only workflow.
+
+
+### Project Knowledge Base Reconciliation — Education / Learning Hubs (23 Dec 2026, batch 5)
+
+Re-inspected current repository READMEs and updated eight existing canonical records rather than creating duplicates:
+
+**Education, Learning Hubs & Resources**
+- `repositories/educore-open-learning-hub.md`
+- `repositories/web-dev-learning-hub.md`
+- `repositories/web-dev-learning-track.md`
+- `repositories/fast-nuces-resources.md`
+- `repositories/high-impact-student-projects.md`
+- `repositories/high-impact-student-projects-hub.md`
+
+**University & Coursework**
+- `repositories/university-course-projects.md`
+- `repositories/university-course-projects-hub.md`
+
+The records now specify canonical taxonomy, secondary tags, live/repository links, ecosystem relationships, ownership/scope boundaries and remaining QA. Key distinctions preserved:
+- EduCore is broad public resource discovery; FAST-NUCES Resources is FAST-specific.
+- Web Dev Learning Hub is the student-facing presentation layer; Web Dev Learning Track is the deeper curriculum source.
+- High-Impact Student Projects is the guide repository; its Hub is the navigation/presentation layer.
+- University Course Projects is the academic archive; its Hub is the public index. Standalone projects remain the deep-dive sources.
+
+README-reported resource/project counts were not promoted to verified metrics. No formal ranking scores were assigned. Link freshness, accessibility, mobile QA and live deployment remain to be checked.
+
+Next: document and reconcile remaining education-oriented products such as EduConnect and other course/resource collections, then audit the university archive's individual coursework deliverables for standalone canonical records.
