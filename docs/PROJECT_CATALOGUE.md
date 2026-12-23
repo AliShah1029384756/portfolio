@@ -1,0 +1,86 @@
+# Project Catalogue
+
+> Canonical index for project-level documentation. This is a reconciliation worklist, not a final quality ranking. The 46 names below were read from the original portfolio registry; duplicates, collections, and related projects still need source-level reconciliation.
+
+**Last inventory source:** original portfolio repository, projects-data.js.  
+**Current rule:** no project receives a quality rank until its ownership, implementation, current links, and evidence have been inspected.
+
+## Coverage status
+
+- **Record exists / reconcile:** an archive record with a likely match exists; content and identity still need verification.
+- **Missing detailed record:** no clearly matching dedicated record was found in the current archive listing.
+- **Relationship review:** may be a subproject, collection entry, or duplicate of another record; decide canonical treatment before creating a separate record.
+- **Consolidate duplicates:** more than one similarly named record exists; merge carefully while preserving distinct project identities.
+
+## Master catalogue
+
+| # | Project | Registry ID | Record file | Current documentation state | Next action |
+|---:|---|---|---|---|---|
+| 1 | AutiSmart | autismart | fyp-autismart.md / separate personal record TBD | Relationship review | Keep final team FYP distinct from personal experiment |
+| 2 | Spanish Seekho | spanish-seekho | spanish-seekho.md | Missing detailed record | Inspect source, lessons, PWA, localization and offline behavior |
+| 3 | EduCore Open Learning Hub | educore | educore-open-learning-hub.md | Record exists / reconcile | Verify current platform and content |
+| 4 | Bi’that Boys Higher Secondary School | bithat-boys-school | bithat-boys-school.md | Missing detailed record | Inspect live site, source, school facts and maintenance |
+| 5 | EduConnect | educonnect | educonnect.md | Record exists / reconcile | Verify current state and contribution |
+| 6 | VisionSpeak | visionspeak | visionspeak.md | Missing detailed record | Inspect offline Windows app, YOLO, voice and setup |
+| 7 | SmartAttend AI | smartattend-ai | smartattend-ai.md | Missing detailed record | Preserve student-built / mentored attribution |
+| 8 | ClinicOS | clinicos | ClinicOS.md / clinicOS.md | Consolidate duplicates | Reconcile and retain one canonical record |
+| 9 | SchoolIEP | schooliep | schoolIEP.md / schooliep.md | Consolidate duplicates | Reconcile and retain one canonical record |
+| 10 | CareBridge | carebridge | carebridge.md | Missing detailed record | Preserve student-built attribution; verify safety scope |
+| 11 | BODY ATLAS | body-atlas | body-atlas.md | Missing detailed record | Preserve student-built attribution; inspect learning workflows |
+| 12 | AI Facial Expression Recognition | facial-expression | facial-expression.md | Missing detailed record | Preserve student-built attribution; distinguish sample preview from inference |
+| 13 | Personal AI Agent | personal-ai-agent | personal-ai-agent.md | Missing detailed record | Inspect exact implementation; do not infer capabilities from name |
+| 14 | WordWise | wordwise | wordwise.md | Missing detailed record | Preserve student-built attribution; inspect APIs and browser features |
+| 15 | AI Smart IQ Analyzer | iq-test | ai-smart-iq-analyzer.md | Missing detailed record | Preserve student-built attribution; avoid psychometric overclaim |
+| 16 | VisionSpeak — Student Project | visionspeak-student | visionspeak-student.md | Missing detailed record | Keep separate from personal VisionSpeak |
+| 17 | P2P Communication System | p2p | p2p-communication-system.md | Record exists / reconcile | Verify current source and technical design |
+| 18 | Computer Networks — Multiplayer Chess | computer-networks | computer-networks-multiplayer-chess.md | Relationship review | Compare with university chess record and archive |
+| 19 | Compiler Project | compiler | compiler-project.md | Record exists / reconcile | Verify language phases and current source |
+| 20 | Discrete Mathematics Project | discrete | discrete-mathematics-project.md | Relationship review | Inspect academic collection and decide standalone record |
+| 21 | Chess Game (Multiplayer) | university-chess | chess-game.md | Relationship review | Determine whether this is same project as #18 |
+| 22 | Bus Schedule Optimizer | bus-schedule | bus-schedule-optimizer.md | Record exists / reconcile | Verify algorithm, inputs, outputs and source |
+| 23 | University Banking System | banking | university-banking-system.md | Missing detailed record | Inspect academic collection and implementation |
+| 24 | E-commerce Website | ecommerce-web | ecommerce-website.md | Record exists / reconcile | Verify code, features and project scope |
+| 25 | E-commerce Database | ecommerce-db | ecommerce-database.md | Relationship review | Inspect database coursework and relationship to website |
+| 26 | Inventory Management | inventory | inventory-management.md | Relationship review | Inspect academic collection and decide record scope |
+| 27 | Operations Research | operations-research | operations-research.md | Relationship review | Inspect academic collection and actual exercises |
+| 28 | Probability & Statistics | probability | probability-statistics.md | Relationship review | Inspect academic collection and actual material |
+| 29 | Retail Management | retail | retail-management.md | Relationship review | Inspect academic collection and actual implementation |
+| 30 | Student Management System | student-management | student-management-system.md | Relationship review | Inspect academic collection and actual implementation |
+| 31 | Snake Game | snake | snake-game.md | Missing detailed record | Inspect current demo and implementation |
+| 32 | Student Result Calculator | student-result | student-result-calculator.md | Missing detailed record | Preserve student-built attribution; inspect offline and PDF behavior |
+| 33 | Auth App | auth-app | auth-app.md | Record exists / reconcile | Verify auth scope, tests and CI evidence |
+| 34 | Web Dev Learning Hub | webtrack | web-dev-learning-hub.md | Record exists / reconcile | Verify hub vs learning-track relationship |
+| 35 | FAST-NUCES Resource Hub | resource-hub | fast-nuces-resources.md | Record exists / reconcile | Verify current content and audience |
+| 36 | High-Impact Student Projects Hub | high-impact-hub | high-impact-student-projects-hub.md | Record exists / reconcile | Verify relationship to content repository |
+| 37 | Frontend Application Collection | frontend-collection | frontend-application-collection.md | Missing detailed record | Inspect collection; avoid treating each exercise as a flagship |
+| 38 | University Course Projects | university-course-projects | university-course-projects.md | Record exists / reconcile | Treat as collection; link standalone records |
+| 39 | Calculator | calculator | calculator.md | Record exists / reconcile | Verify current state |
+| 40 | Expense Tracker | expense-tracker | expense-tracker.md | Record exists / reconcile | Verify current state |
+| 41 | To-Do App | todo | todo-app.md | Record exists / reconcile | Verify current state |
+| 42 | Notes App | notes | notes-app.md | Record exists / reconcile | Verify current state |
+| 43 | Quiz App | quiz | quiz-app.md | Record exists / reconcile | Verify current state |
+| 44 | Weather App | weather | weather-app.md | Record exists / reconcile | Verify current state and API dependency |
+| 45 | REST API | rest-api | rest-api.md | Record exists / reconcile | Verify endpoints, persistence, auth and tests |
+| 46 | HTML Practice Project | html-practice | html-practice-project.md | Record exists / reconcile | Verify current state |
+
+## New projects not represented in this 46-entry snapshot
+
+Add these as separate records only after confirming their canonical repository, scope, and whether they are standalone products or subprojects:
+
+- TACO DE PARIS Website 02 — separate website design within the existing restaurant website repository.
+- Arcade Lab and its individual games — document the arcade as a product/hub, and each substantial standalone game separately where it has its own meaningful scope.
+- ALI — Beyond the Screen 3D profile website — separate from the original portfolio.
+- Any other newly created websites, games, applications, APIs, or experiments.
+
+## Completion checklist
+
+- [ ] Reconcile all 46 entries against GitHub repositories and live demos.
+- [ ] Resolve AutiSmart identity and ownership.
+- [ ] Consolidate ClinicOS duplicate records.
+- [ ] Consolidate SchoolIEP duplicate records.
+- [ ] Resolve the two multiplayer chess entries.
+- [ ] Decide which university collection items deserve standalone records.
+- [ ] Create missing records from inspected source, not assumptions.
+- [ ] Verify links, features, technology, status, and attribution.
+- [ ] Apply evidence-based ranking after documentation.
+- [ ] Update REPOSITORY_TRACKER.md and archive README after reconciliation.
