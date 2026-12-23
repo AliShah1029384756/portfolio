@@ -4,6 +4,8 @@ This repository is the working source of truth for project audits, repository st
 
 ## Start here
 
+0A. [GitHub Professionalization & Remediation Register](GITHUB_PROFESSIONALIZATION_AUDIT.md) — all known fixes, removals, duplicate decisions, security risks, cleanup candidates and the 40-repository audit plan.
+
 0. [Project Taxonomy & Documentation Architecture](PROJECT_TAXONOMY.md) — how university work, learning hubs, client/friend websites, games, demos, case studies and all other deliverables are categorized without duplication.
 
 1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
