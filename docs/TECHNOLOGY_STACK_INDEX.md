@@ -24,7 +24,7 @@
 ### Frameworks and libraries
 | Technology | Project(s) | Role / evidence |
 |---|---|---|
-| Streamlit; OpenCV; Ultralytics; pyttsx3 | VisionSpeak | Desktop UI, computer vision, YOLO11n inference integration and text-to-speech. Exact versions not verified. |
+| Streamlit (>=1.37,<2.0); OpenCV (>=4.9,<5.0); Ultralytics (>=8.3,<9.0); pyttsx3 (>=2.90,<3.0) | VisionSpeak | Direct requirements.txt ranges; Streamlit dashboard, webcam capture, CPU YOLO11n inference and local text-to-speech. Exact resolved versions not pinned. |
 | Express ^4.21.2; Mongoose ^7.8.7; bcryptjs ^2.4.3; jsonwebtoken ^9.0.0; helmet ^8.1.0; express-rate-limit ^7.5.0; express-mongo-sanitize ^2.2.0; xss-clean ^0.1.4; hpp ^0.2.3; multer ^1.4.5-lts.2; nodemailer ^6.9.1 | EduConnect | Package declarations verified. Feature controllers use in-memory store, not Mongoose models; Nodemailer is not wired to actual email sending. |
 
 ### Developer and design tools
@@ -51,14 +51,14 @@
 ### Build, test and CI/CD
 | Technology | Project(s) | Role / evidence |
 |---|---|---|
-| Python 3.11 (64-bit); Windows 10; GitHub Pages | VisionSpeak; Spanish Seekho; TACO DE PARIS Websites 01/02; Bi’that Boys School Website; EduConnect | VisionSpeak is a Windows desktop app with a separate illustrative Pages preview; remaining listed projects use static Pages deployment or preview. |
+| Python 3.11 (64-bit); Windows 10; GitHub Pages | VisionSpeak; Spanish Seekho; TACO DE PARIS Websites 01/02; Bi’that Boys School Website; EduConnect | VisionSpeak original runtime is a local Windows Streamlit app; its Pages preview is illustrative only. Remaining listed projects use static Pages deployment or preview. |
 
 ## Project-to-stack matrix
 
 | Canonical project | Languages | Frameworks / libraries | Developer tools | Database / APIs | Platform / deployment | Verification |
 |---|---|---|---|---|---|---|
 | Spanish Seekho | HTML, CSS, JavaScript | No framework confirmed | IDE unknown; GitHub | localStorage; external Word Explorer provider unknown | GitHub Pages | README/source-backed; deeper API/version verification pending |
-| VisionSpeak | Python | Streamlit, OpenCV, Ultralytics, pyttsx3 | IDE unknown; batch setup scripts | Local model/runtime; no app database identified | Windows 10; GitHub Pages preview only | README/source-backed; runtime QA pending |
+| VisionSpeak | Python | Streamlit >=1.37,<2.0; OpenCV >=4.9,<5.0; Ultralytics >=8.3,<9.0; pyttsx3 >=2.90,<3.0 | IDE unknown; Windows batch scripts; pip; venv | Downloaded YOLO11n weights; no app database identified | Windows 10 local runtime; GitHub Pages illustrative preview only | Source inspected; runtime/hardware/model QA pending |
 | TACO DE PARIS — Website 01 | HTML, CSS, JavaScript | Vanilla JS | IDE unknown; GitHub | localStorage; WhatsApp handoff | GitHub Pages; GitHub Actions checks | Repository record; workflow versions pending |
 | TACO DE PARIS — Website 02 | HTML, CSS, JavaScript | Vanilla JS | IDE unknown; GitHub | localStorage; WhatsApp handoff | GitHub Pages | Repository record; device QA pending |
 | Bi’that Boys Higher Secondary School Website | HTML, CSS, JavaScript | No framework confirmed | IDE unknown; GitHub | Static JSON data files; no backend/database documented | GitHub Pages; GitHub Actions | Repository record; deployment workflow versions pending |
@@ -74,6 +74,7 @@
 | 2026-12-23 | Spanish Seekho, VisionSpeak, TACO DE PARIS Websites 01/02, Bi’that Boys School Website, EduConnect | Updated source-backed package versions and corrected MongoDB persistence/email integration claims; runtime/security validation still pending. | docs/repositories/*.md; repository READMEs and source-tree evidence |
 | 2026-12-23 | ClinicOS | Added verified React/Vite/Express/Mongoose/JWT stack; distinguished backend models/routes from demo-only frontend and recorded missing auth route. | ClinicOS backend/frontend package manifests, route/model files and AuthContext/components |
 | 2026-12-23 | SchoolIEP | Added verified React/Vite/Express/Mongoose/JWT stack; recorded 32 protected routes, five models, missing token issuer/RBAC and disconnected static frontend. | SchoolIEP backend/frontend package manifests, route/model files, auth middleware and React screens |
+| 2026-12-23 | VisionSpeak | Verified exact direct dependency ranges, Windows batch setup, CPU YOLO11n flow, speech worker and illustrative-only Pages preview. | VisionSpeak requirements.txt, app.py, detector.py, voice.py, setup/run scripts and README |
 
 | AutiSmart-Self-Test- | JavaScript / JSX; Python | React 19; Vite 7; Express 5; Mongoose 9; Socket.IO; Groq SDK; PyTorch; torchvision; Flask | GitHub; Kaggle notebook | MongoDB; Firebase dependencies declared; child/assessment/chat models | Flask ViT-B/16 experiment; model weights absent from Git tree; deployment unverified | Source inspected; no runtime/model/security QA |
 
