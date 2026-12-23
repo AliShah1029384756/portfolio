@@ -329,3 +329,14 @@ The following child games now have individual source-backed records. Arcade Lab 
 | Space Impact | [Source audit](repositories/arcade-lab-space-impact.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/space-impact/README.md) |
 
 **Current child audit coverage:** 25 of 28 complete; 3 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and central indexes changed; game source and mechanics remain untouched.
+
+
+### Arcade Lab — Child Game Audit Batch 09: Final Coverage (23 Dec 2026)
+
+| Child game | Individual source audit | Game README |
+|---|---|---|
+| Sudoku | [Source audit](repositories/arcade-lab-sudoku.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sudoku/README.md) |
+| Traffic Racer | [Source audit](repositories/arcade-lab-traffic-racer.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/traffic-racer/README.md) |
+| Word Quest | [Source audit](repositories/arcade-lab-word-quest.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/word-quest/README.md) |
+
+**Child documentation coverage:** 28 of 28 game folders now have a dedicated README and an individual central source audit. Parent repository audit is complete. This milestone means documentation/source-audit coverage only; browser/device QA remains separate and pending. Only documentation and central indexes changed in this batch; game source and mechanics remain untouched.
