@@ -23,6 +23,14 @@ Use this knowledge base to select projects for CVs, tailored resumes, the person
 
 ## Documentation structure
 
+- PROJECT_TAXONOMY.md — primary sections and rules for projects vs repositories vs demos/case studies.
+- Document **all meaningful work and deliverables**, not only standalone GitHub repositories: university work, learning hubs, client/friend/community websites, live products, games, experiments, demos, case studies and student-guided work.
+- Organize records by primary purpose/context (University, Education/Learning Hubs, Personal Builds, Client/Friend/Community Deliverables, Games, Portfolio/Identity, Experiments). Add secondary tags for technology, AI/CV, student mentorship, live status and audience.
+- Keep distinct website variants in separate records when their purpose/scope differs, even if they share one repository.
+- Demos and case studies are linked presentation assets by default, not duplicate projects.
+
+## Documentation structure
+
 - README.md — archive purpose and operating rules.
 - REPOSITORY_TRACKER.md — repository-level status and next action.
 - PROJECT_CATALOGUE.md — all known project records and documentation coverage.
@@ -30,6 +38,10 @@ Use this knowledge base to select projects for CVs, tailored resumes, the person
 - PROJECT_RANKING_FRAMEWORK.md — common scoring method and purpose-specific selection.
 - NEW_PROJECT_INTAKE.md — how every future project enters this system.
 - repositories/ — detailed project records.
+
+## Complete-work coverage rule
+
+The original 46-entry portfolio registry is only one discovery source. Reconcile work from repository folders, deployed websites, portfolio case-study pages, demos, project conversations and client/friend/community deliveries. A project is not excluded because it shares a repository, has no repository of its own, or was built for someone else.
 
 ## Required project record coverage
 
