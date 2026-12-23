@@ -37,10 +37,21 @@ Generated compiler artifacts and coursework-specific source were intentionally n
 
 Also represented in the university academic collection. The standalone repository is the primary technical showcase.
 
-## Portfolio Position
+## Portfolio relevance (qualitative context only — not a formal score)
 
-**High technical depth.** Useful evidence of compiler construction, C programming, formal language concepts, and systems-level understanding.
+Potentially strong technical coursework evidence; this is not a formal ranking. Useful evidence of compiler construction, C programming, formal language concepts, and systems-level understanding.
 
 ## Status
 
 **DOCUMENTED / STANDALONE SHOWCASE**
+
+
+## Taxonomy and archive relationship
+
+- **Primary category:** University & Coursework.
+- **Secondary tags:** Compiler construction, C, lexical analysis, parsing, semantic analysis, AST, intermediate representation.
+- **Standalone repository:** https://github.com/AliShah1029384756/compiler-project
+- **Academic archive:** https://github.com/AliShah1029384756/university-course-projects/tree/main/Compiler%20Project
+- **Canonical role:** Standalone repository is the primary technical deep-dive; the academic collection is a linked archive reference.
+- **Formal ranking:** Not assigned under the central ranking framework. Earlier qualitative technical-depth wording is not a verified score.
+- **Remaining checks:** Reproduce lexer/parser builds, verify deliverable boundaries, inspect sample inputs/outputs and confirm team attribution.
