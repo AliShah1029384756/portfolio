@@ -198,3 +198,16 @@ The `university-course-projects` repository currently contains 16 coursework fol
 Five other folder-level projects already had records: Bus Schedule Optimizer, Chess Game, Compiler Project, ECommerce Website and P2P Communication System. Their source records still need taxonomy/relationship and evidence review against the current archive folders.
 
 **Important archive rule:** The 16 folder count is a repository grouping, not proof of 16 solo-authored projects. Team contributions, coursework requirements and individual ownership remain **Unknown — verify** unless source evidence establishes them. Demos/case studies remain linked assets and must disclose when they simulate original applications.
+
+
+### Existing University Coursework Records — Relationship Reconciliation (23 Dec 2026)
+
+The remaining five coursework folders already had canonical records; those records were updated with taxonomy and archive/standalone links:
+
+- Bus Schedule Optimizer → `repositories/bus-schedule-optimizer.md`.
+- Chess Game → `repositories/chess-game.md`.
+- Compiler Project → `repositories/compiler-project.md`.
+- ECommerce Website → `repositories/ecommerce-website.md`.
+- P2P Communication System → `repositories/p2p-communication-system.md`.
+
+**Chess duplicate resolution:** The standalone `chess-game` repository and `university-course-projects/Chess Game/` are duplicate storage of one codebase (matching Git blob SHAs for key files). They remain one canonical record. `university-course-projects/Computer Networks/CN_proj/` is a separate codebase with a different app entry point and expanded rooms/spectator/chat implementation, so it has its own record. This resolves the two similarly named multiplayer chess entries without inflating the project count.
