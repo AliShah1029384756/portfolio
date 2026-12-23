@@ -558,3 +558,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
 - **Arcade Lab child audits:** 14 of 28 complete; 14 remain. Parent audit remains complete.
 - **Next batch:** select the next three unaudited games from the live repository inventory; do not infer folder names from the old plan.
+
+
+### Arcade Lab Child Audit Batch 05 — 2048, Bounce Quest and Fruit Frenzy (23 Dec 2026)
+
+- Verified the three next game folders against the live repository inventory before selecting this batch.
+- 2048: verified 4×4 merge rules, random 2/4 tile spawning, score and best score, 2048 milestone/continue, no-moves game over, one-step undo, keyboard arrows/WASD, swipe controls and localStorage best score. Flagged non-button grid cells, lack of tile-level keyboard focus and missing pointercancel cleanup for testing/improvement.
+- Bounce Quest: verified three levels, platform landing, gravity/acceleration, stars-required portal, spikes/fall respawn with temporary invulnerability, keyboard and touch controls, pause/restart, hidden-tab pause and locally stored best completion time. Clarified that hazards respawn the player rather than decrementing lives; levels are bounded screens rather than scrolling camera stages.
+- Fruit Frenzy: verified Classic, Arcade, Zen and Training modes; slicing via interpolated pointer path; bombs, lives/time penalties, combos, special fruit power-ups, pause/restart, canvas resizing and per-mode localStorage best scores. Flagged missing keyboard slicing alternative and no explicit visibility-change pause.
+- Added dedicated game READMEs and individual central source audits in `docs/repositories/`.
+- Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
+- **Arcade Lab child audits:** 17 of 28 complete; 11 remain. Parent audit remains complete.
+- **Next batch:** choose the next three unaudited child folders from the live repository inventory and inspect their source before documenting.
