@@ -10,11 +10,12 @@ This repository is the working source of truth for project audits, repository st
 
 1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
 2. [Project Catalogue](PROJECT_CATALOGUE.md) — index of the 46 projects currently listed in the original portfolio, plus reconciliation work for newer projects.
-3. [Project Documentation Template](PROJECT_DOCUMENTATION_TEMPLATE.md) — the required detailed record structure for every distinct project.
-4. [Project Ranking Framework](PROJECT_RANKING_FRAMEWORK.md) — consistent evidence-based scoring and purpose-specific selection.
-5. [New Project Intake Workflow](NEW_PROJECT_INTAKE.md) — mandatory process for adding every future project or meaningful update.
-6. [Master Repository Tracker](REPOSITORY_TRACKER.md) — repository-level status and next action.
-7. [Detailed repository records](repositories/) — project-by-project evidence and audit notes.
+3. [Project Documentation Template](PROJECT_DOCUMENTATION_TEMPLATE.md) — the required detailed record structure for every distinct project, including tools and full technical stack.
+4. [Technology Stack Index](TECHNOLOGY_STACK_INDEX.md) — searchable index of verified languages, tools, frameworks, libraries, databases, APIs, platforms and deployment technologies across projects.
+5. [Project Ranking Framework](PROJECT_RANKING_FRAMEWORK.md) — consistent evidence-based scoring and purpose-specific selection.
+6. [New Project Intake Workflow](NEW_PROJECT_INTAKE.md) — mandatory process for adding every future project or meaningful update.
+7. [Master Repository Tracker](REPOSITORY_TRACKER.md) — repository-level status and next action.
+8. [Detailed repository records](repositories/) — project-by-project evidence and audit notes.
 
 ## Why this archive exists
 
