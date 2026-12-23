@@ -76,3 +76,5 @@
 | 2026-12-23 | SchoolIEP | Added verified React/Vite/Express/Mongoose/JWT stack; recorded 32 protected routes, five models, missing token issuer/RBAC and disconnected static frontend. | SchoolIEP backend/frontend package manifests, route/model files, auth middleware and React screens |
 
 | AutiSmart-Self-Test- | JavaScript / JSX; Python | React 19; Vite 7; Express 5; Mongoose 9; Socket.IO; Groq SDK; PyTorch; torchvision; Flask | GitHub; Kaggle notebook | MongoDB; Firebase dependencies declared; child/assessment/chat models | Flask ViT-B/16 experiment; model weights absent from Git tree; deployment unverified | Source inspected; no runtime/model/security QA |
+
+| Fyp-Autismart | JavaScript / JSX | React 19; Vite 7; Express 5; Mongoose 9; JWT; Groq SDK; Firebase; Nodemailer; Twilio; PDFKit | GitHub; ESLint; nodemon | MongoDB; User, Child, Assessment, AssessmentResult, Activity, ChildQuiz | Vercel SPA rewrite; original backend deployment unverified | Source inspected; no build/lint/runtime/security QA |
