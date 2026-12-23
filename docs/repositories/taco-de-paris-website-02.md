@@ -87,3 +87,20 @@ Potential evidence for mobile-first front-end product design, multilingual UX, m
 ## 10. Change log
 
 - 2026-12-23 — Initial separate record created after inspecting Website 02 plan, directory tree, HTML and cart implementation. Website 01 remains a separate canonical project.
+
+## 11. Detailed technology and tooling inventory
+
+| Category | Verified item | Role / evidence | Version |
+|---|---|---|---|
+| Languages | HTML, CSS, JavaScript | Website UI, responsive styles, menu, cart and ordering behavior; website-02/index.html, styles.css, app.js, cart.js | Browser standards; no language version pinned |
+| JavaScript model | Vanilla JavaScript | No application framework is identified in the inspected record | Not applicable |
+| Browser storage | localStorage | Persistent cart state is described in the Website 02 source-backed scope | Browser-provided |
+| External service | WhatsApp link handoff | Order handoff; not a server-side order-processing API | External service |
+| Hosting | GitHub Pages | Static deployment under the website-02/ path | Not applicable |
+| Shared assets | Parent repository assets/ | Shared logo/shop image assets are referenced rather than duplicated | Not applicable |
+| Database/backend | None documented | No server-side database or payment backend is described | — |
+| Build/package manager | No build step/package manager established | Static source structure; package tooling not established by current record | — |
+| Developer platform | GitHub | Repository/source management | Not applicable |
+| IDE/editor, design tools, browser test automation | Unknown — verify | No specific authoring or automated browser-testing tool is established | — |
+
+**Tooling boundary:** The three-language UI and cart dictionary do not establish complete translation coverage or successful runtime behavior. Do not claim a framework, database, payment integration or specific IDE without evidence.
