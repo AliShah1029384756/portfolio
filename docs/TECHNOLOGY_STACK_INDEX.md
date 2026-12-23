@@ -71,6 +71,7 @@
 | Date | Project(s) reviewed | Change | Evidence |
 |---|---|---|---|
 | 2026-12-23 | Documentation system | Established stack taxonomy and evidence rules. | PROJECT_DOCUMENTATION_TEMPLATE.md; PROJECT_KNOWLEDGE_BASE.md |
+| 2026-12-23 | Spanish Seekho | Confirmed static HTML/CSS/vanilla JS, localStorage, Web App Manifest, Service Worker API, browser SpeechSynthesis, GitHub Pages; external Word Explorer provider remains unknown. | Recursive source tree; index.html; app.js; manifest.webmanifest; sw.js; README.md |
 | 2026-12-23 | Spanish Seekho, VisionSpeak, TACO DE PARIS Websites 01/02, Bi’that Boys School Website, EduConnect | Updated source-backed package versions and corrected MongoDB persistence/email integration claims; runtime/security validation still pending. | docs/repositories/*.md; repository READMEs and source-tree evidence |
 | 2026-12-23 | ClinicOS | Added verified React/Vite/Express/Mongoose/JWT stack; distinguished backend models/routes from demo-only frontend and recorded missing auth route. | ClinicOS backend/frontend package manifests, route/model files and AuthContext/components |
 | 2026-12-23 | SchoolIEP | Added verified React/Vite/Express/Mongoose/JWT stack; recorded 32 protected routes, five models, missing token issuer/RBAC and disconnected static frontend. | SchoolIEP backend/frontend package manifests, route/model files, auth middleware and React screens |
