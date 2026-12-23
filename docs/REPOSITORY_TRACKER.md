@@ -207,3 +207,38 @@ The central project documentation system has been established in `docs/PROJECT_K
 2. Reconcile remaining existing record filenames with the catalogue; several predicted filenames do not match the current directory listing.
 3. Inspect current source and runtime evidence for flagship projects before assigning scores.
 4. Keep all healthcare/AI claims within evidence and non-diagnostic boundaries.
+
+
+### Project Knowledge Base Reconciliation — Progress Log (23 Dec 2026, batch 3)
+
+Created seven records for student-built / student-guided projects after inspecting the original portfolio registry and, where available, the original student repositories:
+
+- `repositories/smartattend-ai.md` — aaa234-design/SmartAttend-AI.
+- `repositories/carebridge.md` — aaa234-design/AI-Online-Doctor-Health-Assistant.
+- `repositories/body-atlas.md` — aaa234-design/BODY-ATLAS.
+- `repositories/facial-expression.md` — aaa234-design/Facial-Expression-Project.
+- `repositories/wordwise.md` — aaa234-design/WordWise.
+- `repositories/ai-smart-iq-analyzer.md` — aaa234-design/AI-Smart-IQ-Analyzer.
+- `repositories/visionspeak-student.md` — source repository not identified; retained as evidence-limited and unranked rather than guessing.
+
+### Attribution and scope safeguards
+
+- These projects remain student-built; the user's role is teaching, guidance and mentorship as represented in the portfolio registry.
+- Browser adaptations are distinguished from original local applications, especially for OpenCV/DeepFace/LBPH and Streamlit projects.
+- CareBridge is documented as patient intake and clinician review only, not diagnosis or prescribing.
+- Facial expression output is described as visible-expression pattern estimation, not reliable knowledge of internal emotion.
+- AI Smart IQ Analyzer is explicitly a five-question educational quiz, not a standardized IQ/psychometric test.
+- SmartAttend face recognition is not liveness detection and needs consent, accuracy and data-security review.
+- WordWise external APIs, browser speech, OCR and local-storage behavior are identified with their dependencies and limitations.
+- No quality rankings were assigned.
+
+### Catalogue state
+
+The seven entries above now point to actual record filenames and their next verification steps. The VisionSpeak student entry remains low-confidence because its original source repository is missing.
+
+### Next actions
+
+1. Verify all seven created records and catalogue/tracker updates.
+2. Recover the VisionSpeak student source repository if available.
+3. Continue with flagship personal projects and duplicate reconciliation (ClinicOS, SchoolIEP).
+4. Inspect exact repository source and runtime behavior before ranking.
