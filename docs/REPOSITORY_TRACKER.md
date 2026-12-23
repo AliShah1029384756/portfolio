@@ -582,3 +582,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
 - **Arcade Lab child audits:** 19 of 28 complete; 9 remain. Parent audit remains complete.
 - **Next batch:** select the next three unaudited child folders from the live repository inventory, checking both README and central audit coverage first.
+
+
+### Arcade Lab Child Audit Batch 07 — Memory Match, Pixel Jumper and Reflex Race (23 Dec 2026)
+
+- Reconciled the 28 live game folders against both README and central-audit coverage. Selected the next three genuinely undocumented folders: `memory-match`, `pixel-jumper` and `reflex-race`.
+- Memory Match: verified 8/10/12-pair difficulty settings, shuffled symbol deck, native button cards, move/match logic, 850 ms mismatch reveal delay, first-flip elapsed timer and completion dialog. Flagged the mismatch timeout not being cleared during setup/restart as a source-level lifecycle risk; background timer behavior also needs testing.
+- Pixel Jumper: verified endless vertical platforming, horizontal acceleration/friction/wrap, automatic bounce, spring and moving platforms, one extra mid-air jump, camera scrolling, procedural platform/gem generation, local best-height storage, touch/keyboard controls and hidden-tab auto-pause.
+- Reflex Race: verified local two-player and CPU modes, randomized 1.7–4.3 second signal delay, false-start point rules, CPU 210–600 ms response simulation, first-to-three scoring, reaction-time averages, keyboard/pointer input and visibility-change timer cleanup.
+- Added three dedicated game READMEs and three individual central source audits.
+- Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
+- **Arcade Lab child audits:** 22 of 28 complete; 6 remain. Parent audit remains complete.
+- **Next batch:** select the next three unaudited child folders from the live inventory after checking README and central audit coverage.
