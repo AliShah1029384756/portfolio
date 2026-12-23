@@ -150,3 +150,14 @@ These are source-level technology associations only. They do not establish brows
 | Neon Maze | HTML, CSS, vanilla JavaScript, Canvas 2D, DFS maze generation, BFS traversal, requestAnimationFrame, keyboard/pointer input, localStorage, Web Audio API | Five-stage procedural maze with collectibles, timed levels, pause and locally stored best full-run time. |
 
 These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
+
+
+## Arcade Lab — Child-game technology evidence, batch 07 (23 Dec 2026)
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| Memory Match | HTML, CSS, vanilla JavaScript, DOM buttons, CSS Grid/transforms, setInterval, setTimeout, Web Audio API, ARIA live region | Three-difficulty card-pair puzzle with native keyboard-operable cards and elapsed timer; no persistence/backend identified. |
+| Pixel Jumper | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, pointer capture, keyboard events, localStorage, Web Audio API, visibilitychange | Endless vertical platformer with procedural platform generation, camera scrolling, double jump, touch controls and local best height. |
+| Reflex Race | HTML, CSS, vanilla JavaScript, native buttons, Pointer Events, keyboard events, performance.now(), setTimeout, Web Audio API, visibilitychange | Reaction-time duel with CPU/local multiplayer, false starts, first-to-three scoring and explicit timer cleanup; no persistence/backend identified. |
+
+These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
