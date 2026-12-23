@@ -25,7 +25,7 @@
 | Technology | Project(s) | Role / evidence |
 |---|---|---|
 | Streamlit; OpenCV; Ultralytics; pyttsx3 | VisionSpeak | Desktop UI, computer vision, YOLO11n inference integration and text-to-speech. Exact versions not verified. |
-| Express.js; Mongoose; bcrypt; Helmet/rate-limit/sanitization utilities; Nodemailer; Multer | EduConnect | Backend framework, ODM, authentication/security, email and upload utilities. Exact package names/configuration and versions require source-level confirmation. |
+| Express ^4.21.2; Mongoose ^7.8.7; bcryptjs ^2.4.3; jsonwebtoken ^9.0.0; helmet ^8.1.0; express-rate-limit ^7.5.0; express-mongo-sanitize ^2.2.0; xss-clean ^0.1.4; hpp ^0.2.3; multer ^1.4.5-lts.2; nodemailer ^6.9.1 | EduConnect | Package declarations verified. Feature controllers use in-memory store, not Mongoose models; Nodemailer is not wired to actual email sending. |
 
 ### Developer and design tools
 | Tool | Project(s) | Actual use / evidence |
@@ -40,7 +40,7 @@
 ### APIs and external services
 | Service | Project(s) | Integration purpose / evidence |
 |---|---|---|
-| MongoDB | EduConnect | Application persistence; exact schema and deployment status require verification. |
+| MongoDB / Mongoose | EduConnect | Conditional mongoose.connect exists, but no Mongoose models/feature queries were found; controllers use in-memory arrays/maps, so current feature data is not persisted in MongoDB. |
 
 ### Runtimes, platforms and deployment
 | Technology | Project(s) | Runtime / deployment role / evidence |
@@ -62,11 +62,11 @@
 | TACO DE PARIS — Website 01 | HTML, CSS, JavaScript | Vanilla JS | IDE unknown; GitHub | localStorage; WhatsApp handoff | GitHub Pages; GitHub Actions checks | Repository record; workflow versions pending |
 | TACO DE PARIS — Website 02 | HTML, CSS, JavaScript | Vanilla JS | IDE unknown; GitHub | localStorage; WhatsApp handoff | GitHub Pages | Repository record; device QA pending |
 | Bi’that Boys Higher Secondary School Website | HTML, CSS, JavaScript | No framework confirmed | IDE unknown; GitHub | Static JSON data files; no backend/database documented | GitHub Pages; GitHub Actions | Repository record; deployment workflow versions pending |
-| EduConnect | HTML, CSS, JavaScript; Node.js | Express, Mongoose, JWT/bcrypt and utility middleware | IDE unknown; GitHub | MongoDB; Nodemailer; Multer | GitHub Pages sample-data preview only; backend deployment unverified | README/source-backed; code/runtime validation pending | |
+| EduConnect | HTML, CSS, JavaScript; Node.js | Express 4; Mongoose connection attempt; bcryptjs/JWT; Helmet, rate-limit, sanitization middleware; Multer | IDE unknown; GitHub; nodemon | In-memory feature store; Nodemailer declared but email not implemented | GitHub Pages sample-data preview only; backend deployment unverified | Source inspected; runtime/security QA pending |
 
 ## Coverage and change log
 
 | Date | Project(s) reviewed | Change | Evidence |
 |---|---|---|---|
 | 2026-12-23 | Documentation system | Established stack taxonomy and evidence rules. | PROJECT_DOCUMENTATION_TEMPLATE.md; PROJECT_KNOWLEDGE_BASE.md |
-| 2026-12-23 | Spanish Seekho, VisionSpeak, TACO DE PARIS Websites 01/02, Bi’that Boys School Website, EduConnect | Added first six project-to-stack summaries and verified technology categories; editor/tool versions and several dependency versions remain Unknown — verify. | docs/repositories/*.md; repository READMEs and source-tree evidence |
+| 2026-12-23 | Spanish Seekho, VisionSpeak, TACO DE PARIS Websites 01/02, Bi’that Boys School Website, EduConnect | Updated source-backed package versions and corrected MongoDB persistence/email integration claims; runtime/security validation still pending. | docs/repositories/*.md; repository READMEs and source-tree evidence |
