@@ -8,7 +8,9 @@
 - **Canonical name:**
 - **Aliases / former names:**
 - **Record ID:**
-- **Project type:** website / web app / mobile app / desktop app / game / API / AI-ML / learning resource / collection / experiment / other
+- **Primary catalogue section:** University / Education & Learning Hubs / Personal Builds / Client-Friend-Community Deliverables / Games / AI-Data-CV / Portfolio & Identity / Experiments & Collections
+- **Secondary tags:**
+- **Project type:** website / web app / mobile app / desktop app / game / API / AI-ML / learning resource / collection / experiment / case-study asset / other
 - **Primary category:**
 - **Lifecycle:** idea / active development / prototype / deployed / maintained / archived / frozen
 - **Start date:**
@@ -30,7 +32,17 @@
 - **Detailed overview:**
 - **Why it exists:**
 
-## 4. Problem, Audience & Value
+## 4. Purpose, Recipient & Context
+- **Why was this created?**
+- **Who requested / initiated it?**
+- **Recipient / client / friend / school / community (if applicable):**
+- **Intended audience / users:**
+- **Delivery scope and agreed requirements:**
+- **Handover / approval / acceptance evidence:**
+- **Ongoing maintenance responsibility:**
+- **Ownership boundaries (brand, content, domain, code):**
+
+## 5. Problem, Audience & Value
 - **Problem / need:**
 - **Target users:**
 - **Use context:**
@@ -38,14 +50,14 @@
 - **Real-world relevance:**
 - **Evidence of actual use / adoption:** or explicitly unmeasured
 
-## 5. Features & User Workflows
+## 6. Features & User Workflows
 For each major feature, describe what it does, who uses it, user steps, current implementation status (working / partial / planned / simulated), and evidence or test reference.
 
 ### Core features
 ### Secondary features
 ### Planned features (clearly separate from shipped features)
 
-## 6. User Experience & Interface
+## 7. User Experience & Interface
 - **Pages / screens / routes:**
 - **Navigation and primary journeys:**
 - **Responsive/mobile behavior:**
@@ -53,7 +65,7 @@ For each major feature, describe what it does, who uses it, user steps, current 
 - **Empty, loading, error and success states:**
 - **Known UI/UX limitations:**
 
-## 7. Technology & Architecture
+## 8. Technology & Architecture
 - **Languages:**
 - **Frameworks / libraries:**
 - **Runtime / platform:**
@@ -67,14 +79,14 @@ For each major feature, describe what it does, who uses it, user steps, current 
 - **Key algorithms / AI models:**
 - **Third-party dependencies:**
 
-## 8. Codebase & Important Modules
+## 9. Codebase & Important Modules
 | Path / module | Responsibility | Notes |
 |---|---|---|
 | | | |
 
 Include entry points, core modules, configuration, tests, migrations, assets, and workflows where relevant.
 
-## 9. Data, Integrations & Operations
+## 10. Data, Integrations & Operations
 - **Data inputs and outputs:**
 - **Data model / schema:**
 - **External integrations:**
@@ -85,7 +97,7 @@ Include entry points, core modules, configuration, tests, migrations, assets, an
 
 Never include actual secret values, tokens, passwords, private user data, or sensitive production configuration.
 
-## 10. Verification & Quality
+## 11. Verification & Quality
 | Area / scenario | Verification method | Result | Date | Evidence |
 |---|---|---|---|---|
 | | | | | |
@@ -100,10 +112,13 @@ Never include actual secret values, tokens, passwords, private user data, or sen
 
 Do not call a project production-ready unless evidence supports it.
 
-## 11. Delivery & Evidence
+## 12. Delivery & Evidence
 - **Source repository:**
 - **Live product URL:**
 - **Demo URL:**
+- **Portfolio project page:**
+- **Case-study URL:**
+- **Screenshots / video / design assets:**
 - **Documentation URL:**
 - **Screenshots / video:**
 - **Release / version:**
@@ -113,7 +128,7 @@ Do not call a project production-ready unless evidence supports it.
 
 For demos, specify whether they are the original application, a static preview, a browser adaptation, a simulation, or a separate prototype.
 
-## 12. Security, Privacy & Reliability
+## 13. Security, Privacy & Reliability
 - **Sensitive data handled:**
 - **Authentication/access controls:**
 - **Secrets management:**
@@ -123,7 +138,7 @@ For demos, specify whether they are the original application, a static preview, 
 - **Backup / recovery:**
 - **Failure modes and limitations:**
 
-## 13. Outcomes & Impact
+## 14. Outcomes & Impact
 - **Measured outcomes:**
 - **Qualitative outcomes:**
 - **Users / usage evidence:**
@@ -132,7 +147,7 @@ For demos, specify whether they are the original application, a static preview, 
 
 If no reliable metrics exist, write Not measured rather than estimating.
 
-## 14. Current Status & Roadmap
+## 15. Current Status & Roadmap
 - **What is complete:**
 - **What is partially complete:**
 - **Known bugs / limitations:**
@@ -141,7 +156,7 @@ If no reliable metrics exist, write Not measured rather than estimating.
 - **Explicitly out of scope:**
 - **Freeze / hold rationale (if applicable):**
 
-## 15. Portfolio & Career Value
+## 16. Portfolio & Career Value
 - **Strongest technical proof:**
 - **Distinctive angle:**
 - **Skills demonstrated:**
@@ -152,7 +167,7 @@ If no reliable metrics exist, write Not measured rather than estimating.
 - **Weaknesses / questions an interviewer may ask:**
 - **What must be improved before prominent featuring:**
 
-## 16. Ranking & Selection
+## 17. Ranking & Selection
 Use PROJECT_RANKING_FRAMEWORK.md.
 - **Technical depth (1–5):**
 - **Functionality / completeness (1–5):**
@@ -169,7 +184,7 @@ Use PROJECT_RANKING_FRAMEWORK.md.
 - **Ranking rationale:**
 - **Last scored:**
 
-## 17. Relationships
+## 18. Relationships
 - **Related projects:**
 - **Parent collection / hub:**
 - **Standalone repository:**
@@ -177,12 +192,12 @@ Use PROJECT_RANKING_FRAMEWORK.md.
 - **Shared components / reused assets:**
 - **Do not confuse with:**
 
-## 18. Evidence & References
+## 19. Evidence & References
 | Claim / detail | Source path, URL, commit, test, or screenshot | Verification date |
 |---|---|---|
 | | | |
 
-## 19. Change Log
+## 20. Change Log
 | Date | Change | Evidence / commit |
 |---|---|---|
 | | | |
