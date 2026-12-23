@@ -594,3 +594,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
 - **Arcade Lab child audits:** 22 of 28 complete; 6 remain. Parent audit remains complete.
 - **Next batch:** select the next three unaudited child folders from the live inventory after checking README and central audit coverage.
+
+
+### Arcade Lab Child Audit Batch 08 — Sky Hopper, Sliding Puzzle and Space Impact (23 Dec 2026)
+
+- Reconciled the live 28-game inventory against both child README and central audit coverage. Selected the next three genuinely undocumented folders: `sky-hopper`, `sliding-puzzle` and `space-impact`.
+- Sky Hopper: verified one-touch flap physics, scrolling pipes, score-based speed/gap difficulty, collision rules, Bronze/Silver/Gold thresholds, canvas/DPR scaling, keyboard/touch input, visibility auto-pause and local best score. QA includes threshold boundaries, collision, storage and canvas/input behavior.
+- Sliding Puzzle: verified 3×3/4×4/5×5 boards, solvable random-walk shuffle, legal adjacent moves, undo, restart, Manhattan-heuristic hint, elapsed timer, per-size best moves, keyboard/swipe controls and visibility auto-pause. Flagged hint timeout cleanup across restart/size changes as a lifecycle QA priority.
+- Space Impact: verified multi-entity horizontal shooter, standard/heavy enemy health, enemy projectiles, held fire, score-scaled waves, energy drops, shield restoration, timed invulnerability, keyboard/D-pad/drag controls and local best score. QA includes overlapping terminal-frame collisions, wave progression and touch coordinate mapping.
+- Added three dedicated game READMEs and three individual central source audits.
+- Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
+- **Arcade Lab child audits:** 25 of 28 complete; 3 remain. Parent audit remains complete.
+- **Next batch:** select the final three unaudited child folders from the live inventory after checking README and central audit coverage.
