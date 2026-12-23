@@ -97,3 +97,19 @@ Potential evidence for:
 ## 11. Change log
 
 - 2026-12-23 — Initial record created from repository README and recursive source-tree inspection.
+
+## 12. Detailed technology and tooling inventory
+
+| Category | Verified item | Role / evidence | Version |
+|---|---|---|---|
+| Languages | HTML, CSS, JavaScript | Static school pages, responsive styling, navigation and lightbox; README/source tree | Browser standards; no language version pinned |
+| Web app metadata | Web App Manifest (manifest.webmanifest) | Browser-installation metadata | Web standard |
+| Structured data | JSON files (notices.json, results.json) | Reserved structured content; results currently empty/disabled according to record | JSON |
+| Hosting | GitHub Pages | Static public website hosting | Not applicable |
+| CI/CD | GitHub Actions | .github/workflows/pages.yml deploys Pages from the main branch | Action/runtime versions require workflow-file inspection |
+| Browser platform APIs | DOM, responsive CSS and lightbox interaction | Client-side site behavior | Browser-provided |
+| Backend/database | None documented | Current architecture is static; no hosted backend/database is required | — |
+| Developer platform | GitHub | Source repository and workflow hosting | Not applicable |
+| IDE/editor, design tools, automated tests | Unknown — verify | No specific local authoring or test tool established by current record | — |
+
+**Tooling boundary:** A web manifest does not by itself prove a fully tested installable/offline PWA. No framework, CMS, database or specific IDE is confirmed in this record.
