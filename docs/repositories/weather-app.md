@@ -1,65 +1,120 @@
 # Weather App
 
-## Role
+## Canonical identity
 
-Small API-integrated frontend project demonstrating asynchronous JavaScript and external API consumption.
+- **Repository:** [AliShah1029384756/weather-app](https://github.com/AliShah1029384756/weather-app)
+- **Live preview:** [HTML Preview](https://htmlpreview.github.io/?https://github.com/AliShah1029384756/weather-app/blob/main/index.html)
+- **Project type:** Browser-based frontend application with external API integration
+- **Primary domain:** Weather information / API learning
+- **Role:** Supporting project demonstrating asynchronous API requests and dynamic data rendering.
 
 ## Purpose
 
-Fetch current weather for a user-entered city from OpenWeatherMap and present useful weather information in a simple interface.
+Search for current weather conditions by city using OpenWeatherMap and display key readings in a browser UI.
 
-## Features
+## Verified implementation
 
-- City search
-- Real-time current-weather API request
-- Temperature display
-- Celsius/Fahrenheit switching
-- Feels-like temperature
-- Humidity
-- Wind speed
-- Visibility
-- Weather-condition icons
-- Invalid-city handling
-- Invalid-API-key handling
-- Network-error handling
-- Enter-key search
+Source inspected: `index.html`, `app.js`, and `style.css`.
 
-## Technology
+- City lookup through Search button or Enter key.
+- OpenWeatherMap Current Weather endpoint.
+- Main temperature in Celsius with a local Fahrenheit conversion toggle.
+- City name, country code, weather description and emoji icon mapping.
+- Feels-like temperature, humidity, wind speed and visibility.
+- Visibility converted from metres to kilometres; missing/falsy visibility displays N/A.
+- Handles missing API key, 404, 401, other HTTP errors and network exceptions.
+- Weather card hidden when an error is shown.
+- Animated weather-card entrance.
+- API setup notice in the interface.
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Fetch API
-- OpenWeatherMap API
+**API key status:** The committed `API_KEY` is an empty string. A user-supplied key is required for live requests.
 
-## Architecture
+## Technology and architecture
 
-Static browser frontend → Fetch API → OpenWeatherMap → JSON response → client-side rendering.
+| Layer | Verified technology |
+|---|---|
+| Markup | HTML5 |
+| Styling | CSS3; external stylesheet and embedded page-level styles |
+| Logic | Vanilla JavaScript |
+| HTTP / async | Fetch API, async/await |
+| External data | OpenWeatherMap Current Weather API |
+| Typography | Google Fonts: Syne and Inter |
 
-## Security Note
+No framework, backend, database, authentication, package manifest, build system, automated test suite or CI/CD configuration was found. No IDE/editor is identified.
 
-The repository deliberately keeps the API key empty in source. This is important because a browser-only application cannot keep a client-side API key secret. The README explicitly warns against exposing keys in public commits. fileciteturn308file0turn309file0
+```text
+City input
+   ↓
+Fetch current weather (metric units)
+   ↓
+HTTP / network error handling
+   ↓
+Read JSON response
+   ↓
+Render current conditions and details
+   ↓
+Convert main temperature locally when unit changes
+```
 
-For a production-grade version, requests should be proxied through a backend/service that controls the credential and rate limits.
+## API data mapping
 
-## Audit Decision
+- `name`, `sys.country`: location.
+- `weather[0].icon`, `weather[0].description`: condition icon and text.
+- `main.temp`: main temperature.
+- `main.feels_like`: feels-like temperature.
+- `main.humidity`: humidity percentage.
+- `wind.speed`: wind speed in m/s.
+- `visibility`: visibility converted to km.
 
-The implementation already demonstrates the intended learning objectives well: API integration, async JavaScript, input validation, error states, and reusable rendering. No unnecessary redesign was made.
+## Quality observations and risks
 
-## Portfolio Position
+Static source findings; runtime behavior has not been reproduced:
 
-**Low-medium / supporting project.** More technically useful than a static practice page because it demonstrates real external API integration, but it should remain below the major full-stack, AI, networking, and education projects.
+1. **Credential exposure:** A key embedded in frontend JavaScript is visible to visitors. Never commit a personal unrestricted key to a public repository. A public production version needs a protected proxy or an appropriately restricted public-key arrangement.
+2. **Current key is blank:** Live API calls intentionally stop with a setup error until a user adds a key.
+3. **Incomplete unit toggle:** Only main temperature switches to Fahrenheit. Feels-like remains °C and wind remains m/s.
+4. **Setup notice:** The API notice is not hidden by the success rendering path and may remain visible after weather loads.
+5. **No loading state:** Pending requests have no explicit progress UI.
+6. **Request race:** Concurrent searches are not cancelled or sequenced; an earlier slow response may overwrite a later result.
+7. **Input validation:** Empty input is silently ignored.
+8. **Limited scope:** Current conditions only; no forecast, geolocation, saved locations or search history.
+9. **Accessibility/mobile:** Labels, live announcements, keyboard/screen-reader interaction and real-device responsive behavior need testing.
+10. **No automated tests:** Conversion, API mapping, failures and concurrent requests are not covered by a test suite.
 
-## Future Improvements
+## Provisional evaluation
 
-- Five-day forecast
-- Geolocation-based weather
-- Better loading state
-- More detailed API response handling
-- Production-safe backend proxy
+| Dimension | Assessment |
+|---|---|
+| Technical complexity | Beginner to lower-intermediate frontend/API integration |
+| Feature scope | Useful current-weather lookup with several details |
+| Completion | Core request/render/error path implemented; configured-key live operation not verified |
+| UX | Clear weather card, search and basic error states |
+| Reliability | Missing loading and request sequencing; key configuration required |
+| Security | Public client-side key exposure risk if configured and committed |
+| Documentation | README expanded and verified against source |
+| Portfolio readiness | Supporting project; not a flagship |
 
-These are optional extensions, not evidence that the current learning project is incomplete.
+**Portfolio position:** Supporting project. It demonstrates Fetch API, async/await, JSON parsing, HTTP error handling, DOM rendering and basic unit conversion. Do not describe it as a forecast application or a production-secure weather service.
 
-## Status
+No numerical score or final ranking is assigned. Complexity, completion, quality and portfolio readiness remain separate measures.
 
-**DOCUMENTED / FROZEN / SUPPORTING PROJECT**
+## Recommended next steps
+
+1. Keep personal API credentials out of public source and commits.
+2. Add loading feedback and request cancellation/sequencing.
+3. Make all displayed units consistent with the selected system.
+4. Fix setup-notice visibility after successful configuration.
+5. Add accessible validation and result announcements.
+6. Add automated tests for conversions, response mapping and error cases.
+
+## Evidence and status
+
+- README expanded after inspecting all three application source files.
+- README read-back verified after commit.
+- No application source code was changed.
+- No live API, runtime, mobile or accessibility test is claimed.
+- No license file was identified; unrestricted reuse should not be assumed.
+
+**Documentation status:** README expanded and verified.  
+**Audit status:** Static source review complete; live API/mobile/accessibility QA pending.  
+**Classification:** Supporting project.
