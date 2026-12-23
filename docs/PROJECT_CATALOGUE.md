@@ -274,3 +274,14 @@ The following child games now have individual source-backed records. Arcade Lab 
 | Tic Tac Toe | [Source audit](repositories/arcade-lab-tic-tac-toe.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/tic-tac-toe/README.md) |
 
 **Current child audit coverage:** 11 of 28 complete; 17 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and catalogue files changed; game source and mechanics remain untouched.
+
+
+### Arcade Lab — Child Game Audit Batch 04 (23 Dec 2026)
+
+| Child game | Individual source audit | Game README |
+|---|---|---|
+| Penalty Shootout | [Source audit](repositories/arcade-lab-penalty-shootout.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/penalty-shootout/README.md) |
+| Sumo Showdown | [Source audit](repositories/arcade-lab-sumo.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sumo/README.md) |
+| Sling Puck | [Source audit](repositories/arcade-lab-sling-puck.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sling-puck/README.md) |
+
+**Current child audit coverage:** 14 of 28 complete; 14 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and central indexes changed; game source and mechanics remain untouched.
