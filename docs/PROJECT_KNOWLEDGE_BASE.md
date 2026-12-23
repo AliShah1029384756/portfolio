@@ -52,7 +52,7 @@ Each record should cover, where applicable:
 3. Purpose: problem, audience, context, intended value.
 4. Product scope: what it does, primary workflows, features, non-goals.
 5. User experience: screens/pages, navigation, responsive behavior, accessibility.
-6. Technical design: languages, frameworks, libraries, services, architecture, data flow, APIs, database, deployment.
+6. Technical design: complete inventory of languages, frameworks, libraries/packages, developer tools, IDEs, build tools, package managers, testing tools, runtimes, platforms, backend, databases/storage, APIs/integrations, authentication, hosting, CI/CD, architecture and data flow. Record purpose, location of use, versions (only when evidenced), and evidence/confidence for every technology.
 7. Implementation: modules, important files, algorithms, integrations, key technical decisions.
 8. Functional verification: what was tested, how, result, date, and what remains untested.
 9. Delivery: source repository, live URL, demo URL, screenshots, releases, CI/CD and deployment status.
@@ -64,7 +64,7 @@ Each record should cover, where applicable:
 15. Ranking: rubric scores, total, tier, confidence, review date, and purpose-specific fit.
 16. Relationships: related projects, collection/hub, predecessor/successor, team or student project links.
 
-Use **Not applicable** only when a field genuinely does not apply. Use **Unknown — verify** when it may apply but evidence is missing.
+Use **Not applicable** only when a field genuinely does not apply. Use **Unknown — verify** when it may apply but evidence is missing. Distinguish tools used to build/test/deploy the project from technologies shipped in the product. Distinguish direct dependencies from transitive dependencies, installed packages from actually used packages, and confirmed stack items from inferred possibilities. Never add a tool simply because it is popular or expected for that project type. Maintain `TECHNOLOGY_STACK_INDEX.md` as a searchable cross-project index of verified technologies and tools.
 
 ## Initial catalogue inventory
 
