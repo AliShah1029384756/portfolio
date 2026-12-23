@@ -522,3 +522,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - No game source code or mechanics changed. Static inspection only; no browser/device QA is claimed.
 - **Arcade Lab child audits:** 5 of 28 complete; 23 remain. Parent audit remains complete.
 - Next batch: continue with additional individual child games, checking provenance and source-specific mechanics rather than copying generic descriptions.
+
+
+### Arcade Lab Child Audit Batch 02 — Brick Breaker, Space Invaders and Neon Snake (23 Dec 2026)
+
+- Inspected the complete standalone source for all three games and created dedicated central source audits.
+- Brick Breaker: verified progressive brick formations, multi-hit bricks, three lives, multi-ball/wide-paddle/slow-motion drops, level progression, local best, Canvas collision loop and keyboard/pointer controls. Recorded timer stacking, collision, life-continuation and narrow-screen QA needs.
+- Space Invaders: verified progressive alien waves, enemy fire, shields, three starting lives (up to five), seven power-ups, local best, keyboard/drag/hold controls, Web Audio and responsive Canvas scaling. Recorded continuous idle animation, delayed wave sound, late-wave balance, power-up and mobile QA needs.
+- Neon Snake: verified 24×24 grid, three difficulty presets, food/growth, self/wall collision, 50-point level progression, speed floor, swipe/D-pad/keyboard, local best and fixed-step movement. Recorded late-game speed, interrupted input, reduced-motion and accessibility QA needs.
+- Added individual game READMEs for all three and linked each central audit from the corresponding README.
+- Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed; no browser/device QA claimed.
+- **Arcade Lab child audits:** 8 of 28 complete; 20 remain. Parent audit complete.
+- Next batch: continue with three more child games.
