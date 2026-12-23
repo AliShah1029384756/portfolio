@@ -242,3 +242,39 @@ The seven entries above now point to actual record filenames and their next veri
 2. Recover the VisionSpeak student source repository if available.
 3. Continue with flagship personal projects and duplicate reconciliation (ClinicOS, SchoolIEP).
 4. Inspect exact repository source and runtime behavior before ranking.
+
+
+### Documentation Architecture Expansion — Complete Work Scope (23 Dec 2026)
+
+User clarified that the archive must cover every meaningful project and deliverable, not only personal GitHub repositories. Added and committed `docs/PROJECT_TAXONOMY.md` and updated the Knowledge Base, Catalogue, README, project template and intake workflow.
+
+Primary catalogue sections now include:
+- University & Coursework.
+- Education, Learning Hubs & Resources.
+- Personal Products & Independent Builds.
+- Client, Friend & Community Deliverables.
+- Games & Interactive Experiences.
+- AI, Data & Computer Vision.
+- Student-Built / Mentored Work (cross-cutting attribution view).
+- Portfolio, Identity & Professional Presence.
+- Experiments, Practice & Technical Collections.
+
+Important record rules:
+- A project is a distinct deliverable; a repository is only a code container.
+- Distinct Website 01 and Website 02 deliverables remain separate even when stored in one repository.
+- Hubs/collections receive parent records; substantial child projects receive their own linked records.
+- Demos, simulations, case studies, screenshots and videos are linked assets by default, not duplicate projects.
+- Work made for friends, clients, schools and communities is included with accurate recipient context, user role, handover and ownership boundaries.
+- Student work remains attributed to students; mentorship is recorded separately.
+- The original 46 portfolio registry entries are not treated as the complete work inventory.
+
+Known additional work now registered as reconciliation candidates in the catalogue:
+- TACO DE PARIS Website 01 and separate Website 02.
+- Hussain Abbas portfolio website (friend's site).
+- Personal portfolio and its linked case studies/demos.
+- ALI — Beyond the Screen 3D profile website.
+- Arcade Lab parent platform and substantial individual games.
+- Spanish Seekho and the broader learning-hub family.
+- Bi’that Boys School website as an education/community delivery.
+
+No new quality rankings were assigned as part of this architecture change. Individual records and live/demo links still require evidence checks.
