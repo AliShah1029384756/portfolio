@@ -189,3 +189,21 @@ The central project documentation system has been established in `docs/PROJECT_K
 3. Inspect source repositories and demo code before assigning any quality scores.
 4. Reconcile the tracker against the current account repository inventory only after the complete inventory is fetched.
 5. Keep the old 31-repository map explicitly labelled as a historical snapshot until that work is complete.
+
+
+### Project Knowledge Base Reconciliation — Progress Log (23 Dec 2026, batch 2)
+
+- Expanded `repositories/fyp-autismart.md` using the final FYP README, source tree, and frontend/backend package manifests.
+- Created `repositories/autismart-personal-experiment.md` for the separate `AutiSmart-Self-Test-` repository after inspecting its README, backend dependencies, ML requirements and source-tree structure.
+- Explicitly separated the final FAST-NUCES team FYP from the personal experimental codebase. Their features, architectures, attribution, model claims and deployment status must not be mixed.
+- Updated the master catalogue with both records and marked the AutiSmart identity boundary as resolved.
+- No quality rankings assigned. Runtime behavior, model provenance/evaluation, security, privacy, individual code contribution and deployment status remain unverified.
+- Important qualification: the personal repository README describes image-based autism screening with ViT-B/16, but no diagnostic accuracy, clinical validation or reproducible model metrics have been established by this audit.
+- Important qualification: the final FYP browser preview is standalone sample UI and is not connected to the original backend.
+
+### Next actions
+
+1. Audit student-built / student-guided projects individually, preserving the creator's role and avoiding sole-authorship claims.
+2. Reconcile remaining existing record filenames with the catalogue; several predicted filenames do not match the current directory listing.
+3. Inspect current source and runtime evidence for flagship projects before assigning scores.
+4. Keep all healthcare/AI claims within evidence and non-diagnostic boundaries.
