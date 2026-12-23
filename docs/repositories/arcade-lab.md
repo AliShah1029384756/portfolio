@@ -202,3 +202,16 @@ A child record should not claim an individual test has passed without evidence. 
 This audit inspected source files and repository documentation. It did not launch the games, run browser automation, test a physical phone, inspect the deployed Pages build, measure frame rates, verify social preview fetches, or complete a legal license review.
 
 Next phase: create and verify dedicated child records and QA checklists. Begin with Bubble Blast (because its adaptation status and the user's planned substantial upgrade require special care), then the user's priority titles and remaining games. Keep the parent platform record separate from individual game audits.
+
+
+## Child audit progress addendum — 23 December 2026
+
+The parent repository audit remains complete. Individual child-game source audits now cover **11 of 28 games**, with **17 child audits remaining**.
+
+| Newly documented child game | Central source audit | Dedicated game README |
+|---|---|---|
+| Connect Four | [Audit](arcade-lab-connect-four.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/connect-four/README.md) |
+| Ping Pong | [Audit](arcade-lab-ping-pong.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/ping-pong/README.md) |
+| Tic Tac Toe | [Audit](arcade-lab-tic-tac-toe.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/tic-tac-toe/README.md) |
+
+These three additions are static source inspections. They do not constitute browser, automated, physical-device, performance or formal accessibility QA. Game application source, rules, mechanics and assets were not changed; only documentation and central indexes were updated.
