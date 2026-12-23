@@ -161,3 +161,14 @@ These are source-level technology associations only. They do not establish brows
 | Reflex Race | HTML, CSS, vanilla JavaScript, native buttons, Pointer Events, keyboard events, performance.now(), setTimeout, Web Audio API, visibilitychange | Reaction-time duel with CPU/local multiplayer, false starts, first-to-three scoring and explicit timer cleanup; no persistence/backend identified. |
 
 These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
+
+
+## Arcade Lab — Child-game technology evidence, batch 08 (23 Dec 2026)
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| Sky Hopper | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, keyboard events, localStorage, Web Audio API, devicePixelRatio scaling, visibilitychange | One-touch flight game with physics, obstacle collision, score-based difficulty, medals and local best score. |
+| Sliding Puzzle | HTML, CSS, vanilla JavaScript, DOM buttons, CSS Grid, setInterval, setTimeout, localStorage, touch events, keyboard events, visibilitychange | 3×3/4×4/5×5 sliding-number puzzle with solvable shuffle, undo, Manhattan-heuristic hint, timer and per-size records. |
+| Space Impact | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, pointer capture, keyboard events, localStorage, Web Audio API, visibilitychange | Multi-entity space shooter with enemy waves, projectiles, touch D-pad/direct drag, held fire, shields and local best score. |
+
+These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
