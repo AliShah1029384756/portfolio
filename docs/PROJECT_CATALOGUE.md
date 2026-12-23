@@ -252,3 +252,14 @@ The following child games now have individual source-backed records. Arcade Lab 
 | Air Hockey | [Audit](repositories/arcade-lab-air-hockey.md) | CPU and local two-player first-to-five Canvas sports game |
 
 **Current child audit coverage:** 5 of 28 complete; 23 remain. The parent audit is complete. All five child assessments are static-source audits; browser/device QA is still pending unless a later QA record explicitly says otherwise. No game mechanics/source were modified in this batch. Air Hockey also received its first dedicated child README.
+
+
+### Arcade Lab — Child Game Audit Batch 02 (23 Dec 2026)
+
+| Child game | Individual audit | Repository README |
+|---|---|---|
+| Brick Breaker | [Source audit](repositories/arcade-lab-brick-breaker.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/tree/main/games/brick-breaker) |
+| Space Invaders | [Source audit](repositories/arcade-lab-space-invaders.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/tree/main/games/space-invaders) |
+| Neon Snake | [Source audit](repositories/arcade-lab-neon-snake.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/tree/main/games/neon-snake) |
+
+**Current child audit coverage:** 8 of 28 complete; 20 remain. Parent audit remains complete. These are static source audits; runtime/device QA is not implied. No game source or mechanics were modified.
