@@ -511,3 +511,14 @@ No item is marked complete until its fix is committed and the relevant verificat
 - No game source code changed and no browser/device QA was claimed.
 - **Arcade Lab child audits:** 2 of 28 complete; 26 remain.
 - Next: continue with another individual game source audit.
+
+
+### Arcade Lab Child Audit Batch — Rapid Roll, Neon Rail Rush and Air Hockey (23 Dec 2026)
+
+- Audited the complete Rapid Roll standalone page and README. Verified procedural rows, gaps, hazards, collectible sparks, increasing speed, distance/best HUD, localStorage best score, keyboard/hold/pointer controls, Web Audio and visibility auto-pause. Recorded procedural fairness, pointer capture, collision timing and device QA as pending.
+- Audited Neon Rail Rush README, manual QA checklist and full source. Verified three-lane runner, trains/barriers/signs, jump/double-jump/slide, pickups, coins/combos/near-misses, local wallet/skins/challenges, share, fullscreen, audio/haptics and local persistence. Recorded README/footer version mismatch (2.0.0 vs 2.1), timezone semantics and uncompleted device QA.
+- Audited Air Hockey complete source. Verified CPU and local two-player modes, first-to-five scoring, Canvas puck/paddle logic, pointer/keyboard controls, responsive resizing, Web Audio and particles. Added a dedicated game README and central audit. Documented CPU simplicity, local-mode instruction gap, pointer/physics and accessibility QA needs.
+- Created three individual central records: `arcade-lab-rapid-roll.md`, `arcade-lab-neon-rail-rush.md`, and `arcade-lab-air-hockey.md`. Added links to the Project Catalogue and Technology Stack Index evidence log.
+- No game source code or mechanics changed. Static inspection only; no browser/device QA is claimed.
+- **Arcade Lab child audits:** 5 of 28 complete; 23 remain. Parent audit remains complete.
+- Next batch: continue with additional individual child games, checking provenance and source-specific mechanics rather than copying generic descriptions.
