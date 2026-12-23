@@ -95,9 +95,9 @@ These items were identified from active repositories, live URLs and recent proje
 
 | Deliverable | Source / live destination | Purpose | Documentation action |
 |---|---|---|---|
-| TACO DE PARIS — Website 01 | [Repository](https://github.com/AliShah1029384756/taco-de-paris-website) · [Live site](https://alishah1029384756.github.io/taco-de-paris-website/) | Restaurant information, multilingual menu and WhatsApp ordering | Create its own record; preserve Website 01 |
-| TACO DE PARIS — Website 02 | Same repository, `website-02/` · [Website 02 live path](https://alishah1029384756.github.io/taco-de-paris-website/website-02/) | Separate redesigned restaurant ordering experience | Separate record; do not merge with Website 01 |
-| Hussain Abbas — Portfolio Website | [Repository](https://github.com/aaa234-design/aaa234-design) · [Live site](https://aaa234-design.github.io/aaa234-design/) | Friend's professional portfolio and digital profile | Create a client/friend-delivery record; document exact contribution and recipient context |
+| TACO DE PARIS — Website 01 | [Repository](https://github.com/AliShah1029384756/taco-de-paris-website) · [Live site](https://alishah1029384756.github.io/taco-de-paris-website/) | Restaurant information, multilingual menu and WhatsApp ordering | **Documented:** `repositories/taco-de-paris-website-01.md` |
+| TACO DE PARIS — Website 02 | Same repository, `website-02/` · [Website 02 live path](https://alishah1029384756.github.io/taco-de-paris-website/website-02/) | Separate redesigned restaurant ordering experience | **Documented:** `repositories/taco-de-paris-website-02.md`; separate from Website 01 |
+| Hussain Abbas — Portfolio Website | [Repository](https://github.com/aaa234-design/aaa234-design) · [Live site](https://aaa234-design.github.io/aaa234-design/) | Friend's professional portfolio and digital profile | **Documented:** `repositories/hussain-abbas-portfolio-website.md`; dual root/React source architecture flagged for verification |
 | Bi’that Boys Higher Secondary School Website | [Repository](https://github.com/AliShah1029384756/bithat-boys-school-website) · [Live site](https://alishah1029384756.github.io/bithat-boys-school-website/) | School information, admissions, notices and community communication | Existing record; classify as education/community delivery |
 
 ### Portfolio, identity and professional presence
@@ -128,3 +128,18 @@ The personal portfolio's project pages, case studies, demos, gallery previews an
 ## Updated scope statement
 
 The 46-entry portfolio registry is only one discovery source. The archive must also reconcile all known live websites, friend/client/community deliverables, learning hubs, independent game projects, 3D profile work, demos, case studies and other meaningful deliverables. No item is excluded solely because it lacks a separate repository.
+
+
+## Client / Friend Deliverables — Documentation Batch 4 (23 Dec 2026)
+
+Three distinct client/friend deliverables now have canonical records, based on repository README/source inspection:
+
+| Canonical record | Deliverable | Evidence boundary / next verification |
+|---|---|---|
+| [TACO DE PARIS — Website 01](repositories/taco-de-paris-website-01.md) | Original root-level restaurant website | Verify live ordering, current menu/business facts, mobile QA and stakeholder acceptance |
+| [TACO DE PARIS — Website 02](repositories/taco-de-paris-website-02.md) | Separate redesign under `website-02/` in the same repository | Verify all menu data, ES/EN/FR cart flow, mobile QA and restaurant selection |
+| [Hussain Abbas — Portfolio Website](repositories/hussain-abbas-portfolio-website.md) | Friend's personal portfolio website | Resolve root static vs React/Vite source-of-truth and Pages deployment path; confirm handover |
+
+**Attribution rules applied:** TACO DE PARIS sites are separate deliverables despite sharing one repository. Hussain Abbas remains the subject/owner of his portfolio; the user is recorded as its builder based on the user's statement. Student projects linked from Hussain's portfolio remain separately attributed to student creators and are not merged into this website record.
+
+No ranking scores were assigned. Source inspection does not substitute for live/device testing, client approval or deployment verification.
