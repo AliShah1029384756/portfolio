@@ -43,9 +43,9 @@ Documentation commit: `add6d94` — `docs: improve P2P project documentation`.
 
 Treat as a trusted-LAN/coursework project rather than a production public messaging system. Authentication, strong peer identity, end-to-end application encryption, and resumable transfers remain future improvements.
 
-## Portfolio Position
+## Portfolio relevance (qualitative context only — not a formal score)
 
-**High technical depth.** Strong evidence of networking, client/server architecture, real-time communication, and practical systems work.
+Potentially strong technical coursework evidence; this is not a formal ranking. Strong evidence of networking, client/server architecture, real-time communication, and practical systems work.
 
 ## Collection Relationship
 
@@ -54,3 +54,14 @@ Also represented in the university academic collection. This standalone reposito
 ## Status
 
 **DONE / STANDALONE SHOWCASE**
+
+
+## Taxonomy and archive relationship
+
+- **Primary category:** University & Coursework.
+- **Secondary tags:** Networking, peer-to-peer communication, file transfer, React, Express, PeerJS, LAN.
+- **Standalone repository:** https://github.com/AliShah1029384756/p2p-communication-system
+- **Academic archive:** https://github.com/AliShah1029384756/university-course-projects/tree/main/P2P%20Communication%20System
+- **Canonical role:** Standalone repository is the primary showcase; the university collection is a linked archive/reference location.
+- **Formal ranking:** Not assigned under the central ranking framework. Earlier qualitative technical-depth wording is not a verified score.
+- **Remaining checks:** Validate trusted-LAN behavior, peer identity, transfer integrity, connection recovery and the limits of encryption/security before presenting it as anything beyond a coursework/LAN project.
