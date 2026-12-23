@@ -40,9 +40,9 @@ This separation is intentional and should be preserved.
 
 The README already communicates the hub's purpose, project count, domains, navigation, and relationship to the umbrella repository clearly. No unnecessary redesign or code rewrite is justified from the current documentation alone.
 
-## Portfolio Position
+## Portfolio relevance (qualitative context only — not a formal score)
 
-**High as a portfolio-navigation asset**, but it should not compete with the strongest individual project case studies. Its job is to make the breadth of the academic work easy to discover.
+Useful as a portfolio-navigation asset, not a substitute for individual project case studies. This is not a formal ranking.
 
 ## Future Improvements
 
@@ -56,3 +56,17 @@ Only worthwhile if needed:
 ## Status
 
 **FROZEN / DOCUMENTED**
+
+
+## Taxonomy and ecosystem relationships
+
+- **Primary category:** University & Coursework.
+- **Secondary tags:** Academic portfolio navigation, project index, recruiter/reviewer discovery, browser demos, case-study links.
+- **Live hub:** https://alishah1029384756.github.io/university-course-projects-hub/
+- **Related evidence archive:** [University Course Projects repository](https://github.com/AliShah1029384756/university-course-projects).
+- **Canonical role:** Public presentation/index layer. The umbrella repository holds folder-level academic evidence; standalone repositories and case studies provide deeper project-level detail.
+- **README-reported scope:** 16 projects and 9 technical domains. The archive README currently lists 16 project rows; the exact domain count should be reconciled because the hub's domain labels and archive groupings are not necessarily one-to-one.
+- **Preview boundary:** The README describes browser previews as educational adaptations and says their limitations are documented. Do not claim they connect to original backends unless verified.
+- **Formal ranking:** Not assigned under the central ranking framework; earlier qualitative positioning is not a verified score.
+- **Remaining checks:** Synchronize project counts and links, verify demo/case-study mapping, accessibility, mobile layout and live deployment.
+
