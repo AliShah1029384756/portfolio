@@ -228,3 +228,16 @@ Individual child-game source audits now cover **14 of 28 games**, with **14 chil
 | Sling Puck | [Audit](arcade-lab-sling-puck.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sling-puck/README.md) |
 
 Batch 04 consists of static source inspections only. It does not constitute browser, automated, physical-device, performance or formal accessibility QA. No game application source, rules, mechanics or assets were changed; only documentation and central indexes were updated.
+
+
+## Child audit progress addendum — Batch 05 (23 December 2026)
+
+Individual child-game source audits now cover **17 of 28 games**, with **11 child audits remaining**. The parent repository audit remains complete.
+
+| Newly documented child game | Central source audit | Dedicated game README |
+|---|---|---|
+| 2048 | [Audit](arcade-lab-2048.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/2048/README.md) |
+| Bounce Quest | [Audit](arcade-lab-bounce-quest.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/bounce-quest/README.md) |
+| Fruit Frenzy | [Audit](arcade-lab-fruit-frenzy.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/fruit-frenzy/README.md) |
+
+Batch 05 consists of static source inspections only. It does not constitute browser, automated, physical-device, performance or formal accessibility QA. No game application source, rules, mechanics or assets were changed; only documentation and central indexes were updated.
