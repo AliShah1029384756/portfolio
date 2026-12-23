@@ -6,6 +6,13 @@ Use this workflow whenever a new repository, website, game, app, API, AI experim
 
 ## New project registration
 
+0. **Classify by work purpose, not repository ownership**
+   - Use [PROJECT_TAXONOMY.md](PROJECT_TAXONOMY.md) to select a primary section and secondary tags.
+   - Register university coursework, learning hubs, client/friend/community deliverables, live websites, games, student-guided projects and substantial experiments even when they share a repository or have no standalone repository.
+   - Record recipient/client purpose and delivery context for work made for others.
+   - Link demos and case studies as assets; do not create duplicate project records for presentation pages.
+   - Keep independently scoped website variants separate even when they share a repository.
+
 1. **Identify the project**
    - Choose a stable canonical name and unique slug.
    - Record repository, live URL, demo URL, and related repositories.
