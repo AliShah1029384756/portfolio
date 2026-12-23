@@ -215,3 +215,16 @@ The parent repository audit remains complete. Individual child-game source audit
 | Tic Tac Toe | [Audit](arcade-lab-tic-tac-toe.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/tic-tac-toe/README.md) |
 
 These three additions are static source inspections. They do not constitute browser, automated, physical-device, performance or formal accessibility QA. Game application source, rules, mechanics and assets were not changed; only documentation and central indexes were updated.
+
+
+## Child audit progress addendum — Batch 04 (23 December 2026)
+
+Individual child-game source audits now cover **14 of 28 games**, with **14 child audits remaining**. The parent repository audit remains complete.
+
+| Newly documented child game | Central source audit | Dedicated game README |
+|---|---|---|
+| Penalty Shootout | [Audit](arcade-lab-penalty-shootout.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/penalty-shootout/README.md) |
+| Sumo Showdown | [Audit](arcade-lab-sumo.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sumo/README.md) |
+| Sling Puck | [Audit](arcade-lab-sling-puck.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sling-puck/README.md) |
+
+Batch 04 consists of static source inspections only. It does not constitute browser, automated, physical-device, performance or formal accessibility QA. No game application source, rules, mechanics or assets were changed; only documentation and central indexes were updated.
