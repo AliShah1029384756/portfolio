@@ -20,7 +20,7 @@
 |---:|---|---|---|---|
 | 1 | `Fyp-Autismart` | Final/public FYP flagship | **DOCUMENTATION COMPLETE / VERIFIED** | Freeze; revisit only if deployment/docs change |
 | 2 | `AutiSmart` | Personal/experimental FYP version | **HOLD** | Do not mix with final FYP; revisit only if needed |
-| 3 | `ClinicOS` | Healthcare/clinic management | **DONE** | Freeze |
+| 3 | `ClinicOS` | Therapy operations full-stack project | **README / API DOCS RECONCILED; SOURCE REVIEWED** | Auth integration, frontend workflows, authorization and runtime QA pending |
 | 4 | `SchoolIEP` | Education/IEP platform | **DONE** | Freeze |
 | 5 | `EduConnect` | Student-support full-stack prototype | **README EXPANDED / SOURCE REVIEWED** | Persistence, auth, email, security and runtime QA pending |
 | 6 | `educore-open-learning-hub` | Public open-learning platform | **DOCUMENTED** | Freeze |
@@ -410,3 +410,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Upload size limit exists without MIME/content validation; CORS is unrestricted; no automated test suite exists and npm test is a placeholder failure.
 - GitHub Pages demo is separate sample data, not connected backend. Backend deployment and runtime/security/mobile QA remain unverified.
 - Application source was not modified. Numeric ranking remains unassigned; provisional position is supporting EdTech/backend evidence, not a production-ready flagship.
+
+
+### ClinicOS — Source audit and documentation reconciliation (23 Dec 2026)
+
+- Inspected repository root, README, API reference, completion report, roadmap, package manifests, environment templates, backend bootstrap/server, all route modules, auth middleware, all three Mongoose models, frontend router/context and principal components.
+- Rewrote README and API_DOCUMENTATION.md against current source; old API reference listed endpoints not implemented by the current route tree.
+- Corrected stale completion report claim “100% complete / production ready”: frontend login is local demo state, session list/details are hard-coded, Save buttons do not call API, admin dashboard uses fixed counts, caregiver page is a placeholder.
+- Backend has MongoDB/Mongoose models and session/treatment-plan/therapist route modules; however no backend login/signup route or user model exists, and bcryptjs is declared without a discovered password workflow.
+- Found authorization gaps in therapist-profile GET/PUT/availability/stats endpoints and inconsistent therapist ID ownership mapping between session and plan routes.
+- No patient model/caregiver-to-patient mapping, automated tests, CI or verified production backend deployment found.
+- Consolidated duplicate audit filenames by making ClinicOS.md canonical and marking clinicOS.md as a legacy pointer; no archive record deleted.
+- Application source unchanged. Numeric ranking deferred; ClinicOS remains supporting healthcare full-stack evidence, not a production-ready clinic platform.
