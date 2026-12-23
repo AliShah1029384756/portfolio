@@ -40,7 +40,7 @@
 ### APIs and external services
 | Service | Project(s) | Integration purpose / evidence |
 |---|---|---|
-| MongoDB / Mongoose | EduConnect | Conditional mongoose.connect exists, but no Mongoose models/feature queries were found; controllers use in-memory arrays/maps, so current feature data is not persisted in MongoDB. |
+| MongoDB / Mongoose | EduConnect; ClinicOS | EduConnect: connection attempted but feature controllers use in-memory store. ClinicOS: MongoDB connection and three Mongoose models are present for sessions, therapist profiles and treatment plans. |
 
 ### Runtimes, platforms and deployment
 | Technology | Project(s) | Runtime / deployment role / evidence |
@@ -63,6 +63,7 @@
 | TACO DE PARIS — Website 02 | HTML, CSS, JavaScript | Vanilla JS | IDE unknown; GitHub | localStorage; WhatsApp handoff | GitHub Pages | Repository record; device QA pending |
 | Bi’that Boys Higher Secondary School Website | HTML, CSS, JavaScript | No framework confirmed | IDE unknown; GitHub | Static JSON data files; no backend/database documented | GitHub Pages; GitHub Actions | Repository record; deployment workflow versions pending |
 | EduConnect | HTML, CSS, JavaScript; Node.js | Express 4; Mongoose connection attempt; bcryptjs/JWT; Helmet, rate-limit, sanitization middleware; Multer | IDE unknown; GitHub; nodemon | In-memory feature store; Nodemailer declared but email not implemented | GitHub Pages sample-data preview only; backend deployment unverified | Source inspected; runtime/security QA pending |
+| ClinicOS | JavaScript / JSX; HTML; CSS; Node.js | React 18; React Router 6; Vite 5; Express 4; Mongoose 8; jsonwebtoken | IDE unknown; GitHub; nodemon | MongoDB models for sessions, therapist profiles, treatment plans; JWT middleware | GitHub Pages sample-data preview only; backend deployment unverified | Source inspected; no runtime/build/test QA |
 
 ## Coverage and change log
 
@@ -70,3 +71,4 @@
 |---|---|---|---|
 | 2026-12-23 | Documentation system | Established stack taxonomy and evidence rules. | PROJECT_DOCUMENTATION_TEMPLATE.md; PROJECT_KNOWLEDGE_BASE.md |
 | 2026-12-23 | Spanish Seekho, VisionSpeak, TACO DE PARIS Websites 01/02, Bi’that Boys School Website, EduConnect | Updated source-backed package versions and corrected MongoDB persistence/email integration claims; runtime/security validation still pending. | docs/repositories/*.md; repository READMEs and source-tree evidence |
+| 2026-12-23 | ClinicOS | Added verified React/Vite/Express/Mongoose/JWT stack; distinguished backend models/routes from demo-only frontend and recorded missing auth route. | ClinicOS backend/frontend package manifests, route/model files and AuthContext/components |
