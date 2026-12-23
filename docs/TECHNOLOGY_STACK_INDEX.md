@@ -172,3 +172,16 @@ These are source-level technology associations only. They do not establish brows
 | Space Impact | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, pointer capture, keyboard events, localStorage, Web Audio API, visibilitychange | Multi-entity space shooter with enemy waves, projectiles, touch D-pad/direct drag, held fire, shields and local best score. |
 
 These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
+
+
+## Arcade Lab — Child-game technology evidence, batch 09 (23 Dec 2026)
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| Sudoku | HTML, CSS, vanilla JavaScript, DOM buttons, CSS Grid, recursive backtracking, Set-based pencil notes, setInterval, visibilitychange, ARIA grid/cell labels | Generated unique-solution 9×9 puzzle with three clue-removal levels, hints, mistake limit, pause and timer. No persistence/backend identified. |
+| Traffic Racer | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, performance.now(), Pointer Events, keyboard events, localStorage, Web Audio API, visibilitychange | Three-lane endless driving with procedural traffic, lane steering, collision, distance scaling, rechargeable nitro and local best distance. |
+| Word Quest | HTML, CSS, vanilla JavaScript, DOM grid/buttons, dictionary Sets, duplicate-aware feedback, keyboard events, localStorage, Date.now(), Web Share API, Clipboard API, aria-live | Six-attempt five-letter guessing puzzle with daily/practice modes, streak and share/copy result. |
+
+These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
+
+**Documentation milestone:** all 28 Arcade Lab game folders now have both a dedicated README and an individual central source audit. Browser/device QA remains pending.
