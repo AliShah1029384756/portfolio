@@ -117,7 +117,7 @@ No numerical score or final ranking is assigned. Complexity, completion, quality
 ## Evidence and status
 
 - README expanded after inspecting server, package configuration and ignore rules.
-- README read-back verification pending in current workflow.
+- README read-back verified after commit.
 - No application source code was changed.
 - No runtime, endpoint, security or deployment test is claimed.
 - No license file was identified; unrestricted reuse should not be assumed.
