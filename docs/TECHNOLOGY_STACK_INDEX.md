@@ -95,3 +95,14 @@ These are child-level associations, not a claim that every Arcade Lab game uses 
 | Bubble Blast | HTML, CSS, JavaScript, Canvas 2D, Web Audio API, localStorage | Adapted MIT-licensed game; preserve upstream attribution and license. |
 
 **Evidence limitation:** The table records APIs used in these inspected pages, not verified browser compatibility, runtime test results or universal Arcade Lab architecture. See each child audit for specific QA boundaries.
+
+
+## Arcade Lab — Child-game technology evidence, batch 02 (23 Dec 2026)
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| Brick Breaker | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, Web Audio API, localStorage | Paddle/ball game with multi-ball and timed power-ups; local best only; no backend. |
+| Space Invaders | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, ResizeObserver, Pointer Events, Web Audio API, localStorage | Wave shooter with enemy projectiles, shields and timed power-ups; local best only; no backend. |
+| Neon Snake | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, Web Audio API, localStorage | 24×24 grid simulation with fixed-step movement and local best; no backend. |
+
+All three are separate standalone implementations. These associations do not imply automated test coverage or verified browser compatibility; see their individual source audits.
