@@ -57,7 +57,7 @@
 | 39 | Calculator | calculator | calculator.md | Record exists / reconcile | Verify current state |
 | 40 | Expense Tracker | expense-tracker | expense-tracker.md | Record exists / reconcile | Verify current state |
 | 41 | To-Do App | todo | todo-app.md | Record exists / reconcile | Verify current state |
-| 42 | Notes App | notes | notes-app.md | Record exists / reconcile | Verify current state |
+| 42 | Notes App | notes | notes-app.md | README expanded; source reviewed | Runtime/mobile QA and final audit scoring pending |
 | 43 | Quiz App | quiz | quiz-app.md | Record exists / reconcile | Verify current state |
 | 44 | Weather App | weather | weather-app.md | Record exists / reconcile | Verify current state and API dependency |
 | 45 | REST API | rest-api | rest-api.md | Record exists / reconcile | Verify endpoints, persistence, auth and tests |
