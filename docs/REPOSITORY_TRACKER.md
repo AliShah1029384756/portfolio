@@ -162,3 +162,30 @@ Do not ask the owner to manually patch every page. Make safe direct changes wher
 Before working on any repository, check this file first. If it is already marked **DONE**, **DOCUMENTED**, **FROZEN**, or **DOCUMENTATION COMPLETE / VERIFIED**, do not repeat the same work unless there is a new concrete reason.
 
 For the public-presence audit, update the **Portfolio Presence Audit — Progress Log** after each meaningful batch so the next session can resume from a known point without repeating completed work.
+
+
+## Project Knowledge Base Reconciliation — Progress Log (23 Dec 2026)
+
+The central project documentation system has been established in `docs/PROJECT_KNOWLEDGE_BASE.md`, with the catalogue, standard record template, ranking framework and new-project intake workflow.
+
+### Source reconciliation completed in this batch
+
+- Inspected the actual archive repository tree and confirmed the existing detailed-record filenames.
+- Re-read the 46-entry original portfolio registry and the legacy 31-repository tracker.
+- Confirmed that the 31-repository tracker is a historical snapshot, not a current complete inventory.
+- Created initial source-backed records:
+  - `repositories/spanish-seekho.md`
+  - `repositories/visionspeak.md`
+  - `repositories/bithat-boys-school-website.md`
+- The records deliberately leave rankings unassigned pending runtime and evidence validation.
+- Confirmed that Spanish Seekho's README describes a developing independent curriculum, not CEFR accreditation; its offline, RTL, speech and accessibility behavior still needs testing.
+- Confirmed that VisionSpeak's browser preview is illustrative and does not run the original YOLO model or Windows speech engine.
+- Confirmed that the Bi’that website README contains an email marked as requiring school confirmation; institutional content approval remains a release gate.
+
+### Next actions
+
+1. Reconcile the remaining catalogue file mappings against the actual directory.
+2. Create and verify missing records in batches, prioritizing flagship/personal projects and student-mentored projects with strict attribution.
+3. Inspect source repositories and demo code before assigning any quality scores.
+4. Reconcile the tracker against the current account repository inventory only after the complete inventory is fetched.
+5. Keep the old 31-repository map explicitly labelled as a historical snapshot until that work is complete.
