@@ -22,16 +22,16 @@
 | 4 | Bi’that Boys Higher Secondary School | bithat-boys-school | bithat-boys-school-website.md | **Initial record created; approval/QA pending** | Confirm school-approved content, contact details and live behavior |
 | 5 | EduConnect | educonnect | educonnect.md | Record exists / reconcile | Verify current state and contribution |
 | 6 | VisionSpeak | visionspeak | visionspeak.md | **Initial record created; runtime QA pending** | Execute Windows setup, camera, YOLO and voice workflow |
-| 7 | SmartAttend AI | smartattend-ai | smartattend-ai.md | Missing detailed record | Preserve student-built / mentored attribution |
+| 7 | SmartAttend AI | smartattend-ai | smartattend-ai.md | **Initial source-backed record created; QA pending** | Verify Windows runtime, LBPH accuracy, consent and local data security |
 | 8 | ClinicOS | clinicos | ClinicOS.md / clinicOS.md | Consolidate duplicates | Reconcile and retain one canonical record |
 | 9 | SchoolIEP | schooliep | schoolIEP.md / schooliep.md | Consolidate duplicates | Reconcile and retain one canonical record |
-| 10 | CareBridge | carebridge | carebridge.md | Missing detailed record | Preserve student-built attribution; verify safety scope |
-| 11 | BODY ATLAS | body-atlas | body-atlas.md | Missing detailed record | Preserve student-built attribution; inspect learning workflows |
-| 12 | AI Facial Expression Recognition | facial-expression | facial-expression.md | Missing detailed record | Preserve student-built attribution; distinguish sample preview from inference |
+| 10 | CareBridge | carebridge | carebridge.md | **Initial source-backed record created; QA pending** | Review PHP security, admin protection and clinical/privacy boundaries |
+| 11 | BODY ATLAS | body-atlas | body-atlas.md | **Initial source-backed record created; QA pending** | Verify Flask/SQLite runtime and biology content accuracy |
+| 12 | AI Facial Expression Recognition | facial-expression | facial-expression.md | **Initial source-backed record created; QA pending** | Verify DeepFace/OpenCV runtime, privacy and model limitations |
 | 13 | Personal AI Agent | personal-ai-agent | personal-ai-agent.md | Missing detailed record | Inspect exact implementation; do not infer capabilities from name |
-| 14 | WordWise | wordwise | wordwise.md | Missing detailed record | Preserve student-built attribution; inspect APIs and browser features |
-| 15 | AI Smart IQ Analyzer | iq-test | ai-smart-iq-analyzer.md | Missing detailed record | Preserve student-built attribution; avoid psychometric overclaim |
-| 16 | VisionSpeak — Student Project | visionspeak-student | visionspeak-student.md | Missing detailed record | Keep separate from personal VisionSpeak |
+| 14 | WordWise | wordwise | wordwise.md | **Initial source-backed record created; QA pending** | Verify API coverage, browser speech, PDF/OCR and mobile accessibility |
+| 15 | AI Smart IQ Analyzer | iq-test | ai-smart-iq-analyzer.md | **Initial source-backed record created; QA pending** | Review quiz logic; retain explicit non-psychometric limitation |
+| 16 | VisionSpeak — Student Project | visionspeak-student | visionspeak-student.md | **Evidence-limited record created; original source missing** | Recover student repository and verify implementation; keep separate from personal VisionSpeak |
 | 17 | P2P Communication System | p2p | p2p-communication-system.md | Record exists / reconcile | Verify current source and technical design |
 | 18 | Computer Networks — Multiplayer Chess | computer-networks | computer-networks-multiplayer-chess.md | Relationship review | Compare with university chess record and archive |
 | 19 | Compiler Project | compiler | compiler-project.md | Record exists / reconcile | Verify language phases and current source |
