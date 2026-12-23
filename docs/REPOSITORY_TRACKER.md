@@ -570,3 +570,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
 - **Arcade Lab child audits:** 17 of 28 complete; 11 remain. Parent audit remains complete.
 - **Next batch:** choose the next three unaudited child folders from the live repository inventory and inspect their source before documenting.
+
+
+### Arcade Lab Child Audit Batch 06 — Bubble Blast, Minesweeper and Neon Maze (23 Dec 2026)
+
+- Reconciled the live 28-folder game inventory against both child README and central audit files before choosing this batch. Air Hockey and Brick Breaker already had dedicated READMEs and central audits, so they were not duplicated.
+- Bubble Blast: its central audit already existed, including upstream attribution and MIT provenance. Completed the missing child README. Source review confirms staggered-grid bubble shooter, group matching, unsupported-cluster removal, combo scoring, three limited power-ups, level/row progression and local best score. QA priorities include unguarded localStorage access, canvas accessibility and background-tab lifecycle.
+- Minesweeper: verified Easy 9×9/10 mines, Medium 12×12/22 mines and Hard 16×16/40 mines; first-click plus adjacent-cell safety, number clues, flood fill, reveal/flag modes and elapsed timer. QA priorities include grid keyboard navigation/accessibility and timer behavior in background tabs.
+- Neon Maze: verified randomized DFS maze carving, BFS farthest-cell exit placement, five mazes, energy-orb gating, per-level countdowns, keyboard/D-pad movement, pause and local best full-run time. QA priorities include generated-maze reachability, timer transitions and mobile D-pad ergonomics.
+- Added three child READMEs (Bubble Blast, Minesweeper, Neon Maze) and two new individual source audits (Minesweeper, Neon Maze). Bubble Blast's existing audit was reused rather than duplicated.
+- Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
+- **Arcade Lab child audits:** 19 of 28 complete; 9 remain. Parent audit remains complete.
+- **Next batch:** select the next three unaudited child folders from the live repository inventory, checking both README and central audit coverage first.
