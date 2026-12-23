@@ -285,3 +285,14 @@ The following child games now have individual source-backed records. Arcade Lab 
 | Sling Puck | [Source audit](repositories/arcade-lab-sling-puck.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sling-puck/README.md) |
 
 **Current child audit coverage:** 14 of 28 complete; 14 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and central indexes changed; game source and mechanics remain untouched.
+
+
+### Arcade Lab — Child Game Audit Batch 05 (23 Dec 2026)
+
+| Child game | Individual source audit | Game README |
+|---|---|---|
+| 2048 | [Source audit](repositories/arcade-lab-2048.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/2048/README.md) |
+| Bounce Quest | [Source audit](repositories/arcade-lab-bounce-quest.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/bounce-quest/README.md) |
+| Fruit Frenzy | [Source audit](repositories/arcade-lab-fruit-frenzy.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/fruit-frenzy/README.md) |
+
+**Current child audit coverage:** 17 of 28 complete; 11 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and central indexes changed; game source and mechanics remain untouched.
