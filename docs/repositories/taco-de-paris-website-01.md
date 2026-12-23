@@ -1,0 +1,88 @@
+# TACO DE PARIS — Website 01
+
+> **Record status:** Repository-inspected; live behavior and stakeholder acceptance require a fresh release check.  
+> **Primary category:** Client, Friend & Community Deliverables  
+> **Canonical repository:** https://github.com/AliShah1029384756/taco-de-paris-website  
+> **Project location:** Repository root  
+> **Live website:** https://alishah1029384756.github.io/taco-de-paris-website/
+
+## 1. Identity, ownership and delivery context
+
+- **Deliverable:** Original TACO DE PARIS restaurant website (Website 01).
+- **Recipient / stakeholder:** TACO DE PARIS, Málaga, Spain.
+- **Creator role:** Website design and development by the user, based on the project context.
+- **Relationship to Website 02:** A distinct earlier website experience. Website 02 is maintained in the separate `website-02/` directory and must not replace or be merged into this record.
+- **Lifecycle:** Published as a static GitHub Pages website; current stakeholder selection/acceptance and maintenance responsibility: **Unknown — verify**.
+- **Ranking:** Not assigned.
+
+## 2. Product summary
+
+A mobile-first restaurant information and ordering website for a takeaway/delivery business in Málaga. It presents restaurant details, a category-based food menu, service rules and a WhatsApp-based order handoff. It is a static front-end experience rather than an online payment or restaurant-management platform.
+
+## 3. Verified scope and features
+
+The repository README and root source identify:
+
+- Responsive landing page and mobile navigation.
+- Spanish / English language selector with remembered preference.
+- Restaurant information, opening hours and takeaway/delivery details.
+- Category-based menu with product descriptions and EUR prices.
+- Cart interactions: add items, adjust quantities, remove items and calculate subtotal.
+- Pickup and delivery order types.
+- Delivery-only €10 minimum and required delivery address.
+- Delivery area stated as within 3 km; delivery fee is confirmed by the restaurant rather than fabricated.
+- WhatsApp order summary sent to **+34 622 456 838**.
+- Cash/card payment preference; no online payment processing.
+- Search/social metadata, Restaurant structured data, `robots.txt` and `sitemap.xml`.
+- Keyboard focus styling, skip navigation and reduced-motion support, as described by the README.
+
+## 4. Verified business information encoded in project documentation
+
+- Business: TACO DE PARIS.
+- Address: C/ Puerta de Buenaventura, 2, Málaga, Spain.
+- Opening schedule: daily, 15:00–07:00 the following day.
+- Service: takeaway and delivery; no dine-in.
+- Delivery area: within 3 km; €10 minimum for delivery only.
+- Pickup: no minimum order.
+- Payment preference: cash and card.
+- Halal options are stated; no formal certification claim is made.
+- WhatsApp: +34 622 456 838.
+
+These are repository-documented business facts, not independently re-confirmed operational details for the current date. Confirm with the restaurant before future content changes.
+
+## 5. Technology and architecture
+
+- HTML, CSS and vanilla JavaScript.
+- Static GitHub Pages hosting; no backend, paid API or runtime dependency is described.
+- Root files include `index.html`, `styles.css`, `app.js`, `assets/`, `robots.txt` and `sitemap.xml`.
+- A GitHub Actions workflow checks JavaScript syntax and required menu/ordering hooks on pushes and pull requests to `main`, according to the README.
+
+## 6. Evidence boundaries
+
+- Source/README evidence supports the implemented feature descriptions.
+- A successful build is not required for the static root implementation, but actual device/browser testing was not performed as part of this archive pass.
+- Current ordering delivery, menu accuracy, WhatsApp handoff, accessibility, performance and business acceptance: **Unknown — verify**.
+- Do not describe this as an online payment gateway, POS, delivery dispatch system or restaurant backend.
+
+## 7. Remaining verification
+
+1. Re-test the complete mobile navigation and cart/order journey on current Android and desktop browsers.
+2. Verify all product names, prices, descriptions and availability with the restaurant.
+3. Confirm hours, delivery radius, minimum order, address and WhatsApp number before publication changes.
+4. Verify language completeness and keyboard/screen-reader behavior.
+5. Confirm the latest GitHub Pages deployment and social preview rendering.
+6. Record stakeholder approval and ongoing maintenance ownership if available.
+
+## 8. Portfolio relevance
+
+Potential evidence for responsive restaurant websites, bilingual UI, menu data presentation, front-end cart state, form validation, WhatsApp conversion flow, static deployment and stakeholder-specific delivery.
+
+## 9. Ranking
+
+**Overall score:** Not assigned.  
+**Confidence:** Medium for repository structure and documented feature scope; live operation, content currency, accessibility and stakeholder acceptance still require verification.  
+**Potential fit:** Frontend Development, Responsive Web, Small-Business Websites, Static Deployment.
+
+## 10. Change log
+
+- 2026-12-23 — Initial canonical record created after inspecting repository README, root source and Website 02 separation.
