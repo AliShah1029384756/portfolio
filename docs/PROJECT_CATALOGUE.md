@@ -227,3 +227,13 @@ The detailed records for the following six projects now include a structured tec
 Cross-project lookup: [TECHNOLOGY_STACK_INDEX.md](TECHNOLOGY_STACK_INDEX.md).
 
 **Coverage status:** This is the first six-project technology pass, not completion of the full archive. Exact dependency versions, IDE/editor usage, detailed API providers, package call sites and runtime behavior remain to be verified where noted. Continue project-by-project; do not bulk-apply inferred stacks.
+
+
+### Arcade Lab — Car Parking Challenge (23 Dec 2026)
+
+- Added a source-backed child audit for Car Parking Challenge at `repositories/arcade-lab-car-parking.md`.
+- Verified five hand-authored courses, parking-bay position/orientation checks, 1.5-second stationary alignment, collision/hit tracking, timer, keyboard and pointer/touch controls, pause/restart, visibility pause and Web Audio tones.
+- Recorded the implementation as a standalone HTML/CSS/vanilla JavaScript Canvas 2D game with no backend, account or persistence layer.
+- Identified a render-order issue that erases the intended parking progress bar, an uncancelled delayed transition, simplified collision rollback, and unverified mobile/accessibility/gameplay QA.
+- No game source code changed; audit is static and provisional.
+- **Arcade Lab child audits:** 2 of 28 complete; 26 remain. Parent audit remains complete.
