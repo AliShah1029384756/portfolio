@@ -318,3 +318,14 @@ The following child games now have individual source-backed records. Arcade Lab 
 | Reflex Race | [Source audit](repositories/arcade-lab-reflex-race.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/reflex-race/README.md) |
 
 **Current child audit coverage:** 22 of 28 complete; 6 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and central indexes changed; game source and mechanics remain untouched.
+
+
+### Arcade Lab — Child Game Audit Batch 08 (23 Dec 2026)
+
+| Child game | Individual source audit | Game README |
+|---|---|---|
+| Sky Hopper | [Source audit](repositories/arcade-lab-sky-hopper.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sky-hopper/README.md) |
+| Sliding Puzzle | [Source audit](repositories/arcade-lab-sliding-puzzle.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sliding-puzzle/README.md) |
+| Space Impact | [Source audit](repositories/arcade-lab-space-impact.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/space-impact/README.md) |
+
+**Current child audit coverage:** 25 of 28 complete; 3 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and central indexes changed; game source and mechanics remain untouched.
