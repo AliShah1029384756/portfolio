@@ -21,7 +21,7 @@
 | 1 | `Fyp-Autismart` | Final/public FYP flagship | **DOCUMENTATION COMPLETE / VERIFIED** | Freeze; revisit only if deployment/docs change |
 | 2 | `AutiSmart` | Personal/experimental FYP version | **HOLD** | Do not mix with final FYP; revisit only if needed |
 | 3 | `ClinicOS` | Therapy operations full-stack project | **README / API DOCS RECONCILED; SOURCE REVIEWED** | Auth integration, frontend workflows, authorization and runtime QA pending |
-| 4 | `SchoolIEP` | Education/IEP workflow full-stack prototype | **README / API / PHASE REPORT RECONCILED; SOURCE REVIEWED** | Auth issuer, RBAC, frontend integration, data relationships, tests and runtime QA pending |
+| 4 | `SchoolIEP` | Education/IEP workflow full-stack prototype | **README / API / PHASE REPORT + CENTRAL AUDIT RECONCILED; VERIFIED** | Auth issuer, RBAC, frontend integration, data relationships, tests and runtime QA pending |
 | 5 | `EduConnect` | Student-support full-stack prototype | **README EXPANDED / SOURCE REVIEWED** | Persistence, auth, email, security and runtime QA pending |
 | 6 | `educore-open-learning-hub` | Public open-learning platform | **DOCUMENTED** | Freeze |
 | 7 | `fast-nuces-resources` | FAST-specific resource hub | **DOCUMENTED** | UI polish later; otherwise freeze |
