@@ -211,3 +211,19 @@ The remaining five coursework folders already had canonical records; those recor
 - P2P Communication System → `repositories/p2p-communication-system.md`.
 
 **Chess duplicate resolution:** The standalone `chess-game` repository and `university-course-projects/Chess Game/` are duplicate storage of one codebase (matching Git blob SHAs for key files). They remain one canonical record. `university-course-projects/Computer Networks/CN_proj/` is a separate codebase with a different app entry point and expanded rooms/spectator/chat implementation, so it has its own record. This resolves the two similarly named multiplayer chess entries without inflating the project count.
+
+
+## Technology documentation — first verified batch (23 Dec 2026)
+
+The detailed records for the following six projects now include a structured technology/tooling inventory, with unknown editors, package versions and unverified integrations explicitly marked rather than guessed:
+
+- Spanish Seekho — HTML/CSS/vanilla JavaScript, localStorage, Service Worker API, browser speech synthesis, GitHub Pages; Word Explorer providers pending direct source verification.
+- VisionSpeak — Python 3.11 target, Streamlit, OpenCV, Ultralytics YOLO11n, pyttsx3, Windows 10; browser preview is not the original runtime.
+- TACO DE PARIS Website 01 — HTML/CSS/vanilla JavaScript, localStorage, WhatsApp handoff, GitHub Pages, GitHub Actions checks.
+- TACO DE PARIS Website 02 — HTML/CSS/vanilla JavaScript, localStorage, WhatsApp handoff, GitHub Pages.
+- Bi’that Boys Higher Secondary School Website — HTML/CSS/JavaScript, Web App Manifest, JSON content files, GitHub Pages and GitHub Actions deployment.
+- EduConnect — Node.js, Express.js, MongoDB/Mongoose, JWT/bcrypt, security middleware/utilities, Nodemailer and Multer; its GitHub Pages preview is sample-data only and does not establish backend deployment.
+
+Cross-project lookup: [TECHNOLOGY_STACK_INDEX.md](TECHNOLOGY_STACK_INDEX.md).
+
+**Coverage status:** This is the first six-project technology pass, not completion of the full archive. Exact dependency versions, IDE/editor usage, detailed API providers, package call sites and runtime behavior remain to be verified where noted. Continue project-by-project; do not bulk-apply inferred stacks.
