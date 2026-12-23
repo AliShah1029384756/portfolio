@@ -1,81 +1,35 @@
-# Repository Documentation Archive
+# Project Documentation & Knowledge Archive
 
-This folder is the working documentation archive for the GitHub portfolio ecosystem.
+This repository is the working source of truth for project audits, repository status, project selection, and future portfolio decisions.
 
-## Purpose
+## Start here
 
-This repository is no longer being treated as the final public portfolio. Its current purpose is to preserve a structured record of repositories that have been audited, improved, frozen, or intentionally deferred.
+1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
+2. [Project Catalogue](PROJECT_CATALOGUE.md) — index of the 46 projects currently listed in the original portfolio, plus reconciliation work for newer projects.
+3. [Project Documentation Template](PROJECT_DOCUMENTATION_TEMPLATE.md) — the required detailed record structure for every distinct project.
+4. [Project Ranking Framework](PROJECT_RANKING_FRAMEWORK.md) — consistent evidence-based scoring and purpose-specific selection.
+5. [New Project Intake Workflow](NEW_PROJECT_INTAKE.md) — mandatory process for adding every future project or meaningful update.
+6. [Master Repository Tracker](REPOSITORY_TRACKER.md) — repository-level status and next action.
+7. [Detailed repository records](repositories/) — project-by-project evidence and audit notes.
 
-The archive exists so future profile/portfolio work can be derived from documented facts instead of repeatedly re-inspecting every repository.
+## Why this archive exists
 
-## Master Tracker
+The goal is to maintain a complete, evidence-backed record of the owner's projects so projects can be selected efficiently for CVs, portfolios, GitHub profiles, applications, case studies, presentations, teaching, mentorship, and future opportunities.
 
-The complete current **31-repository status map** is maintained in [`REPOSITORY_TRACKER.md`](REPOSITORY_TRACKER.md).
+A project being documented does not automatically make it a flagship project. Selection depends on the intended audience, verified functionality, ownership, quality, relevance, and evidence.
 
-**Rule:** check the tracker before touching a repository. If a repository is already marked `DONE`, `DOCUMENTED`, or `FROZEN`, do not repeat the same work unless there is a new concrete reason.
+## Documentation rules
 
-## Documentation Rules
+- Maintain one canonical record for each distinct project.
+- Record purpose, audience, features, technical architecture, important modules, workflows, ownership, status, limitations, tests, security/privacy, deployment, evidence, portfolio value, ranking, and future work where applicable.
+- Distinguish personal, team, coursework, mentored/student-built, experimental, and collection projects accurately.
+- Never claim a simulated demo is the original deployed application.
+- Mark unknown information as requiring verification; do not invent facts.
+- Update the detailed record, catalogue, and tracker in the same work cycle after meaningful changes.
+- Keep secrets and private data out of documentation.
 
-For each repository, record:
+## Status
 
-- Purpose and audience
-- Main features
-- Technology/architecture
-- Important modules
-- Current repository status
-- Changes made by the assistant
-- Important commits
-- Known limitations
-- Security/privacy considerations
-- Portfolio value
-- Whether it is a standalone showcase or part of a larger collection
-- Future work that is actually worthwhile
+The catalogue is an inventory and reconciliation worklist. The 46 entries in the original portfolio registry are not assumed to be 46 equally independent or complete projects. Source-level verification and documentation coverage are still in progress.
 
-## Status Labels
-
-- **DONE** — meaningful audit/improvement completed
-- **DOCUMENTED** — documentation completed; code intentionally unchanged
-- **FROZEN** — inspected and intentionally left unchanged because further edits were not justified
-- **ACTIVE** — known improvement work remains
-- **HOLD** — intentionally deferred
-- **FINAL** — reserved for the final profile/portfolio repositories
-- **HUB** — documentation/index repository rather than a project showcase
-
-## Current Priority
-
-Only these areas currently require meaningful attention:
-
-1. `Fyp-Autismart` — final runtime/security/deployment verification.
-2. `syed-muhammad-ali-naqvi` — intentionally HOLD for the later 3D/interactive redesign.
-3. `AliShah1029384756` — final GitHub profile update after the repository audit is stable.
-
-Everything else should be treated according to the master tracker rather than repeatedly re-audited.
-
-## Portfolio Relationship
-
-Some individual repositories also appear inside `university-course-projects`. The standalone repository is treated as the primary showcase when it exists; the collection repository remains the academic archive.
-
-Examples:
-
-- `p2p-communication-system` → standalone networking showcase + included in academic collection
-- `compiler-project` → standalone compiler showcase + included in academic collection
-
-Do not duplicate improvement work simply because a project appears in both places.
-
-## Final Profile Workflow
-
-When the final GitHub profile and premium portfolio are updated:
-
-1. Read the master repository tracker first.
-2. Read the relevant per-repository documentation.
-3. Select the strongest projects based on current goals.
-4. Reuse only documented, proof-backed facts.
-5. Verify only facts that may have changed.
-6. Update `AliShah1029384756` profile repository.
-7. Update `syed-muhammad-ali-naqvi` as the premium interactive/3D portfolio.
-
-## Maintenance Rule
-
-Whenever a repository receives a meaningful change, update its per-repository documentation **and** the master tracker in the same work cycle.
-
-This archive should remain the single working source for future portfolio/profile work.
+The repository tracker contains an older 31-repository snapshot. It must be reconciled against the current GitHub account and project catalogue before it is treated as a complete current inventory.
