@@ -21,7 +21,7 @@
 | 1 | `Fyp-Autismart` | Final/public FYP flagship | **DOCUMENTATION COMPLETE / VERIFIED** | Freeze; revisit only if deployment/docs change |
 | 2 | `AutiSmart` | Personal/experimental FYP version | **HOLD** | Do not mix with final FYP; revisit only if needed |
 | 3 | `ClinicOS` | Therapy operations full-stack project | **README / API DOCS RECONCILED; SOURCE REVIEWED** | Auth integration, frontend workflows, authorization and runtime QA pending |
-| 4 | `SchoolIEP` | Education/IEP platform | **DONE** | Freeze |
+| 4 | `SchoolIEP` | Education/IEP workflow full-stack prototype | **README / API / PHASE REPORT RECONCILED; SOURCE REVIEWED** | Auth issuer, RBAC, frontend integration, data relationships, tests and runtime QA pending |
 | 5 | `EduConnect` | Student-support full-stack prototype | **README EXPANDED / SOURCE REVIEWED** | Persistence, auth, email, security and runtime QA pending |
 | 6 | `educore-open-learning-hub` | Public open-learning platform | **DOCUMENTED** | Freeze |
 | 7 | `fast-nuces-resources` | FAST-specific resource hub | **DOCUMENTED** | UI polish later; otherwise freeze |
@@ -422,3 +422,14 @@ No item is marked complete until its fix is committed and the relevant verificat
 - No patient model/caregiver-to-patient mapping, automated tests, CI or verified production backend deployment found.
 - Consolidated duplicate audit filenames by making ClinicOS.md canonical and marking clinicOS.md as a legacy pointer; no archive record deleted.
 - Application source unchanged. Numeric ranking deferred; ClinicOS remains supporting healthcare full-stack evidence, not a production-ready clinic platform.
+
+
+### SchoolIEP — Source audit and documentation reconciliation (23 Dec 2026)
+
+- Inspected README, API/project/setup docs, roadmap, historical phase report, module reuse map, manifests, backend bootstrap, auth middleware, five Mongoose models, five route modules, and primary frontend screens.
+- Corrected README and API reference to reflect current source: 32 JWT-protected route handlers, five models and five domain route groups.
+- No login/signup/token-issuing route, user model, role middleware or record-ownership checks. JWT middleware only verifies a token supplied from elsewhere.
+- Frontend has four screens with hard-coded demo figures/form controls; no API client, authentication context or backend calls found.
+- IEP stores studentName as text, not Student ObjectId reference; old docs described richer schema than source.
+- Corrected historical phase report's “100% complete / production ready” wording and flagged old API/setup docs that refer to missing functionality.
+- Canonical audit is schooliep.md; existing schoolIEP.md retained as legacy pointer. Application source unchanged; runtime/mobile/security tests not performed.
