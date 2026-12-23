@@ -324,3 +324,13 @@ The records now specify canonical taxonomy, secondary tags, live/repository link
 README-reported resource/project counts were not promoted to verified metrics. No formal ranking scores were assigned. Link freshness, accessibility, mobile QA and live deployment remain to be checked.
 
 Next: document and reconcile remaining education-oriented products such as EduConnect and other course/resource collections, then audit the university archive's individual coursework deliverables for standalone canonical records.
+
+
+### Education Product Records — Additional Reconciliation (23 Dec 2026, batch 5 extension)
+
+Updated two existing records after re-reading their current READMEs and package/source evidence:
+
+- `repositories/spanish-seekho.md` — classified under Education, Learning Hubs & Resources as an independent Spanish-learning product; formal score remains unassigned.
+- `repositories/educonnect.md` — classified as an earlier full-stack EdTech/student-support platform. The portfolio browser preview is explicitly documented as standalone sample data, not connected to the original backend/auth/email. The package test script is a placeholder that exits with an error; production deployment and test coverage remain unverified.
+
+These are separate from EduCore's broad resource discovery, FAST-NUCES Resources, and the Web Development curriculum family. No ranking scores assigned.
