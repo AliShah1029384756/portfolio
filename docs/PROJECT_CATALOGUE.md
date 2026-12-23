@@ -237,3 +237,18 @@ Cross-project lookup: [TECHNOLOGY_STACK_INDEX.md](TECHNOLOGY_STACK_INDEX.md).
 - Identified a render-order issue that erases the intended parking progress bar, an uncancelled delayed transition, simplified collision rollback, and unverified mobile/accessibility/gameplay QA.
 - No game source code changed; audit is static and provisional.
 - **Arcade Lab child audits:** 2 of 28 complete; 26 remain. Parent audit remains complete.
+
+
+### Arcade Lab — Child Game Audit Batch (23 Dec 2026)
+
+The following child games now have individual source-backed records. Arcade Lab remains one parent repository/product; child games are separate deliverables, not additional repositories.
+
+| Child game | Individual audit | Source-backed scope |
+|---|---|---|
+| Bubble Blast | [Audit](repositories/arcade-lab-bubble-blast.md) | MIT-adapted bubble shooter; attribution and license preserved |
+| Car Parking Challenge | [Audit](repositories/arcade-lab-car-parking.md) | Five-course precision-parking Canvas game |
+| Rapid Roll | [Audit](repositories/arcade-lab-rapid-roll.md) | Procedural endless track survival, hazards and local best |
+| Neon Rail Rush | [Audit](repositories/arcade-lab-neon-rail-rush.md) | Three-lane runner, pickups, challenges, local economy and responsive controls |
+| Air Hockey | [Audit](repositories/arcade-lab-air-hockey.md) | CPU and local two-player first-to-five Canvas sports game |
+
+**Current child audit coverage:** 5 of 28 complete; 23 remain. The parent audit is complete. All five child assessments are static-source audits; browser/device QA is still pending unless a later QA record explicitly says otherwise. No game mechanics/source were modified in this batch. Air Hockey also received its first dedicated child README.
