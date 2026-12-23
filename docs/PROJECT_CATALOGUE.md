@@ -16,7 +16,7 @@
 
 | # | Project | Registry ID | Record file | Current documentation state | Next action |
 |---:|---|---|---|---|---|
-| 1 | AutiSmart | autismart | fyp-autismart.md / separate personal record TBD | Relationship review | Keep final team FYP distinct from personal experiment |
+| 1 | AutiSmart | autismart | fyp-autismart.md + autismart-personal-experiment.md | **Two separate records created; QA pending** | Preserve team FYP vs personal experiment; validate runtime, model evidence and contribution |
 | 2 | Spanish Seekho | spanish-seekho | spanish-seekho.md | **Initial record created; QA pending** | Verify offline/PWA, RTL, TTS, accessibility and curriculum coverage |
 | 3 | EduCore Open Learning Hub | educore | educore-open-learning-hub.md | Record exists / reconcile | Verify current platform and content |
 | 4 | Bi’that Boys Higher Secondary School | bithat-boys-school | bithat-boys-school-website.md | **Initial record created; approval/QA pending** | Confirm school-approved content, contact details and live behavior |
@@ -70,12 +70,13 @@ Add these as separate records only after confirming their canonical repository, 
 - TACO DE PARIS Website 02 — separate website design within the existing restaurant website repository.
 - Arcade Lab and its individual games — document the arcade as a product/hub, and each substantial standalone game separately where it has its own meaningful scope.
 - ALI — Beyond the Screen 3D profile website — separate from the original portfolio.
+- Personal AutiSmart experimental repository — documented separately from the team FYP in `repositories/autismart-personal-experiment.md`.
 - Any other newly created websites, games, applications, APIs, or experiments.
 
 ## Completion checklist
 
 - [ ] Reconcile all 46 entries against GitHub repositories and live demos.
-- [ ] Resolve AutiSmart identity and ownership.
+- [x] Resolve AutiSmart identity boundary: final team FYP and personal experimental repository have separate canonical records. Individual contribution and runtime evidence still require deeper validation.
 - [ ] Consolidate ClinicOS duplicate records.
 - [ ] Consolidate SchoolIEP duplicate records.
 - [ ] Resolve the two multiplayer chess entries.
