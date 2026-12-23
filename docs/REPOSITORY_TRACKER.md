@@ -32,7 +32,7 @@
 | 12 | `university-course-projects` | Academic project archive | **FROZEN** | Freeze |
 | 13 | `university-course-projects-hub` | Academic archive presentation layer | **FROZEN** | Freeze |
 | 14 | `ecommerce-website` | Full-stack e-commerce coursework | **DONE** | Freeze; testing can be future enhancement |
-| 15 | `auth-app` | Authentication/testing/CI-CD proof | **DONE** | Freeze unless test verification changes |
+| 15 | `auth-app` | Express authentication + automated testing coursework | **README EXPANDED / SOURCE REVIEWED** | Runtime/test rerun, security and Jenkins evidence verification pending |
 | 16 | `bank-testing` | Java/JUnit QA automation | **FROZEN** | Freeze |
 | 17 | `p2p-communication-system` | Networking/P2P showcase | **DONE** | Freeze |
 | 18 | `compiler-project` | Compiler-design technical proof | **DOCUMENTED** | Freeze; visual/sample-output polish optional |
@@ -389,3 +389,12 @@ The master audit and remediation register is now available at [`GITHUB_PROFESSIO
 - P2: merge case-only ClinicOS and SchoolIEP documentation duplicates; review bank-testing large media/build artifacts; expand auth-app ignore rules; resolve 3D profile repo overlap and TEST-PR1 purpose.
 
 No item is marked complete until its fix is committed and the relevant verification is recorded.
+
+
+### Auth App — Source-backed documentation update (23 Dec 2026)
+
+- Expanded the repository README and central audit record after inspecting the Express app, routes, controller, validators, EJS views, package manifest and test sources.
+- Confirmed bcryptjs hashing, in-memory user storage, basic validation, and 19 unit + 20 integration test cases in source.
+- Corrected the evidence boundary: login does not create a session/token; express-session is declared but unused; Jenkins is documented as a setup example, with no committed Jenkinsfile/workflow found.
+- README's historical 39-pass claim was retained only as a historical claim; tests were not rerun during this pass.
+- Application source was not changed. Runtime, security and CI verification remain open.
