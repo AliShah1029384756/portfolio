@@ -21,7 +21,7 @@
 | 3 | EduCore Open Learning Hub | educore | educore-open-learning-hub.md | Record exists / reconcile | Verify current platform and content |
 | 4 | Bi’that Boys Higher Secondary School | bithat-boys-school | bithat-boys-school-website.md | **Initial record created; approval/QA pending** | Confirm school-approved content, contact details and live behavior |
 | 5 | EduConnect | educonnect | educonnect.md | README expanded; source reviewed | Runtime, persistence, security and attribution QA pending |
-| 6 | VisionSpeak | visionspeak | visionspeak.md | **Initial record created; runtime QA pending** | Execute Windows setup, camera, YOLO and voice workflow |
+| 6 | VisionSpeak | visionspeak | visionspeak.md | **README + SOURCE AUDIT COMPLETE** | Windows setup, webcam, model, voice, performance and accuracy QA pending |
 | 7 | SmartAttend AI | smartattend-ai | smartattend-ai.md | **Initial source-backed record created; QA pending** | Verify Windows runtime, LBPH accuracy, consent and local data security |
 | 8 | ClinicOS | clinicos | ClinicOS.md | **Canonical source audit updated; duplicate redirected** | Complete runtime, auth integration, authorization and mobile QA |
 | 9 | SchoolIEP | schooliep | schooliep.md | **Canonical source audit updated; duplicate redirected** | Auth issuer, RBAC, frontend integration, data model and runtime QA |
