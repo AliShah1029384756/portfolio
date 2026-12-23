@@ -48,7 +48,7 @@
 | 30 | Student Management System | student-management | student-management-system.md | Relationship review | Inspect academic collection and actual implementation |
 | 31 | Snake Game | snake | snake-game.md | Missing detailed record | Inspect current demo and implementation |
 | 32 | Student Result Calculator | student-result | student-result-calculator.md | Missing detailed record | Preserve student-built attribution; inspect offline and PDF behavior |
-| 33 | Auth App | auth-app | auth-app.md | Record exists / reconcile | Verify auth scope, tests and CI evidence |
+| 33 | Auth App | auth-app | auth-app.md | README expanded; source reviewed | Runtime/test rerun, security and Jenkins evidence verification pending |
 | 34 | Web Dev Learning Hub | webtrack | web-dev-learning-hub.md | Record exists / reconcile | Verify hub vs learning-track relationship |
 | 35 | FAST-NUCES Resource Hub | resource-hub | fast-nuces-resources.md | Record exists / reconcile | Verify current content and audience |
 | 36 | High-Impact Student Projects Hub | high-impact-hub | high-impact-student-projects-hub.md | Record exists / reconcile | Verify relationship to content repository |
