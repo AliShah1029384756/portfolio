@@ -139,3 +139,14 @@ These are source-level technology associations only. They do not establish brows
 | Fruit Frenzy | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, ResizeObserver, localStorage, Web Audio API, optional Vibration API | Four-mode swipe arcade game with combo scoring, bombs, special fruit and per-mode local best scores; no backend identified. |
 
 These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
+
+
+## Arcade Lab — Child-game technology evidence, batch 06 (23 Dec 2026)
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| Bubble Blast | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, localStorage, Web Audio API, Clipboard API | Staggered-grid bubble shooter with connected-group/floater logic, three powers and local best score; adapted source attribution/license retained. |
+| Minesweeper | HTML, CSS, vanilla JavaScript, DOM/CSS Grid, Set, iterative flood-fill stack, setInterval | Three-difficulty minefield with first-click safety, reveal/flag modes and elapsed timer; no persistence/backend identified. |
+| Neon Maze | HTML, CSS, vanilla JavaScript, Canvas 2D, DFS maze generation, BFS traversal, requestAnimationFrame, keyboard/pointer input, localStorage, Web Audio API | Five-stage procedural maze with collectibles, timed levels, pause and locally stored best full-run time. |
+
+These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
