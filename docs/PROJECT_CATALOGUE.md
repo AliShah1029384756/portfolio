@@ -55,7 +55,7 @@
 | 37 | Frontend Application Collection | frontend-collection | frontend-application-collection.md | Missing detailed record | Inspect collection; avoid treating each exercise as a flagship |
 | 38 | University Course Projects | university-course-projects | university-course-projects.md | Record exists / reconcile | Treat as collection; link standalone records |
 | 39 | Calculator | calculator | calculator.md | Record exists / reconcile | Verify current state |
-| 40 | Expense Tracker | expense-tracker | expense-tracker.md | Record exists / reconcile | Verify current state |
+| 40 | Expense Tracker | expense-tracker | expense-tracker.md | README expanded; source reviewed | Runtime/mobile QA and final audit scoring pending |
 | 41 | To-Do App | todo | todo-app.md | Record exists / reconcile | Verify current state |
 | 42 | Notes App | notes | notes-app.md | README expanded; source reviewed | Runtime/mobile QA and final audit scoring pending |
 | 43 | Quiz App | quiz | quiz-app.md | Record exists / reconcile | Verify current state |
