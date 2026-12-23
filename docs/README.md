@@ -4,6 +4,8 @@ This repository is the working source of truth for project audits, repository st
 
 ## Start here
 
+0. [Project Taxonomy & Documentation Architecture](PROJECT_TAXONOMY.md) — how university work, learning hubs, client/friend websites, games, demos, case studies and all other deliverables are categorized without duplication.
+
 1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
 2. [Project Catalogue](PROJECT_CATALOGUE.md) — index of the 46 projects currently listed in the original portfolio, plus reconciliation work for newer projects.
 3. [Project Documentation Template](PROJECT_DOCUMENTATION_TEMPLATE.md) — the required detailed record structure for every distinct project.
@@ -14,13 +16,16 @@ This repository is the working source of truth for project audits, repository st
 
 ## Why this archive exists
 
-The goal is to maintain a complete, evidence-backed record of the owner's projects so projects can be selected efficiently for CVs, portfolios, GitHub profiles, applications, case studies, presentations, teaching, mentorship, and future opportunities.
+The goal is to maintain a complete, evidence-backed record of all meaningful work and deliverables — not only GitHub repositories. This includes university coursework, education/learning hubs, personal products, websites made for friends/clients/organizations, active/live sites, games, experiments, student-guided projects, demos and case studies. The goal is to maintain a complete, evidence-backed record of the owner's projects so projects can be selected efficiently for CVs, portfolios, GitHub profiles, applications, case studies, presentations, teaching, mentorship, and future opportunities.
 
 A project being documented does not automatically make it a flagship project. Selection depends on the intended audience, verified functionality, ownership, quality, relevance, and evidence.
 
 ## Documentation rules
 
-- Maintain one canonical record for each distinct project.
+- Maintain one canonical record for each distinct project/deliverable, even when several projects share one repository.
+- Classify by primary purpose and context; use secondary tags for cross-cutting topics such as AI, education, mentorship and client delivery.
+- Treat demos and case studies as linked assets unless independently meaningful.
+- Record websites built for others with recipient context, user role, delivery scope and ownership boundaries.
 - Record purpose, audience, features, technical architecture, important modules, workflows, ownership, status, limitations, tests, security/privacy, deployment, evidence, portfolio value, ranking, and future work where applicable.
 - Distinguish personal, team, coursework, mentored/student-built, experimental, and collection projects accurately.
 - Never claim a simulated demo is the original deployed application.
