@@ -86,3 +86,20 @@ Potential evidence for responsive restaurant websites, bilingual UI, menu data p
 ## 10. Change log
 
 - 2026-12-23 — Initial canonical record created after inspecting repository README, root source and Website 02 separation.
+
+## 11. Detailed technology and tooling inventory
+
+| Category | Verified item | Role / evidence | Version |
+|---|---|---|---|
+| Languages | HTML, CSS, JavaScript | Static restaurant website, styling, menu/cart and ordering interactions; root source files | Browser standards; no language version pinned |
+| JavaScript model | Vanilla JavaScript | No application framework is identified in the inspected record | Not applicable |
+| Browser storage | localStorage | Language preference and cart state, as described in the source-backed scope | Browser-provided |
+| External service | WhatsApp link handoff | Sends a prepared order summary to the restaurant; not a backend order API | External service |
+| Hosting | GitHub Pages | Static site hosting | Not applicable |
+| CI | GitHub Actions | README documents JavaScript syntax and required-hook checks on push/PR to main | Workflow/runtime version requires workflow-file inspection |
+| Developer platform | GitHub | Repository and source management | Not applicable |
+| Database/backend | None documented for this static implementation | No server-side order database or payment backend is described | — |
+| IDE/editor, design tools, browser test automation | Unknown — verify | No specific local authoring/testing tool established by current record | — |
+| Build/package manager | No build step/package manager established | Root static files are served directly; package manifest not established by current record | — |
+
+**Tooling boundary:** This is a static front-end ordering experience with a WhatsApp handoff, not an online payment gateway or restaurant backend. Do not claim React, Node.js, a database or a specific IDE without separate evidence.
