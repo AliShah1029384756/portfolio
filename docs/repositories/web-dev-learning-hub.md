@@ -49,10 +49,23 @@ This is a **web-development learning/curriculum product**, not a portfolio proje
 
 README already communicated the curriculum, audience and feature scope clearly. No evidence from the README alone justified a risky redesign. The documentation archive now preserves its role and relationships for future profile work.
 
-## Portfolio Position
+## Portfolio relevance (qualitative context only — not a formal score)
 
-**Medium-high.** Strong evidence of teaching/mentoring mindset, curriculum design, web-development expertise, and educational initiative. Better presented as an educational product than as a conventional software-client project.
+Qualitatively relevant as a structured curriculum asset; this is not a verified ranking score. Strong evidence of teaching/mentoring mindset, curriculum design, web-development expertise, and educational initiative. Better presented as an educational product than as a conventional software-client project.
 
 ## Status
 
 **DOCUMENTED / FROZEN**
+
+
+## Taxonomy and ecosystem relationships
+
+- **Primary category:** Education, Learning Hubs & Resources.
+- **Secondary tags:** Web development curriculum, full-stack learning, project-based exercises, mentor mode, student guidance.
+- **Live hub:** https://alishah1029384756.github.io/web-dev-learning-hub/
+- **Related curriculum source:** [Web Development Learning Track repository](https://github.com/AliShah1029384756/web-dev-learning-track).
+- **Canonical role:** Student-facing curriculum presentation and discovery layer. The linked Learning Track is the deeper engineering knowledge/curriculum repository; neither should be merged with the personal portfolio.
+- **README-reported scope:** Nine sequential modules and 50+ project-focused exercises/checkpoints. These are source claims, not independently counted in this archive pass.
+- **Formal ranking:** Not assigned under the central ranking framework; prior qualitative portfolio positioning is not a verified score.
+- **Remaining checks:** Module/page completeness, exercise links, learning progression, accessibility, mobile behavior and consistency with the underlying track.
+
