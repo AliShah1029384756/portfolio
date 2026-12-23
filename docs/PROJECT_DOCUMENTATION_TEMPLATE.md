@@ -65,20 +65,79 @@ For each major feature, describe what it does, who uses it, user steps, current 
 - **Empty, loading, error and success states:**
 - **Known UI/UX limitations:**
 
-## 8. Technology & Architecture
-- **Languages:**
-- **Frameworks / libraries:**
-- **Runtime / platform:**
-- **Backend:**
-- **Database / storage:**
-- **APIs / external services:**
-- **Authentication / authorization:**
-- **Hosting / deployment:**
+## 8. Technology, Tools & Architecture
+
+Record the actual stack in separate categories. Do not merge editor/tools with runtime technologies. For every item, state its role and evidence. Add versions only when a manifest, lockfile, runtime output, deployment configuration or reliable project record confirms them.
+
+### 8.1 Languages
+| Language | Where / what it powers | Version | Evidence | Confidence |
+|---|---|---|---|---|
+| | | | | |
+
+### 8.2 Frameworks, libraries & packages
+| Name | Category | Purpose / modules using it | Version | Direct or transitive | Evidence | Confidence |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+### 8.3 Developer tools & workflow
+| Tool | Purpose | Confirmed usage (not merely installed) | Version | Evidence | Confidence |
+|---|---|---|---|---|---|
+| IDE/editor, Git, GitHub, design tools, API clients, database clients, testing tools, build tools, package managers, AI assistants, etc. | | | | | |
+
+### 8.4 Runtime, platform & operating environment
+- **Runtime(s):**
+- **Target platform(s):** web / Android / iOS / Windows / Linux / macOS / embedded / other
+- **Minimum supported versions / requirements:**
+- **Browsers / devices / OS verified:**
+- **Execution model:** client-side / server-side / desktop / mobile / offline / hybrid
+
+### 8.5 Backend, services & architecture
+- **Backend language/framework:**
+- **Server / hosting runtime:**
+- **Architecture pattern:** static / SPA / SSR / REST / MVC / client-server / monolith / microservices / event-driven / other
+- **Important services / modules:**
+- **Data flow and request lifecycle:**
+- **Background jobs / queues / realtime:**
+
+### 8.6 Data, databases & storage
+| System | Type | What is stored / used | Local or remote | Evidence | Confidence |
+|---|---|---|---|---|---|
+| | | | | | |
+
+### 8.7 APIs, integrations & external services
+| API / service | Purpose | Required or optional | Auth method (never record secret) | Evidence | Confidence |
+|---|---|---|---|---|---|
+| | | | | | |
+
+### 8.8 Build, package, test, CI/CD & deployment
+- **Package manager(s):**
+- **Build tools / bundlers:**
+- **Test frameworks / linters / formatters:**
+- **CI/CD workflows:**
+- **Hosting / deployment provider:**
+- **Domain / routing / CDN:**
+- **Environment configuration:**
+- **Deployment trigger and output:**
+
+### 8.9 AI, data science, algorithms & models (if applicable)
+| Model / algorithm / library | Task | Local or hosted | Version / model identifier | Evidence | Limitations |
+|---|---|---|---|---|---|
+| | | | | | |
+
+### 8.10 Technology verification summary
+- **Confirmed stack:** items directly evidenced by source/configuration/runtime/deployment.
+- **Likely but unconfirmed:** keep separate; do not present as fact.
+- **Unknown — verify:** likely relevant details with insufficient evidence.
+- **Not applicable:** explain only where useful.
+- **Version policy:** never guess versions from current product defaults or package names alone.
+- **Third-party / adapted code:** identify upstream source, license and exact boundary.
+- **Technology index tags:** add confirmed tools, languages, frameworks, databases and platforms to TECHNOLOGY_STACK_INDEX.md.
+
+### 8.11 Architecture summary
 - **Architecture summary:**
 - **Data flow:**
-- **Key algorithms / AI models:**
+- **Key technical decisions and trade-offs:**
 - **Third-party dependencies:**
-
 ## 9. Codebase & Important Modules
 | Path / module | Responsibility | Notes |
 |---|---|---|
