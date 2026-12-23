@@ -175,3 +175,26 @@ Existing records were re-inspected against current repository READMEs and update
 | Deliverable | Source / live evidence | Classification and boundary |
 |---|---|---|
 | EduConnect | [Repository](https://github.com/AliShah1029384756/EduConnect) · [Case study](https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html) · [Sample preview](https://alishah1029384756.github.io/AliShah1029384756/demos/educonnect/) | **Documented / taxonomy reconciled:** `repositories/educonnect.md`; full-stack student-support application, distinct from resource hubs and later projects. Browser preview uses sample data and is not connected to original backend/auth/email. |
+
+
+## University Coursework — Folder-to-Record Reconciliation (23 Dec 2026)
+
+The `university-course-projects` repository currently contains 16 coursework folders in its README index. Existing standalone records were retained where present; 11 missing folder-level records were added after README/source inspection:
+
+| Coursework folder | Canonical record | Evidence / boundary |
+|---|---|---|
+| Artificial Intelligence Project | `repositories/artificial-intelligence-coursework.md` | Document-only submission; report contents and authorship still require inspection |
+| Banking System | `repositories/banking-system-os-simulation.md` | C++ banking + OS simulation; browser preview is illustrative |
+| Computer Networks | `repositories/computer-networks-multiplayer-chess.md` | Real-time multiplayer chess coursework; separate from the other Chess Game project |
+| Discrete Project | `repositories/discrete-mathematics-project.md` | Four C++ exercises; graph-walk source limitation recorded |
+| ECommerce Database | `repositories/ecommerce-database-desktop.md` | C# WinForms/Oracle; reconstructed file and credential/authentication risks recorded |
+| Inventory Management System | `repositories/inventory-management-system.md` | File-based C++ OOP application; browser demo is simulated |
+| Operations Research | `repositories/operations-research-algorithms.md` | Python/C++ algorithm collection; numerical correctness unverified |
+| Probability Semester Project | `repositories/probability-valorant-analysis.md` | R/Shiny group project; data provisioning and prediction validity unverified |
+| Retail Management System | `repositories/retail-management-system.md` | C# WinForms/Oracle; hard-coded credential and authentication risks recorded |
+| Snake Game | `repositories/snake-game-external-source.md` | Source header credits Lukasz (Cepa) Cepowski (2004); explicitly not attributed to the user |
+| Student Management System | `repositories/student-management-system-coursework.md` | C++ coursework; browser demo is simulated |
+
+Five other folder-level projects already had records: Bus Schedule Optimizer, Chess Game, Compiler Project, ECommerce Website and P2P Communication System. Their source records still need taxonomy/relationship and evidence review against the current archive folders.
+
+**Important archive rule:** The 16 folder count is a repository grouping, not proof of 16 solo-authored projects. Team contributions, coursework requirements and individual ownership remain **Unknown — verify** unless source evidence establishes them. Demos/case studies remain linked assets and must disclose when they simulate original applications.
