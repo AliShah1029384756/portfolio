@@ -361,3 +361,19 @@ Attribution and evidence safeguards:
 - No formal rankings assigned.
 
 The other five archive folders already have records (Bus Schedule Optimizer, Chess Game, Compiler Project, ECommerce Website and P2P Communication System); they remain scheduled for source/taxonomy reconciliation. The archive folder count is not used as a solo-authored project count.
+
+
+### University Coursework — Existing Record Mapping and Chess Resolution (23 Dec 2026, batch 6 follow-up)
+
+Updated the five existing coursework records with primary taxonomy, source archive paths, standalone repository relationships and unranked evidence boundaries:
+- `repositories/bus-schedule-optimizer.md`
+- `repositories/chess-game.md`
+- `repositories/compiler-project.md`
+- `repositories/ecommerce-website.md`
+- `repositories/p2p-communication-system.md`
+
+Resolved the two multiplayer-chess references:
+- The `chess-game` standalone repository and the archive's `Chess Game/` folder are duplicate storage for one implementation (matching Git blob SHAs on key files); one canonical record retained.
+- `Computer Networks/CN_proj/` is a different implementation with its own app.js/package manifest and expanded room/spectator/chat workflows; it has a separate `computer-networks-multiplayer-chess.md` record.
+
+No project scores assigned. The course archive's 16 folders are not counted as 16 solo-authored projects; authorship/team roles remain evidence-dependent.
