@@ -42,7 +42,7 @@
 | 22 | `todo-app` | Small frontend practice app | **DOCUMENTED** | Leave alone |
 | 23 | `calculator` | Small frontend practice app | **DOCUMENTED** | Leave alone |
 | 24 | `notes-app` | Small frontend productivity app | **README EXPANDED / SOURCE REVIEWED** | Runtime, mobile and security QA pending |
-| 25 | `expense-tracker` | Small frontend practice app | **DOCUMENTED** | Leave alone |
+| 25 | `expense-tracker` | Small frontend personal-finance app | **README EXPANDED / SOURCE REVIEWED** | Runtime, mobile, security and calculation QA pending |
 | 26 | `quiz-app` | Small frontend practice app | **DOCUMENTED** | Leave alone |
 | 27 | `weather-app` | Small frontend/API practice app | **DOCUMENTED** | Leave alone |
 | 28 | `rest-api` | REST/API practice project | **DOCUMENTED** | Freeze |
