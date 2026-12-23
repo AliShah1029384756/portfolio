@@ -46,9 +46,9 @@ It is another networking/realtime example alongside `p2p-communication-system`, 
 - Chess → synchronized real-time multiplayer game state
 - P2P Communication → peer-to-peer communication/file sharing
 
-## Portfolio Position
+## Portfolio relevance (qualitative context only — not a formal score)
 
-**Medium-high supporting project.** Useful for demonstrating WebSockets, event-driven systems, real-time synchronization, and integration of a domain rules engine.
+Useful as supporting coursework evidence; this is not a formal ranking. Useful for demonstrating WebSockets, event-driven systems, real-time synchronization, and integration of a domain rules engine.
 
 ## Documentation Decision
 
@@ -57,3 +57,16 @@ The original README already described the problem, solution, features, stack, se
 ## Status
 
 **DOCUMENTED / FROZEN**
+
+
+## Taxonomy and duplicate-resolution notes
+
+- **Primary category:** University & Coursework.
+- **Secondary tags:** Real-time systems, multiplayer game, Socket.IO, Node.js, chess rules engine.
+- **Standalone repository:** https://github.com/AliShah1029384756/chess-game
+- **Academic archive folder:** https://github.com/AliShah1029384756/university-course-projects/tree/main/Chess%20Game
+- **Browser preview:** https://alishah1029384756.github.io/AliShah1029384756/demos/university-chess-game/ — standalone sample-data preview, not connected to the original backend.
+- **Duplicate resolution:** The standalone repository and the archive's `Chess Game/` folder share matching Git blob SHAs for the README, server.js, package.json, package-lock.json and public directory. Treat them as two storage locations for one canonical project, not two separate projects.
+- **Related but distinct implementation:** `Computer Networks/CN_proj/` inside the same archive has a separate `app.js`, package manifest and expanded room/spectator/chat implementation. It has its own record: [Computer Networks — Real-Time Multiplayer Chess](computer-networks-multiplayer-chess.md). Do not merge its features or code into this record.
+- **Formal ranking:** Not assigned under the central framework; earlier qualitative portfolio positioning is not a verified score.
+- **Remaining checks:** Build and test the original server, confirm academic attribution, review room/session security and compare behavior with the newer CN_proj implementation.
