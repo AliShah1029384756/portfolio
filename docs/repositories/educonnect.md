@@ -67,3 +67,24 @@ Useful as an earlier education-focused full-stack project that shows product evo
 - **Important implementation boundary:** `package.json` has a placeholder test script that exits with an error. No automated test suite or production backend deployment is established by this inspection.
 - **Formal ranking:** Not assigned under the central ranking framework; prior qualitative positioning is not a verified score.
 - **Remaining checks:** Inspect route/controller behavior, authorization boundaries, validation, security middleware, database setup, environment configuration, tests and runtime deployment. Treat counseling as coordination/support workflow, not clinical advice or diagnosis.
+
+## Detailed technology and tooling inventory
+
+| Category | Verified item | Role / evidence | Version |
+|---|---|---|---|
+| Backend runtime | Node.js | Server runtime; README and backend project structure | Exact version Unknown — verify |
+| Backend framework | Express.js | Route/controller/middleware application structure | Exact version Unknown — verify |
+| Database | MongoDB | Persistent application data store | Server version/configuration Unknown — verify |
+| ODM | Mongoose | MongoDB model/schema integration | Exact version Unknown — verify |
+| Frontend | HTML, CSS, JavaScript | Public frontend assets | No framework confirmed in current record |
+| Authentication | JSON Web Tokens (JWT) | Token-based authentication mechanism described by README/source summary | Package/version and exact flow require code review |
+| Password security | bcrypt | Password hashing dependency/use described by README/source summary | Exact version and call sites require code review |
+| Security middleware | Helmet, rate limiting, request sanitization utilities | HTTP security headers and request protection; exact packages/configuration need source verification | Unknown — verify |
+| Email utility | Nodemailer | Email utility integration described in project documentation | Provider/configuration and actual delivery tests Unknown — verify |
+| File upload utility | Multer | File upload handling utility described in project documentation | Storage destination and validation Unknown — verify |
+| Developer platform | GitHub | Source repository | Not applicable |
+| Demo hosting | GitHub Pages | Static sample-data preview only; not the connected backend/auth/email application | Not applicable |
+| Test tooling | Placeholder test script exits with an error | package.json evidence noted in project audit; no automated test suite established | — |
+| IDE/editor and local developer tools | Unknown — verify | No specific IDE or local debugging tool established | — |
+
+**Tooling boundary:** The GitHub Pages preview is a separate sample-data presentation and does not prove the original Node/Express/MongoDB backend is deployed. Package versions, exact middleware names/configuration, environment setup, database schema, API route coverage and actual email/upload behavior require further source inspection.
