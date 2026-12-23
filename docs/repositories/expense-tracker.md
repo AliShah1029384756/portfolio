@@ -1,58 +1,107 @@
 # Expense Tracker
 
-## Role
+## Canonical identity
 
-Small frontend personal-finance application demonstrating state management, calculations, transaction modeling, and browser persistence.
+- **Repository:** [AliShah1029384756/expense-tracker](https://github.com/AliShah1029384756/expense-tracker)
+- **Live preview:** [HTML Preview](https://htmlpreview.github.io/?https://github.com/AliShah1029384756/expense-tracker/blob/main/index.html)
+- **Project type:** Browser-based frontend application
+- **Primary domain:** Personal finance / expense tracking
+- **Role:** Small standalone practice application; not a banking integration or accounting platform.
 
 ## Purpose
 
-Allow a user to record income and expenses, calculate totals and running balance, and review transaction history.
+Record income and expenses, calculate totals and net balance, categorize transactions, and review a locally stored transaction history.
 
-## Features
+## Verified implementation
 
-- Add income transactions
-- Add expense transactions
-- Transaction descriptions
-- Amount validation
-- Category selection
-- Income / expense / balance summary
-- Dynamic transaction history
-- Persistent browser storage through `localStorage`
-- Clear-all workflow
-- Responsive dashboard presentation
+Source inspected: `index.html`, `app.js`, and `style.css`.
 
-## Technology
+- Add income and expense transactions with a description, positive amount, type and category.
+- Categories: General, Food, Transport, Shopping, Bills, Health, Salary and Other.
+- Calculate total income, total expenses and net balance (income minus expenses).
+- Display transaction description, category, date and signed amount.
+- Sort transaction history newest-first by creation timestamp.
+- Delete individual transactions or clear all after confirmation.
+- Show an empty-state message when there are no transactions.
+- Submit using Enter from the description or amount field.
+- Persist the transaction array as JSON in localStorage under `expense_tracker`.
+- Format amounts with a hard-coded dollar sign and two decimal places.
+- The page uses Google Fonts Syne and Inter; CSS includes a transaction-entry fade animation.
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Browser `localStorage`
-- Google Fonts
+## Technology and architecture
 
-## Architecture
+| Layer | Verified technology |
+|---|---|
+| Markup | HTML5 |
+| Styling | CSS3, including embedded page-level styles |
+| Logic | Vanilla JavaScript |
+| Persistence | Browser localStorage API |
+| Browser integration | DOM APIs, event listeners, event delegation and confirm dialog |
+| Typography | Google Fonts: Syne and Inter |
 
-Static client-side application with no backend/database. Transaction state is managed in JavaScript and persisted locally.
+No framework, backend, remote database, banking API, authentication, package manifest, build system, automated tests or CI/CD configuration was found in the inspected repository. No specific IDE/editor is identified.
 
-## Audit Decision
+```text
+HTML dashboard and transaction form
+       ↓
+Vanilla JavaScript transaction array
+       ↓
+Validation + totals + history rendering
+       ↓
+JSON persistence ↔ browser localStorage
+```
 
-The README accurately presents the project as a learning application for state management, calculations and persistence. The UI has already been polished beyond a bare tutorial example, with a dashboard-style presentation and responsive layout. fileciteturn304file0
+## Quality and risk observations
 
-No major redesign is justified at this stage.
+Static source observations; runtime reproduction has not been performed:
 
-## Portfolio Position
+1. **Unsafe rendering:** Transaction descriptions and categories are interpolated into `innerHTML`. User-controlled text should be rendered safely to avoid HTML/script injection.
+2. **Monetary precision:** Amounts are calculated with JavaScript floating-point numbers. A financial app should use integer minor units or a decimal arithmetic approach.
+3. **Currency assumption:** The dollar sign is hard-coded; no currency selection, locale handling or conversion exists.
+4. **Validation:** Invalid description/amount only moves focus to an input; there are no accessible inline error messages. The amount check does not explicitly reject every non-finite value.
+5. **No edit workflow:** Existing transactions can be deleted but not edited.
+6. **No analytics/filtering:** Monthly charts, category/date filters, reports and export are not implemented.
+7. **Potential ID collision:** IDs use `Date.now()`; two records created in the same millisecond could theoretically collide.
+8. **Local-only storage:** Clearing browser data can erase records. There is no account, sync, backup, import/export or recovery.
+9. **Mobile behavior unverified:** The form row uses three columns and there are no dedicated narrow-screen rules. Mobile readiness must be tested rather than assumed.
+10. **No automated tests:** Calculation, validation, persistence, deletion, accessibility and security are not covered by a test suite in this repository.
 
-**Low-medium / supporting project.** More useful than a basic calculator because it demonstrates transaction modeling, financial calculations, validation, categories and persistence. It should still remain below the major full-stack, AI, networking and educational projects in the final portfolio.
+This is a learning/demo project, not a substitute for a reliable accounting or financial record system.
 
-## Future Improvements
+## Provisional evaluation
 
-Existing README direction includes:
+| Dimension | Assessment |
+|---|---|
+| Technical complexity | Beginner to lower-intermediate frontend |
+| Feature scope | Useful small CRUD-style finance dashboard |
+| Completion | Core add, list, delete and clear flows implemented |
+| UX | Dashboard summary, categories and transaction history; mobile QA pending |
+| Reliability | Local persistence exists; numeric precision and validation need improvement |
+| Security | Unsafe HTML interpolation is a notable concern |
+| Documentation | README expanded and verified against source |
+| Portfolio readiness | Supporting project, not a flagship |
 
-- Monthly analytics charts
-- Category-wise filtering
-- Reporting/analytics
+**Portfolio position:** Supporting project. It demonstrates transaction modeling, array calculations, form validation, dynamic rendering and browser persistence. It should not be described as a full personal-finance platform, bank-connected app or production accounting system.
 
-These are optional future enhancements rather than evidence that the current project is incomplete. fileciteturn303file0
+No numerical score or final rank is assigned. Complexity, completion, quality and portfolio readiness remain separate evaluation dimensions.
 
-## Status
+## Recommended next steps
 
-**DOCUMENTED / FROZEN / SUPPORTING PROJECT**
+1. Render transaction text safely.
+2. Adopt precision-safe monetary calculations and currency-aware formatting.
+3. Improve validation and accessible feedback.
+4. Add editing, filters and date/category reports if scope warrants them.
+5. Add export/backup and robust mobile layouts.
+6. Test transaction calculations, edge cases, persistence and deletion in a browser.
+
+## Evidence and status
+
+- README expanded after inspecting all three application source files.
+- README read-back verified after commit.
+- No application source code was changed.
+- No runtime, mobile, accessibility or security test is claimed.
+- No license file was identified; unrestricted reuse should not be assumed.
+
+**Documentation status:** README expanded and verified.  
+**Audit status:** Static source review complete; runtime/mobile QA pending.  
+**Classification:** Supporting project.
