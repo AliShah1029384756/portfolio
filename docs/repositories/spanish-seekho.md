@@ -95,9 +95,19 @@ Use verified implementation details and explain that the curriculum is a develop
 
 **Overall score:** Not yet assigned.  
 **Confidence:** Medium for documented scope; low for runtime reliability until smoke-tested.  
-**Purpose-specific fit:** Provisional — EdTech, Frontend, Localization, Personal Product.  
+**Purpose-specific fit:** Provisional — EdTech, Frontend, Localization. Not a formal score.  
 **Reason:** README and source-tree evidence establish substantial scope, but QA, accessibility, offline behavior, and learning effectiveness have not yet been independently verified.
 
 ## 11. Change log
 
 - 2026-12-23 — Initial source-backed record created from repository README and recursive source-tree inspection.
+
+
+## Taxonomy and ecosystem relationships
+
+- **Primary category:** Education, Learning Hubs & Resources.
+- **Secondary tags:** Language learning, EdTech, Pakistani learner audience, Roman Urdu localization, Castilian Spanish, PWA/offline-oriented frontend.
+- **Live product:** https://alishah1029384756.github.io/Spanish-Seekho/
+- **Canonical role:** Independent Spanish-learning product; it is not a generic resource directory like EduCore and not part of the Web Development Learning Hub.
+- **Formal ranking:** Not assigned under the central ranking framework. The original portfolio registry label is not a verified score.
+- **Remaining checks:** Verify lesson counts against current routes, offline behavior, speech support, RTL, accessibility, content quality and learner outcomes.
