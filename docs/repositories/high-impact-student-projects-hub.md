@@ -37,10 +37,24 @@ This hub is therefore part of a larger educational ecosystem rather than a conve
 
 The README was already concise and clearly explained the hub's role and ecosystem. No unnecessary redesign or rewrite was justified. The main value of this pass was preserving its role and relationships in the central documentation archive.
 
-## Portfolio Position
+## Portfolio relevance (qualitative context only — not a formal score)
 
-**Medium-high educational/community value.** Strong evidence of curation, mentoring, curriculum organization, and initiative. It should be presented as an educational ecosystem component rather than as a primary engineering showcase.
+Qualitatively relevant as an educational/community navigation asset; this is not a verified ranking score. Strong evidence of curation, mentoring, curriculum organization, and initiative. It should be presented as an educational ecosystem component rather than as a primary engineering showcase.
 
 ## Status
 
 **DOCUMENTED / FROZEN**
+
+
+## Taxonomy and ecosystem relationships
+
+- **Primary category:** Education, Learning Hubs & Resources.
+- **Secondary tags:** Student pathways, guide discovery, beginner learning, interview preparation, FAST support, AI/ML learning.
+- **Live hub:** https://alishah1029384756.github.io/high-impact-student-projects-hub/
+- **Related content repository:** [High-Impact Student Projects](https://github.com/AliShah1029384756/high-impact-student-projects).
+- **Canonical role:** Student-facing gateway/navigation layer for the underlying guide collection; it is not a duplicate content repository.
+- **Ecosystem boundaries:** FAST-NUCES Resources remains FAST-specific; EduCore remains broad resource discovery; Web Dev Learning Hub remains a focused web curriculum.
+- **README-reported scope:** 58+ guides/references, not independently recounted in this pass.
+- **Formal ranking:** Not assigned under the central ranking framework; earlier qualitative positioning is not a verified score.
+- **Remaining checks:** Verify every path and linked guide, update counts, test mobile navigation and accessibility, and check live deployment.
+
