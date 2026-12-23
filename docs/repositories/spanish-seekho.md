@@ -111,3 +111,19 @@ Use verified implementation details and explain that the curriculum is a develop
 - **Canonical role:** Independent Spanish-learning product; it is not a generic resource directory like EduCore and not part of the Web Development Learning Hub.
 - **Formal ranking:** Not assigned under the central ranking framework. The original portfolio registry label is not a verified score.
 - **Remaining checks:** Verify lesson counts against current routes, offline behavior, speech support, RTL, accessibility, content quality and learner outcomes.
+
+## 12. Detailed technology and tooling inventory
+
+| Category | Verified item | Role / evidence | Version |
+|---|---|---|---|
+| Languages | HTML, CSS, JavaScript | Static lesson pages, learning interactions and browser features; repository README/source tree | Not pinned / not verified |
+| Browser storage | localStorage | Learner progress and language preference | Browser-provided |
+| Browser platform API | Service Worker API | Offline-oriented caching; service-worker file exists | Browser-provided |
+| Browser platform API | Web Speech / speech synthesis | Spanish voice playback where supported | Browser/device dependent |
+| Hosting | GitHub Pages | Static application deployment | Not applicable |
+| Developer platform | GitHub | Source control and repository hosting | Not applicable |
+| Developer tools / IDE | Unknown — verify | No specific editor, design tool, API client or local testing tool is established | — |
+| External integrations | Word Explorer lookup/translation services | External lookups are documented, but exact providers and endpoints require source inspection | Unknown — verify |
+| Frameworks / package dependencies | No framework confirmed in the current record | Described as vanilla JavaScript; package manifest/dependency inventory still requires direct inspection | — |
+
+**Tooling boundary:** GitHub and GitHub Pages are confirmed project platforms. Do not claim a specific IDE (such as VS Code) without evidence. Exact Word Explorer providers, package versions, browser support matrix and test tools remain Unknown — verify.
