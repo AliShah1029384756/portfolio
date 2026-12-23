@@ -433,3 +433,20 @@ No item is marked complete until its fix is committed and the relevant verificat
 - IEP stores studentName as text, not Student ObjectId reference; old docs described richer schema than source.
 - Corrected historical phase report's “100% complete / production ready” wording and flagged old API/setup docs that refer to missing functionality.
 - Canonical audit is schooliep.md; existing schoolIEP.md retained as legacy pointer. Application source unchanged; runtime/mobile/security tests not performed.
+
+
+### Project Knowledge Base Reconciliation — Progress Log (23 Dec 2026, batch 4)
+
+- Completed a source-level audit of the personal `VisionSpeak` repository: `app.py`, `detector.py`, `voice.py`, `download_model.py`, `requirements.txt`, Windows batch scripts, model folder guidance and README.
+- Expanded the VisionSpeak repository README with verified module responsibilities, implemented controls, model-download behavior and removed duplicated portfolio links.
+- Replaced the initial VisionSpeak project record with a detailed source-backed architecture, exact declared dependency ranges, class coverage, local model handling, voice queue behavior, risks and verification plan.
+- Updated the technology index and catalogue status. The browser preview remains explicitly classified as illustrative, not live YOLO inference.
+- No application source code was changed. No Windows runtime, webcam, voice, performance, model-accuracy or security QA was performed.
+- The 31-repository table above remains a historical snapshot and does not include every newer repository; do not treat its count as the current total.
+- Keep `VisionSpeak — Student Project` separate from the personal `VisionSpeak` repository. The student's original source repository remains unidentified and evidence-limited.
+
+### Next actions
+
+1. Continue source audit with Spanish Seekho, including actual route/lesson counts and distinguishing implemented lessons from planned curriculum.
+2. Continue with Arcade Lab and the distinct website deliverables.
+3. Reconcile all repository and deliverable lists before publishing a final remaining count.
