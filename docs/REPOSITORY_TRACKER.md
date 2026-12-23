@@ -278,3 +278,22 @@ Known additional work now registered as reconciliation candidates in the catalog
 - Bi’that Boys School website as an education/community delivery.
 
 No new quality rankings were assigned as part of this architecture change. Individual records and live/demo links still require evidence checks.
+
+
+### Project Knowledge Base Reconciliation — Client/Friend Deliverables (23 Dec 2026, batch 4)
+
+Created three canonical project records after inspecting the source repositories:
+
+- `repositories/taco-de-paris-website-01.md` — original TACO DE PARIS root website.
+- `repositories/taco-de-paris-website-02.md` — distinct redesign in `website-02/`; kept separate despite shared repository.
+- `repositories/hussain-abbas-portfolio-website.md` — Hussain Abbas's friend portfolio, built by the user according to the user's statement.
+
+Evidence and attribution safeguards:
+- TACO Website 01 and 02 are independent deliverables with separate paths, UI scope and live URLs.
+- Business details and WhatsApp ordering rules are recorded as source-documented facts, not independently re-confirmed current operating information.
+- No online payment, restaurant backend or automated delivery tracking is claimed.
+- Hussain Abbas's repository contains a root static HTML/CSS/JS implementation and a separate React/Vite source tree. Which implementation is the deployment source of truth remains **Unknown — verify**.
+- Student projects linked from Hussain's portfolio retain their student ownership; the portfolio record does not claim those projects as the user's authored work.
+- No rankings assigned; live/mobile QA, deployment path and stakeholder approval remain open.
+
+Next sequence: continue the client/friend/community inventory beyond these known deliverables, then move to the education and learning-hub parent records. Do not begin source-code redesigns as part of this documentation-only workflow.
