@@ -16,7 +16,7 @@
 
 | # | Project | Registry ID | Record file | Current documentation state | Next action |
 |---:|---|---|---|---|---|
-| 1 | AutiSmart | autismart | fyp-autismart.md + autismart-personal-experiment.md | **Personal repo README + source audit updated; FYP record remains separate** | Compare full FYP source, confirm contribution, validate dataset/model/runtime evidence |
+| 1 | AutiSmart | autismart | fyp-autismart.md + autismart-personal-experiment.md | **Both repositories source-audited and documented separately** | Confirm individual contribution; run runtime, integration, privacy/security and demo QA |
 | 2 | Spanish Seekho | spanish-seekho | spanish-seekho.md | **Initial record created; QA pending** | Verify offline/PWA, RTL, TTS, accessibility and curriculum coverage |
 | 3 | EduCore Open Learning Hub | educore | educore-open-learning-hub.md | Record exists / reconcile | Verify current platform and content |
 | 4 | Bi’that Boys Higher Secondary School | bithat-boys-school | bithat-boys-school-website.md | **Initial record created; approval/QA pending** | Confirm school-approved content, contact details and live behavior |
