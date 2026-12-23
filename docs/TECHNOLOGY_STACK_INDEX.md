@@ -117,3 +117,14 @@ All three are separate standalone implementations. These associations do not imp
 | Tic Tac Toe | HTML, CSS, vanilla JavaScript, DOM button grid, Web Audio API | 3×3 local/CPU strategy game with heuristic and minimax CPU modes, session-only scoreboard, keyboard controls and reduced-motion CSS; no backend or persistent storage found. |
 
 These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
+
+
+## Arcade Lab — Child-game technology evidence, batch 04 (23 Dec 2026)
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| Penalty Shootout | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, pointer capture, Web Audio API | CPU/local penalty shootout with charge meter, keeper control, regulation and sudden death; in-memory match state; no backend/persistent scores found. |
+| Sumo Showdown | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, keyboard events, Pointer Events, Web Audio API | CPU/local best-of-three ring physics duel with touch pads and visibility pause; no backend/persistent match state found. |
+| Sling Puck | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, mouse/touch events, ResizeObserver, Web Audio API | Local/CPU elastic-launch puck game with collision handling and responsive canvas; no backend/persistent scores found. |
+
+These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
