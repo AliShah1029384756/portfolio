@@ -334,3 +334,30 @@ Updated two existing records after re-reading their current READMEs and package/
 - `repositories/educonnect.md` — classified as an earlier full-stack EdTech/student-support platform. The portfolio browser preview is explicitly documented as standalone sample data, not connected to the original backend/auth/email. The package test script is a placeholder that exits with an error; production deployment and test coverage remain unverified.
 
 These are separate from EduCore's broad resource discovery, FAST-NUCES Resources, and the Web Development curriculum family. No ranking scores assigned.
+
+
+### Project Knowledge Base Reconciliation — University Coursework Folder Audit (23 Dec 2026, batch 6)
+
+Inspected the `university-course-projects` root and all 11 folders that did not yet have a matching canonical project record. Created:
+
+- `repositories/artificial-intelligence-coursework.md`
+- `repositories/banking-system-os-simulation.md`
+- `repositories/computer-networks-multiplayer-chess.md`
+- `repositories/discrete-mathematics-project.md`
+- `repositories/ecommerce-database-desktop.md`
+- `repositories/inventory-management-system.md`
+- `repositories/operations-research-algorithms.md`
+- `repositories/probability-valorant-analysis.md`
+- `repositories/retail-management-system.md`
+- `repositories/snake-game-external-source.md`
+- `repositories/student-management-system-coursework.md`
+
+Attribution and evidence safeguards:
+- Coursework group/individual contribution is marked **Unknown — verify** where source evidence is insufficient.
+- The Computer Networks folder is documented as the networked multiplayer chess coursework app and kept distinct from the separate Chess Game record.
+- The Snake source header credits Lukasz (Cepa) Cepowski (2004); it is documented as third-party attributed source, not as user-authored work or a ranked personal project.
+- Browser previews are identified as simulations where they do not execute original C++/C#/R or Socket.IO runtimes.
+- Oracle credential exposure, missing password verification, reconstructed code, and incomplete dataset/runtime evidence are explicitly flagged in the relevant records.
+- No formal rankings assigned.
+
+The other five archive folders already have records (Bus Schedule Optimizer, Chess Game, Compiler Project, ECommerce Website and P2P Communication System); they remain scheduled for source/taxonomy reconciliation. The archive folder count is not used as a solo-authored project count.
