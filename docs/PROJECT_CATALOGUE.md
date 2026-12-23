@@ -119,7 +119,11 @@ These items were identified from active repositories, live URLs and recent proje
 | Deliverable | Source / live destination | Purpose | Documentation action |
 |---|---|---|---|
 | Spanish Seekho | [Repository](https://github.com/AliShah1029384756/Spanish-Seekho) · [Live site](https://alishah1029384756.github.io/Spanish-Seekho/) | Spanish-learning platform for Pakistani learners | Existing record; classify under Education & Learning Hubs |
-| EduCore, Web Dev Learning Hub, FAST-NUCES Resource Hub and other learning hubs | Existing repository records and portfolio pages | Organize learning content, resources and student support | Parent hub records; link substantial child tools/resources |
+| EduCore Open Learning Hub | [Live site](https://alishah1029384756.github.io/educore-open-learning-hub/) · [Record](repositories/educore-open-learning-hub.md) | Broad/public educational-resource discovery | **Documented / taxonomy reconciled**; separate from FAST-specific and language-learning products |
+| Web Development Learning Hub + Learning Track | [Hub](https://alishah1029384756.github.io/web-dev-learning-hub/) · [Track repo](https://github.com/AliShah1029384756/web-dev-learning-track) | Student-facing curriculum layer + deeper engineering curriculum source | **Both records reconciled**; preserve the presentation/content-source relationship |
+| FAST-NUCES Resource Hub | [Live site](https://alishah1029384756.github.io/fast-nuces-resources/) · [Record](repositories/fast-nuces-resources.md) | FAST-specific semester/course resource discovery | **Documented / taxonomy reconciled**; not an official university publication |
+| High-Impact Student Projects + Hub | [Content repo](https://github.com/AliShah1029384756/high-impact-student-projects) · [Hub](https://alishah1029384756.github.io/high-impact-student-projects-hub/) | Underlying student guides + separate navigation gateway | **Both records reconciled**; counts remain README-reported pending recount |
+| University Course Projects + Hub | [Archive](https://github.com/AliShah1029384756/university-course-projects) · [Hub](https://alishah1029384756.github.io/university-course-projects-hub/) | Coursework evidence archive + public index | **Both records reconciled** under University & Coursework; standalone projects remain primary deep dives |
 
 ### Demo and case-study relationship rule
 
@@ -143,3 +147,24 @@ Three distinct client/friend deliverables now have canonical records, based on r
 **Attribution rules applied:** TACO DE PARIS sites are separate deliverables despite sharing one repository. Hussain Abbas remains the subject/owner of his portfolio; the user is recorded as its builder based on the user's statement. Student projects linked from Hussain's portfolio remain separately attributed to student creators and are not merged into this website record.
 
 No ranking scores were assigned. Source inspection does not substitute for live/device testing, client approval or deployment verification.
+
+
+## Education and Learning Ecosystem — Taxonomy Reconciliation (23 Dec 2026)
+
+Existing records were re-inspected against current repository READMEs and updated with primary taxonomy, secondary tags, canonical role, live/repository links, related-project boundaries and explicit verification needs.
+
+### Education, Learning Hubs & Resources
+- `repositories/educore-open-learning-hub.md` — broad public resource discovery; README count discrepancy (387 unique destinations badge vs 400+ repository description) retained as unverified rather than silently choosing one.
+- `repositories/web-dev-learning-hub.md` — student-facing nine-module curriculum presentation.
+- `repositories/web-dev-learning-track.md` — deeper engineering curriculum and execution framework; distinct from the hub.
+- `repositories/fast-nuces-resources.md` — FAST-specific academic resource discovery; explicitly not represented as an official university publication.
+- `repositories/high-impact-student-projects.md` — underlying guide/knowledge repository.
+- `repositories/high-impact-student-projects-hub.md` — separate student-facing navigation layer.
+
+### University & Coursework
+- `repositories/university-course-projects.md` — folder-level academic archive.
+- `repositories/university-course-projects-hub.md` — public portfolio index/presentation layer.
+
+**Relationship rules:** A hub and its content repository are distinct deliverables when they serve different purposes. Standalone coursework repositories remain the deep-dive source; the umbrella academic archive is not a duplicate implementation. Browser demos and case studies remain linked evidence assets unless independently functional.
+
+**Evidence limits:** README-reported counts (387/400+, 50+ exercises, 58+ guides, 16 course projects) are not treated as independently audited metrics. No formal quality rankings were assigned. Live content freshness, accessibility, mobile QA, broken links and deployment checks remain open.
