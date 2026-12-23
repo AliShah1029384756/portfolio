@@ -24,7 +24,7 @@
 | 6 | VisionSpeak | visionspeak | visionspeak.md | **Initial record created; runtime QA pending** | Execute Windows setup, camera, YOLO and voice workflow |
 | 7 | SmartAttend AI | smartattend-ai | smartattend-ai.md | **Initial source-backed record created; QA pending** | Verify Windows runtime, LBPH accuracy, consent and local data security |
 | 8 | ClinicOS | clinicos | ClinicOS.md | **Canonical source audit updated; duplicate redirected** | Complete runtime, auth integration, authorization and mobile QA |
-| 9 | SchoolIEP | schooliep | schoolIEP.md / schooliep.md | Consolidate duplicates | Reconcile and retain one canonical record |
+| 9 | SchoolIEP | schooliep | schooliep.md | **Canonical source audit updated; duplicate redirected** | Auth issuer, RBAC, frontend integration, data model and runtime QA |
 | 10 | CareBridge | carebridge | carebridge.md | **Initial source-backed record created; QA pending** | Review PHP security, admin protection and clinical/privacy boundaries |
 | 11 | BODY ATLAS | body-atlas | body-atlas.md | **Initial source-backed record created; QA pending** | Verify Flask/SQLite runtime and biology content accuracy |
 | 12 | AI Facial Expression Recognition | facial-expression | facial-expression.md | **Initial source-backed record created; QA pending** | Verify DeepFace/OpenCV runtime, privacy and model limitations |
@@ -78,7 +78,7 @@ Add these as separate records only after confirming their canonical repository, 
 - [ ] Reconcile all 46 entries against GitHub repositories and live demos.
 - [x] Resolve AutiSmart identity boundary: final team FYP and personal experimental repository have separate canonical records. Individual contribution and runtime evidence still require deeper validation.
 - [x] Consolidate ClinicOS duplicate records: ClinicOS.md is canonical; clinicOS.md is retained as a legacy pointer.
-- [ ] Consolidate SchoolIEP duplicate records.
+- [x] Consolidate SchoolIEP duplicate records: schooliep.md is canonical; schoolIEP.md is retained as a legacy pointer.
 - [ ] Resolve the two multiplayer chess entries.
 - [ ] Decide which university collection items deserve standalone records.
 - [ ] Create missing records from inspected source, not assumptions.
