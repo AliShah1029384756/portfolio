@@ -18,7 +18,7 @@
 
 | # | Repository | Role | Current status | Next action |
 |---:|---|---|---|---|
-| 1 | `Fyp-Autismart` | Final/public FYP flagship | **DOCUMENTATION COMPLETE / VERIFIED** | Freeze; revisit only if deployment/docs change |
+| 1 | `Fyp-Autismart` | Collaborative FAST-NUCES final-year flagship | **README + SOURCE AUDIT COMPLETE** | Runtime/build/lint, role/ownership, mobile and deployment QA pending |
 | 2 | `AutiSmart-Self-Test-` | Personal/experimental full-stack AI project | **README EXPANDED / SOURCE REVIEWED** | Verify dataset/metrics, model artifact, security, personal-vs-FYP contributions and runtime |
 | 3 | `ClinicOS` | Therapy operations full-stack project | **README / API DOCS RECONCILED; SOURCE REVIEWED** | Auth integration, frontend workflows, authorization and runtime QA pending |
 | 4 | `SchoolIEP` | Education/IEP workflow full-stack prototype | **README / API / PHASE REPORT + CENTRAL AUDIT RECONCILED; VERIFIED** | Auth issuer, RBAC, frontend integration, data relationships, tests and runtime QA pending |
