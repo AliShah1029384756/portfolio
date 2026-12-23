@@ -59,7 +59,7 @@
 | 41 | To-Do App | todo | todo-app.md | Record exists / reconcile | Verify current state |
 | 42 | Notes App | notes | notes-app.md | README expanded; source reviewed | Runtime/mobile QA and final audit scoring pending |
 | 43 | Quiz App | quiz | quiz-app.md | README expanded; source reviewed | Runtime/mobile QA and final audit scoring pending |
-| 44 | Weather App | weather | weather-app.md | Record exists / reconcile | Verify current state and API dependency |
+| 44 | Weather App | weather | weather-app.md | README expanded; source reviewed | Live API, credential and mobile QA pending |
 | 45 | REST API | rest-api | rest-api.md | Record exists / reconcile | Verify endpoints, persistence, auth and tests |
 | 46 | HTML Practice Project | html-practice | html-practice-project.md | Record exists / reconcile | Verify current state |
 
