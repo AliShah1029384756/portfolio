@@ -469,3 +469,24 @@ No item is marked complete until its fix is committed and the relevant verificat
 1. Continue with Arcade Lab: inspect repository structure, individual game implementations, source/attribution, mobile controls, shared systems and stale documentation.
 2. Audit the TACO DE PARIS repository as two separate website deliverables; preserve Website 01 while documenting Website 02.
 3. Reconcile all repository and deliverable lists before publishing a final remaining count.
+
+
+### Project Knowledge Base Reconciliation — Progress Log (23 Dec 2026, batch 6)
+
+- Completed source-level parent audit of `Arcade-Lab`: recursive Git tree found 46 tracked files and 28 standalone game directories.
+- Cross-checked all 28 game HTML pages, homepage card records, category attributes, README, brand guidelines and game roadmap.
+- Verified homepage has 28 cards: 12 Arcade, 10 Think & Strategy and 6 Sports. Found stale document title says 27; README had omitted Fruit Frenzy; roadmap's current collection listed only 24 and contains duplicate/outdated planned entries.
+- Added the missing Fruit Frenzy README listing and verified its mechanics from source: Classic, Arcade, Zen and Training modes; swipe/drag slicing, combos, lives/timer, levels, special fruit, bombs and per-mode local best scores.
+- Created `docs/repositories/arcade-lab.md` with parent/child architecture, complete 28-game inventory, brand system, technology boundaries, attribution, evidence limits and QA roadmap.
+- Added the parent audit to the central Project Catalogue.
+- Bubble Blast is an adapted/rebranded MIT-licensed game from mashukui's web-games repository. Its upstream attribution and license are retained; do not describe it as wholly original code.
+- Dedicated QA evidence exists for Neon Rail Rush, Car Parking and Rapid Roll, but their real-device checks remain pending. Most games lack individual detailed README/QA records.
+- No game mechanics or application code were changed. Only the root README game-list description and central documentation were updated. Homepage HTML title and stale roadmap remain identified issues, not silently changed.
+- Arcade Lab is one repository/product with 28 child game deliverables; do not count it as 28 separate repositories.
+
+### Next actions
+
+1. Begin child-game documentation with Bubble Blast, preserving upstream MIT attribution and the user's requirement for a substantial original upgrade rather than a cosmetic reskin.
+2. Continue individual game records and QA matrices, one game at a time, preserving existing game behavior.
+3. Audit TACO DE PARIS Website 01 and Website 02 as separate deliverables within one repository.
+4. Reconcile the overall repository/deliverable inventory before publishing a final remaining-work count.
