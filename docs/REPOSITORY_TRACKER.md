@@ -534,3 +534,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed; no browser/device QA claimed.
 - **Arcade Lab child audits:** 8 of 28 complete; 20 remain. Parent audit complete.
 - Next batch: continue with three more child games.
+
+
+### Arcade Lab Child Audit Batch 03 — Connect Four, Ping Pong and Tic Tac Toe (23 Dec 2026)
+
+- Inspected the complete standalone HTML/CSS/JavaScript source for all three games.
+- Connect Four: verified 7×6 gravity-based board, local and CPU modes, Easy/Smart/Expert CPU levels, four-direction win detection, draw detection, keyboard 1–7 and column controls, undo history and Web Audio. Recorded CPU search latency, undo semantics, tactical scenarios, responsive layout and accessible interaction checks as pending.
+- Ping Pong: verified CPU/local modes, first-to-five scoring, Canvas 2D loop, paddle-angle response, pointer capture, A/D and arrow-key controls, pause/restart, visibility-change pause, resize handling, particles and Web Audio. Recorded physics stability, CPU fairness, touch ergonomics, resize-during-play and canvas accessibility checks as pending.
+- Tic Tac Toe: verified local/CPU modes, Easy/Smart/Expert strategies, eight winning lines, draw handling, session scoreboard, 1–9 keyboard shortcuts, Escape new-round shortcut, accessible cell labels, live status, focus-visible and reduced-motion styles. Recorded CPU strategy, pending-timer transitions, session score behavior and device/accessibility QA as pending.
+- Added dedicated game READMEs in `Arcade-Lab/games/{connect-four,ping-pong,tic-tac-toe}/README.md` and individual central source audits in `docs/repositories/`.
+- Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
+- **Arcade Lab child audits:** 11 of 28 complete; 17 remain. Parent audit remains complete.
+- **Next batch:** continue with the next three unaudited child games, prioritizing source-specific mechanics and provenance.
