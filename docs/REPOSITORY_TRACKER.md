@@ -41,7 +41,7 @@
 | 21 | `html-practice-project` | HTML practice project | **DOCUMENTED** | Leave alone |
 | 22 | `todo-app` | Small frontend practice app | **DOCUMENTED** | Leave alone |
 | 23 | `calculator` | Small frontend practice app | **DOCUMENTED** | Leave alone |
-| 24 | `notes-app` | Small frontend practice app | **DOCUMENTED** | Leave alone |
+| 24 | `notes-app` | Small frontend productivity app | **README EXPANDED / SOURCE REVIEWED** | Runtime, mobile and security QA pending |
 | 25 | `expense-tracker` | Small frontend practice app | **DOCUMENTED** | Leave alone |
 | 26 | `quiz-app` | Small frontend practice app | **DOCUMENTED** | Leave alone |
 | 27 | `weather-app` | Small frontend/API practice app | **DOCUMENTED** | Leave alone |
