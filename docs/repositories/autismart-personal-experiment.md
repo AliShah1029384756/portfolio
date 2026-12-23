@@ -1,131 +1,106 @@
-# AutiSmart — Personal Experimental Repository
+# AutiSmart — Personal Experimental Repository Audit
 
-> **Record status:** Repository README, dependency manifests and source tree inspected; runtime/model evaluation is not verified.  
-> **Canonical repository:** https://github.com/AliShah1029384756/AutiSmart-Self-Test-
+## 1. Identity and relationship
+- Repository: https://github.com/AliShah1029384756/AutiSmart-Self-Test-
+- Type: personal/experimental full-stack codebase.
+- Domain: assistive technology, EdTech, healthcare-adjacent software, AI/ML experimentation.
+- Status: experimental; deployment/runtime unknown.
+- Separate from final collaborative FAST-NUCES FYP: https://github.com/AliShah1029384756/Fyp-Autismart
+- Current tree comparison: personal repo has 191 blob files; FYP repo has 157. 98 files have identical blob SHAs; the repositories also have many different or diverged files. They are related code lineages, not interchangeable copies.
+- Authorship: repository is personal, but commit-level attribution and exact contributions to inherited/shared code still need verification.
 
-## 1. Identity and attribution
+## 2. Source inspection performed
+Inspected recursive repository tree, README, root/backend/frontend manifests and lockfiles, backend server, routes, controllers, models, data-access and service modules, auth/role/child-ownership middleware, email/SMS config, frontend router/context/API/pages, Flask inference service, ML requirements and Kaggle notebook structure/metadata.
 
-- **Project name:** AutiSmart — AI-Powered Autism Support & Early Detection Platform (repository's own description).
-- **Type:** Separate personal experimental/independent codebase.
-- **Attribution:** Personal repository associated with the user; verify commit history and exact individual contribution before making claims about authorship of inherited or reused modules.
-- **Domain:** Healthcare-adjacent assistive software, AI/ML experimentation and full-stack web development.
-- **Lifecycle:** Experimental; current deployment and maintenance status unknown.
-- **Quality rank:** Not assigned.
+## 3. Product scope found in source
+- Caregiver/expert/admin accounts, registration, login, OTP verification and role-aware navigation.
+- Child profiles and caregiver ownership; expert assignments.
+- Assessments with six categories: Eye Contact, Social Interaction, Communication, Repetitive Behavior, Sensory Sensitivity, Focus & Attention.
+- Assessment results, category scores, progress history and PDF child reports.
+- Groq-powered personalized quiz generation and AI emotion scenarios/feedback.
+- Rule-based recommendations mapping category severity to seven games.
+- Interactive games in frontend: Memory Match, Sound Matching, Color Matching, Emotion Explorer, Pattern Builder, Eye Contact Game, Communication Builder.
+- Caregiver–expert REST chat and Socket.IO real-time messaging.
+- Admin user and assessment management, notifications and expert assignment workflows.
+- Separate ViT-B/16 image-classification microservice.
 
-**Critical separation:** This repository is not the final FAST-NUCES team FYP repository `Fyp-Autismart`. Do not combine their feature lists, team attribution, model implementation, dates or architecture into one project record.
+These are source-level capabilities; no complete end-to-end execution was performed.
 
-## 2. Product summary
+## 4. Architecture and stack
 
-The repository README describes a full-stack platform concept for autism-community support, screening-related workflows, personalized therapy-oriented activities, interactive learning, expert-caregiver communication and progress analytics.
+### Frontend
+- React ^19.2.0, React DOM ^19.2.0, Vite ^7.2.4, @vitejs/plugin-react ^5.1.1.
+- React Router DOM ^7.9.6, Axios ^1.13.2.
+- Bootstrap ^5.3.8, Bootstrap Icons ^1.13.1.
+- Chart.js ^4.5.1, react-chartjs-2 ^5.3.1.
+- Socket.IO Client ^4.8.3, react-webcam ^7.2.0, react-form-builder2 ^0.20.3.
 
-The README describes an image-based autism screening experiment using a Vision Transformer (ViT-B/16) through a Flask service. This is a repository claim, not evidence of clinically valid autism detection. No diagnostic accuracy or clinical validation is established by the inspected materials.
-
-## 3. Features described in the repository README
-
-- Image-upload screening experiment with a ViT-B/16 model served through Flask.
-- AI-assisted quiz generation using Groq/Llama 3.3.
-- Recommendation concepts based on behaviour and activity history.
-- Emotion Explorer content.
-- Therapy-oriented games, including attention, memory, emotion, pattern, communication, visual and auditory activities.
-- Caregiver, expert and admin role concepts.
-- Expert-caregiver communication using Socket.IO.
-- Notifications and progress/reporting dashboards.
-- PDF reports and chart-based analytics.
-- Authentication and role-based access.
-- File upload and Firebase storage claims.
-
-These items are documented in the repository README. They have not all been independently verified as operational in the current source or a running deployment.
-
-## 4. Technology evidence
-
-### Backend dependencies
-The inspected `backend/package.json` includes:
-- Node.js / Express 5
-- MongoDB / Mongoose
-- JWT and bcryptjs
-- Nodemailer
-- Groq SDK
-- Firebase / Firebase Admin
-- Multer
-- Socket.IO
-- PDFKit
-- Axios and Twilio
-
-A dependency being present does not prove that every associated integration is active or correctly configured.
+### Backend
+- Node.js (not pinned), Express ^5.1.0.
+- MongoDB driver ^7.0.0, Mongoose ^9.0.0.
+- bcryptjs ^3.0.3, jsonwebtoken ^9.0.2.
+- Socket.IO ^4.8.3, Groq SDK ^0.37.0.
+- Firebase ^12.6.0, Firebase Admin ^12.1.0.
+- Nodemailer ^8.0.7, Twilio ^5.10.6, Multer ^2.1.1, PDFKit ^0.17.2, Axios ^1.13.6.
+- dotenv ^17.2.3, nodemon ^3.1.11.
 
 ### ML service
-The repository contains:
-- `ML/flask_api.py`
-- `ML/requirements.txt`
-- `ML/vit-alexnet-densenet-mobilenet-regnet.ipynb`
+- Python (not pinned); Flask >=3.0.0, PyTorch >=2.0.0, torchvision >=0.15.0, Pillow >=10.0.0.
+- Notebook also imports pandas, NumPy, scikit-learn, Matplotlib, tqdm.
+- Model file expected: ML/best_vit_b16.pth; not present in current Git tree.
 
-The inspected ML requirements include Flask, PyTorch, torchvision and Pillow. The notebook filename indicates experimentation with multiple model families, but does not establish training methodology, model quality, reproducibility or clinical performance.
+Dependency declarations do not prove every Firebase/Twilio/PDF/email feature is fully configured or production-operational.
 
-### Frontend/backend layout
-The source tree contains separate `frontend/`, `backend/` and `ML/` areas. Exact active runtime wiring, service contracts and data flow require a deeper code review.
+## 5. Backend architecture and models
+- Express server creates HTTP server + Socket.IO; MongoDB connection attempted asynchronously.
+- Route mounts: /api/auth, /api/admin, /api/caregiver (child and goal routes), /api/assessments, /api/chat; public /health.
+- Models: User, Child, Assessment, AssessmentResult, ChildQuiz, ChildGoal, Activity, Message.
+- Services include authentication, child management, assessment scoring/results, Groq quiz generation, recommendations, chat and AI chat.
+- ChildOwnership middleware checks caregiver ownership and expert assignment; role middleware used on admin/chat and selected assessment operations. Verify every route's protection in a dedicated security test before claiming complete RBAC.
 
-## 5. AI/ML claims and responsible-use restrictions
+## 6. Assessment and scoring
+- Assessment categories and response score arrays are application-defined.
+- AssessmentResult stores totalScore, totalQuestions, scorePercentage, autismLevel, categoryScores and individual answers.
+- Frontend labels results as Beginner / Intermediate / Advanced based on application thresholds.
+- Recommendation service uses a 0.40 severity threshold to flag categories and maps these to games.
+- These are software heuristics, not clinically validated screening or diagnostic criteria. Do not use medical labels or claim diagnostic validity.
 
-- ViT-B/16 image screening is described in README; no validated performance metrics were verified.
-- A model prediction must not be presented as a diagnosis.
-- Do not publish accuracy, precision, recall, sensitivity, specificity, dataset size, fairness or clinical efficacy claims without reproducible evaluation evidence.
-- Autism is not responsibly represented as a definitive binary label from a single image without appropriate clinical evidence and safeguards.
-- Any future public demo should clearly label itself as an educational experiment, avoid collecting real child images, and use synthetic/sample data.
-- A qualified clinical/research review would be necessary before any real-world screening use.
+## 7. ML research and inference
+- Kaggle notebook title: Autism Spectrum Disorder Detection — ViT and CNN Models Training.
+- Notebook metadata identifies a Kaggle dataset source and GPU-enabled notebook.
+- Architectures explored: ViT-B/16, AlexNet, MobileNet V2, MobileNet V3 Large, RegNet X-400MF, DenseNet-121 and DenseNet-169.
+- Flask service reconstructs torchvision ViT-B/16 with a two-class head; transforms images to 224×224 and ImageNet normalization; returns autistic or non_autistic plus softmax confidence.
+- Flask expects best_vit_b16.pth in ML directory; file is absent from repository tree.
+- Notebook results/metrics require a separate reproducibility review; no metric claim is approved by this audit.
+- A single-image classifier is not a clinical autism diagnostic system. Dataset provenance, consent, representativeness, leakage, calibration, bias and external validation are unresolved.
 
-## 6. Data, privacy and security
+## 8. Security, privacy and reliability observations
+1. Backend server continues starting after MongoDB connection failure, potentially creating partial service behavior.
+2. CORS and Socket.IO allowed origins are hard-coded to localhost:5173 and 127.0.0.1:5173; production allowlist required.
+3. Flask inference endpoint has no visible authentication, upload-size limit or rate limit in inspected source.
+4. Flask loads weights at startup and exits if best_vit_b16.pth is missing.
+5. Child profiles contain names, DOB, diagnosis, special needs, notes, image references and detection history; this is sensitive child information.
+6. Review role/ownership enforcement on every API and Socket.IO event, uploaded file authorization, Firebase storage rules, retention/deletion, report exports and logs.
+7. Assessment score labels and AI-generated advice need explicit non-diagnostic disclaimers and professional review.
+8. No automated test suite or complete test evidence was established in this pass.
 
-The README describes child-related profiles, uploaded images, expert-caregiver communication, reports and authentication. These imply sensitive-data risks.
+## 9. Portfolio evaluation
+- Scope/ambition: high for an academic/personal experimental system.
+- Technical breadth: substantial across frontend, API, database, real-time communication and ML.
+- Functional completeness: source modules exist; runtime/integration not independently verified.
+- AI/ML validity: research prototype only; weights absent, reproducibility and metrics not verified.
+- Security/privacy: sensitive domain, requires further review before real-world use.
+- Portfolio role: potentially a strong full-stack/AI case study, but not a clinically validated product. Keep separate from team FYP and avoid sole-authorship claims for shared code.
+- Numeric rank: deferred pending contribution map, end-to-end QA, reproducible ML evidence and security review.
 
-Before any deployment or public demonstration:
-1. Audit whether uploaded images are stored, transmitted, retained or deleted.
-2. Confirm access controls and child/caregiver ownership enforcement.
-3. Review authentication, session handling, role authorization and rate limiting.
-4. Verify Firebase storage rules and avoid public access to sensitive uploads.
-5. Check Socket.IO authorization and message access boundaries.
-6. Ensure logs, sample data and exported reports contain no real child data.
-7. Keep credentials and environment secrets outside Git.
-8. Provide consent, privacy and retention policies if any real user data is ever handled.
+## 10. Improvement priorities
+1. Map personal-vs-FYP source lineage and individual contribution.
+2. Verify dataset provenance, license/consent, split integrity and held-out metrics.
+3. Recover model artifact with provenance/checksum and run reproducible inference tests.
+4. Secure Flask service with authentication, upload limits, validation and rate limiting.
+5. Perform child-data privacy, retention, deletion and access-control review.
+6. Add backend/frontend/ML integration and automated tests using synthetic data.
+7. Verify deployment configuration, production CORS, secrets, storage rules and monitoring.
 
-No privacy compliance, clinical safety or production security certification is claimed.
-
-## 7. Evidence and open questions
-
-- Repository: https://github.com/AliShah1029384756/AutiSmart-Self-Test-
-- README, backend package manifest, ML requirements and source tree inspected on 2026-12-23.
-- Model notebook present: `ML/vit-alexnet-densenet-mobilenet-regnet.ipynb`.
-- Live deployment: **Unknown — verify**.
-- Model weights/checkpoints and provenance: **Unknown — verify**.
-- Dataset source, consent, licensing and train/test split: **Unknown — verify**.
-- Reproducible metrics and external evaluation: **Unknown — verify**.
-- Current frontend build and backend runtime health: **Unknown — verify**.
-- Exact personal implementation contribution versus reused/copied components: **Unknown — verify through commit history and code review**.
-
-## 8. Career relevance
-
-Potentially useful as:
-- Independent full-stack experimentation.
-- AI/ML service integration.
-- Exploring computer-vision model serving.
-- Connecting frontend, backend and Python ML components.
-- Healthcare-adjacent product exploration with responsible-use awareness.
-
-Use the label **personal experiment/prototype** unless runtime and evaluation evidence supports a stronger status. Do not position it as a clinically validated screening product.
-
-## 9. Ranking
-
-**Overall score:** Not yet assigned.  
-**Confidence:** Medium for repository structure and documented dependencies; low for model validity and actual end-to-end feature operation.  
-**Purpose-specific fit:** Provisional — AI/ML Experimentation, Full Stack, Computer Vision Integration, Healthcare Product Exploration.  
-**Reason:** The source tree establishes an ML service and full-stack codebase, but model provenance, metrics, runtime integration and data safeguards are unverified.
-
-## 10. Relationship to final team FYP
-
-- **This record:** Personal experimental repository `AutiSmart-Self-Test-`.
-- **Separate record:** Collaborative FAST-NUCES final FYP `Fyp-Autismart`.
-- Similar naming and overlapping product concepts do not make them the same deliverable.
-- Their source code, team members, roles, capabilities, architecture, model claims and deployment status must remain separately documented.
-
-## 11. Change log
-
-- 2026-12-23 — Initial record created from repository README, backend package manifest, ML requirements and source-tree inspection.
+## 11. Verification boundary
+Source-level audit completed. README and central record updated. No application source code changed. No runtime, model inference, database, email, SMS, Groq, Firebase, mobile, accessibility or penetration tests performed.
