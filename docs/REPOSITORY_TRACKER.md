@@ -22,7 +22,7 @@
 | 2 | `AutiSmart` | Personal/experimental FYP version | **HOLD** | Do not mix with final FYP; revisit only if needed |
 | 3 | `ClinicOS` | Healthcare/clinic management | **DONE** | Freeze |
 | 4 | `SchoolIEP` | Education/IEP platform | **DONE** | Freeze |
-| 5 | `EduConnect` | Earlier education/forum/counseling project | **DOCUMENTED** | Freeze; use as historical/supporting evidence |
+| 5 | `EduConnect` | Student-support full-stack prototype | **README EXPANDED / SOURCE REVIEWED** | Persistence, auth, email, security and runtime QA pending |
 | 6 | `educore-open-learning-hub` | Public open-learning platform | **DOCUMENTED** | Freeze |
 | 7 | `fast-nuces-resources` | FAST-specific resource hub | **DOCUMENTED** | UI polish later; otherwise freeze |
 | 8 | `high-impact-student-projects` | Learning/impact content repository | **FROZEN** | Freeze |
@@ -121,7 +121,7 @@ This section records the work completed during the current public online-presenc
 
 6. **Detailed project case-study consistency**
    - Updated the AutiSmart detailed case study so its technology description matches the current public `Fyp-Autismart` repository rather than the older HTML/CSS/JS stack wording.
-   - Cross-checked EduConnect against its repository README and found no change necessary.
+   - Re-audited EduConnect source: Mongoose connection is attempted, but controllers use in-memory store; password-reset/email controllers are placeholders; role, secret, upload and test gaps documented.
 
 7. **No-change decisions recorded mentally during audit**
    - Do not repeatedly modify repositories already marked DONE/DOCUMENTED/FROZEN without a concrete new reason.
@@ -398,3 +398,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Corrected the evidence boundary: login does not create a session/token; express-session is declared but unused; Jenkins is documented as a setup example, with no committed Jenkinsfile/workflow found.
 - README's historical 39-pass claim was retained only as a historical claim; tests were not rerun during this pass.
 - Application source was not changed. Runtime, security and CI verification remain open.
+
+
+### EduConnect — Full source audit and documentation update (23 Dec 2026)
+
+- Inspected app bootstrap, package manifest, routes, controllers, middleware, in-memory store, upload configuration and key frontend modules/pages.
+- Expanded repository README and central audit with feature map, API areas, package versions, setup, architecture, security findings and evidence boundaries.
+- Corrected prior README-only assumption: MONGODB_URI triggers a Mongoose connection attempt, but feature controllers use utils/store.js in-memory arrays/maps; no Mongoose models/feature queries found.
+- Confirmed bcryptjs + JWT auth, but JWT falls back to dev-secret; public signup permits counselor self-selection; hard-coded seeded admin credentials exist.
+- Nodemailer is declared but email controllers are placeholders; forgot-password creates an in-memory reset token that is neither delivered nor returned.
+- Upload size limit exists without MIME/content validation; CORS is unrestricted; no automated test suite exists and npm test is a placeholder failure.
+- GitHub Pages demo is separate sample data, not connected backend. Backend deployment and runtime/security/mobile QA remain unverified.
+- Application source was not modified. Numeric ranking remains unassigned; provisional position is supporting EdTech/backend evidence, not a production-ready flagship.
