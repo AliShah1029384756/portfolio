@@ -3,7 +3,7 @@
  > Canonical index for all meaningful project and delivery work, not only repositories. Categorization and relationship rules: [PROJECT_TAXONOMY.md](PROJECT_TAXONOMY.md). This remains a reconciliation worklist, not a final quality ranking. The 46 names below were read from the original portfolio registry; duplicates, collections, and related projects still need source-level reconciliation.
 
 **Last inventory source:** original portfolio repository, projects-data.js.  
-**Current rule:** no project receives a quality rank until its ownership, implementation, current links, and evidence have been inspected.
+**Current rule:** no project receives a quality rank until its ownership, implementation, current links, and evidence have been inspected. Repository cleanup and professionalization actions are tracked separately in [GITHUB_PROFESSIONALIZATION_AUDIT.md](GITHUB_PROFESSIONALIZATION_AUDIT.md).
 
 ## Coverage status
 
