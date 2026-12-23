@@ -98,3 +98,23 @@ Potential evidence for:
 ## 11. Change log
 
 - 2026-12-23 — Initial record created from repository README and recursive source-tree inspection.
+
+## 12. Detailed technology and tooling inventory
+
+| Category | Verified item | Role / evidence | Version |
+|---|---|---|---|
+| Language | Python | Main local desktop application; README and source tree | Python 3.11 (64-bit) is the documented setup target |
+| UI framework | Streamlit | Application interface; README dependency list | Exact package version Unknown — verify |
+| Computer vision | OpenCV | Webcam/image processing integration | Exact package version Unknown — verify |
+| Detection framework | Ultralytics | YOLO11n model integration | Exact package version Unknown — verify |
+| Model | YOLO11n | Pretrained object detection; model family/name in README | Exact model artifact/checksum Unknown — verify |
+| Speech library | pyttsx3 | Text-to-speech integration | Exact package version Unknown — verify |
+| Operating platform | Windows 10 | Documented target platform | Build/edition compatibility Unknown — verify |
+| Voice engine | Windows text-to-speech | English/Urdu speech output; README | Installed voice availability varies |
+| Setup tooling | Windows batch scripts (setup.bat, run.bat) | Environment setup and launch workflow; source tree | Not applicable |
+| Python environment/package tooling | Virtual environment and dependency installation | README setup workflow | Exact pip/tool versions Unknown — verify |
+| Developer platform | GitHub | Source repository and documentation | Not applicable |
+| Browser preview | GitHub Pages | Illustrative portfolio preview only; not the original YOLO/Windows runtime | Not applicable |
+| IDE/editor and local test tools | Unknown — verify | No specific editor or independent test tool is established by current evidence | — |
+
+**Tooling boundary:** The browser preview must not be counted as the runtime platform for the original app. Exact requirements pins, model artifact, package versions, local test commands and IDE remain Unknown — verify.
