@@ -450,3 +450,22 @@ No item is marked complete until its fix is committed and the relevant verificat
 1. Continue source audit with Spanish Seekho, including actual route/lesson counts and distinguishing implemented lessons from planned curriculum.
 2. Continue with Arcade Lab and the distinct website deliverables.
 3. Reconcile all repository and deliverable lists before publishing a final remaining count.
+
+
+### Project Knowledge Base Reconciliation — Progress Log (23 Dec 2026, batch 5)
+
+- Completed source inventory of `Spanish-Seekho` using a recursive Git tree and inspected README, AGENTS, specification, handoff, roadmap, lesson playbook/batch plan, curriculum plan, homepage JavaScript, six course indexes, manifest and service worker.
+- Exact route inventory: A1 25 core + 4 closing; A2 23 + 4; B1/B2/C1/C2 each 24 + 4. Total 144 core lesson HTML pages and 24 closing activity pages. Six Spain Life routes, one practice route (four modes), and Word Explorer also exist.
+- Verified homepage localStorage keys include `ss-language`, `ss-completed`, six level progress keys, `ss-last-lesson` and `ss-practice-flash`; A1/A2 closing activity keys were also confirmed. Do not migrate or clear these keys without a complete preservation audit.
+- Verified static HTML/CSS/vanilla JS, localStorage, Web App Manifest, service worker, browser SpeechSynthesis, GitHub Pages. Current inspected service-worker cache string is `spanish-seekho-v152`; older handoff/roadmap versions are historical snapshots.
+- Rewrote the central Spanish Seekho audit with exact route counts, architecture, verified functionality, evidence limits, safe portfolio claims and a release-QA plan.
+- Cleaned duplicate Portfolio Links sections in the project README to one canonical list.
+- Updated the central catalogue. Technology index already contains the initial source-backed Spanish Seekho stack entry; this batch did not claim an unknown Word Explorer provider or exact dependency versions.
+- No application lesson, JavaScript, CSS or service-worker code was changed. Runtime, Android, accessibility, language accuracy, PWA/offline and learner-outcome testing remain outstanding.
+- The approved 168-module target is the project's own curriculum design, not a CEFR-prescribed count or an accreditation claim. Existing A1/A2 page counts differ from 24 core outcomes and require careful many-to-many mapping while preserving routes and learner progress.
+
+### Next actions
+
+1. Continue with Arcade Lab: inspect repository structure, individual game implementations, source/attribution, mobile controls, shared systems and stale documentation.
+2. Audit the TACO DE PARIS repository as two separate website deliverables; preserve Website 01 while documenting Website 02.
+3. Reconcile all repository and deliverable lists before publishing a final remaining count.
