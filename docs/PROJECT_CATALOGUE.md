@@ -263,3 +263,14 @@ The following child games now have individual source-backed records. Arcade Lab 
 | Neon Snake | [Source audit](repositories/arcade-lab-neon-snake.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/tree/main/games/neon-snake) |
 
 **Current child audit coverage:** 8 of 28 complete; 20 remain. Parent audit remains complete. These are static source audits; runtime/device QA is not implied. No game source or mechanics were modified.
+
+
+### Arcade Lab — Child Game Audit Batch 03 (23 Dec 2026)
+
+| Child game | Individual source audit | Game README |
+|---|---|---|
+| Connect Four | [Source audit](repositories/arcade-lab-connect-four.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/connect-four/README.md) |
+| Ping Pong | [Source audit](repositories/arcade-lab-ping-pong.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/ping-pong/README.md) |
+| Tic Tac Toe | [Source audit](repositories/arcade-lab-tic-tac-toe.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/tic-tac-toe/README.md) |
+
+**Current child audit coverage:** 11 of 28 complete; 17 remain. Parent audit remains complete. These are static source audits; browser/device QA is not implied. Only documentation and catalogue files changed; game source and mechanics remain untouched.
