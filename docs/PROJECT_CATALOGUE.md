@@ -60,7 +60,7 @@
 | 42 | Notes App | notes | notes-app.md | README expanded; source reviewed | Runtime/mobile QA and final audit scoring pending |
 | 43 | Quiz App | quiz | quiz-app.md | README expanded; source reviewed | Runtime/mobile QA and final audit scoring pending |
 | 44 | Weather App | weather | weather-app.md | README expanded; source reviewed | Live API, credential and mobile QA pending |
-| 45 | REST API | rest-api | rest-api.md | Record exists / reconcile | Verify endpoints, persistence, auth and tests |
+| 45 | REST API — Task Manager | rest-api | rest-api.md | README expanded; source reviewed | Runtime/API QA; persistence, auth and test gaps documented |
 | 46 | HTML Practice Project | html-practice | html-practice-project.md | Record exists / reconcile | Verify current state |
 
 ## New projects not represented in this 46-entry snapshot
