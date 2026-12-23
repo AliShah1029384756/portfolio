@@ -490,3 +490,14 @@ No item is marked complete until its fix is committed and the relevant verificat
 2. Continue individual game records and QA matrices, one game at a time, preserving existing game behavior.
 3. Audit TACO DE PARIS Website 01 and Website 02 as separate deliverables within one repository.
 4. Reconcile the overall repository/deliverable inventory before publishing a final remaining-work count.
+
+
+### Arcade Lab Child Audit — Bubble Blast (23 Dec 2026)
+
+- Created `docs/repositories/arcade-lab-bubble-blast.md` from source inspection of the complete standalone game page, `ATTRIBUTION.md` and `LICENSE-MIT.txt`.
+- Verified Bubble Blast is adapted/rebranded from mashukui's Bubble Shooter under MIT. The original gameplay code is retained; do not claim the underlying game code as wholly original. Preserve the MIT notice and author attribution.
+- Documented board rules, matching/floating-bubble graph traversal, scoring/combo, level progression, row additions, three power-ups, game states, mouse/touch/keyboard input, canvas rendering, Web Audio, local best-score storage and static deployment.
+- Identified source-level QA items: Android touch accuracy, board edge cases, pause/game-over transitions, accessibility (including `user-scalable=no`), share fallback, localStorage startup handling and difficulty balance.
+- Added the child audit link to the central Project Catalogue. No game source, mechanics, art or license file changed.
+- **Arcade Lab documentation count:** parent audit complete (1); child game audits complete (1 of 28); 27 child game audits remain.
+- Next: continue with the next substantial child game, preserving provenance and testing boundaries. Then audit TACO DE PARIS Website 01 and Website 02 separately.
