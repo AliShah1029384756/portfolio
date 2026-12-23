@@ -1,0 +1,89 @@
+# TACO DE PARIS — Website 02
+
+> **Record status:** Source-inspected; separate website concept in the shared repository. Fresh mobile/runtime QA and stakeholder selection remain to be confirmed.  
+> **Primary category:** Client, Friend & Community Deliverables  
+> **Canonical repository:** https://github.com/AliShah1029384756/taco-de-paris-website  
+> **Project location:** `website-02/`  
+> **Live website:** https://alishah1029384756.github.io/taco-de-paris-website/website-02/
+
+## 1. Identity, ownership and delivery context
+
+- **Deliverable:** TACO DE PARIS — Website 02, a distinct redesigned restaurant website.
+- **Recipient / stakeholder:** TACO DE PARIS, Málaga, Spain.
+- **Creator role:** Website design and development by the user, based on the project context.
+- **Repository relationship:** Shares a GitHub repository with Website 01 but has its own directory, HTML, CSS, JavaScript, cart logic, metadata and deployment path.
+- **Purpose:** A separate alternative experience for restaurant review; the restaurant's final selection/acceptance is **Unknown — verify**.
+- **Ranking:** Not assigned.
+
+## 2. Product summary
+
+A mobile-first, tourist-oriented restaurant website intended to help local and international visitors quickly understand the menu, prices, location, opening hours and ordering options. The design plan describes an “Urban Editorial / Málaga Street Food” direction and explicitly aims to avoid presenting stock imagery as real restaurant food.
+
+## 3. Verified scope and features
+
+The Website 02 plan and source identify:
+
+- Separate responsive page and mobile navigation.
+- Spanish, English and French language controls.
+- Six menu categories and a menu dataset planned around 65 products with verified EUR prices.
+- Menu category navigation and search.
+- Cart drawer with item quantities, subtotal and persistent cart storage.
+- Pickup/delivery selection, delivery address validation and WhatsApp order handoff.
+- Delivery minimum of €10, delivery area within 3 km and fee confirmation by the restaurant.
+- No online payment; cash/card preference is communicated.
+- Tourist-facing explanation of French Tacos.
+- Restaurant story/location section, Google Maps directions, hours, visitor guide and FAQs.
+- Restaurant structured data, canonical URL, Open Graph/Twitter metadata, `robots.txt` and `sitemap.xml`.
+- Real shop photograph and original logo are referenced from the parent repository's shared assets.
+- The cart translation dictionary in the inspected source includes Spanish, English and French labels.
+
+## 4. Verified business information encoded in the plan/source
+
+- TACO DE PARIS, C/ Puerta de Buenaventura, 2, Málaga, Spain.
+- Daily hours: 15:00–07:00 the following day.
+- Takeaway and delivery only; no dine-in.
+- Delivery area within 3 km; €10 minimum for delivery only.
+- Delivery fee is confirmed by the restaurant, not invented by the website.
+- Cash and card; no online payment.
+- Halal options are mentioned without claiming formal certification.
+- WhatsApp: +34 622 456 838.
+- Map link: https://maps.app.goo.gl/JDP1Z9PTPxXP8dSb7
+
+These are project-documented business details and should be reconfirmed before future public edits.
+
+## 5. Technology and architecture
+
+- HTML, CSS and vanilla JavaScript.
+- Separate files: `website-02/index.html`, `styles.css`, `app.js`, `cart.js`, `robots.txt` and `sitemap.xml`.
+- Static GitHub Pages deployment; no backend, online payment integration or paid runtime service is described.
+- Shared logo/shop assets are referenced from the parent `assets/` folder to avoid duplication.
+
+## 6. Evidence boundaries
+
+- The source and plan establish the intended feature scope; they do not prove every interaction has passed current device testing.
+- The plan calls for complete translation review, mobile QA, accessibility, performance, SEO and launch checks. Completion of every gate must not be assumed from the presence of the code.
+- Live cart behavior, all 65 product records/prices, mobile menu, translation completeness, order validation, image loading and stakeholder acceptance: **Unknown — verify**.
+- Do not describe the site as a production restaurant backend, payment gateway, order-tracking platform or automated delivery system.
+
+## 7. Remaining verification
+
+1. Test mobile navigation, category tabs, search, product options, cart drawer and keyboard focus.
+2. Verify every menu item, price, description and stock state with the restaurant.
+3. Test the cart in ES/EN/FR from product selection through WhatsApp handoff.
+4. Confirm pickup/delivery rules, address validation and WhatsApp number.
+5. Validate social image reachability, canonical URL, structured data and deployed Pages path.
+6. Confirm stakeholder review and which website concept the restaurant intends to use.
+
+## 8. Portfolio relevance
+
+Potential evidence for mobile-first front-end product design, multilingual UX, menu/catalogue rendering, client-side cart state, local persistence, input validation, WhatsApp ordering, tourist-oriented content design and SEO/social metadata.
+
+## 9. Ranking
+
+**Overall score:** Not assigned.  
+**Confidence:** Medium for the coded structure and documented scope; runtime, content accuracy, translation quality and client acceptance require further evidence.  
+**Potential fit:** Frontend Development, Multilingual UX, Responsive Web, Small-Business Digital Products.
+
+## 10. Change log
+
+- 2026-12-23 — Initial separate record created after inspecting Website 02 plan, directory tree, HTML and cart implementation. Website 01 remains a separate canonical project.
