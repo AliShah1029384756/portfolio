@@ -23,7 +23,7 @@
 | 5 | EduConnect | educonnect | educonnect.md | README expanded; source reviewed | Runtime, persistence, security and attribution QA pending |
 | 6 | VisionSpeak | visionspeak | visionspeak.md | **Initial record created; runtime QA pending** | Execute Windows setup, camera, YOLO and voice workflow |
 | 7 | SmartAttend AI | smartattend-ai | smartattend-ai.md | **Initial source-backed record created; QA pending** | Verify Windows runtime, LBPH accuracy, consent and local data security |
-| 8 | ClinicOS | clinicos | ClinicOS.md / clinicOS.md | Consolidate duplicates | Reconcile and retain one canonical record |
+| 8 | ClinicOS | clinicos | ClinicOS.md | **Canonical source audit updated; duplicate redirected** | Complete runtime, auth integration, authorization and mobile QA |
 | 9 | SchoolIEP | schooliep | schoolIEP.md / schooliep.md | Consolidate duplicates | Reconcile and retain one canonical record |
 | 10 | CareBridge | carebridge | carebridge.md | **Initial source-backed record created; QA pending** | Review PHP security, admin protection and clinical/privacy boundaries |
 | 11 | BODY ATLAS | body-atlas | body-atlas.md | **Initial source-backed record created; QA pending** | Verify Flask/SQLite runtime and biology content accuracy |
@@ -77,7 +77,7 @@ Add these as separate records only after confirming their canonical repository, 
 
 - [ ] Reconcile all 46 entries against GitHub repositories and live demos.
 - [x] Resolve AutiSmart identity boundary: final team FYP and personal experimental repository have separate canonical records. Individual contribution and runtime evidence still require deeper validation.
-- [ ] Consolidate ClinicOS duplicate records.
+- [x] Consolidate ClinicOS duplicate records: ClinicOS.md is canonical; clinicOS.md is retained as a legacy pointer.
 - [ ] Consolidate SchoolIEP duplicate records.
 - [ ] Resolve the two multiplayer chess entries.
 - [ ] Decide which university collection items deserve standalone records.
