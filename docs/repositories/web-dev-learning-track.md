@@ -65,9 +65,9 @@ The track explicitly includes portfolio packaging and links to a web-track case-
 
 README is already concise and well-structured. No unnecessary code redesign was justified. The important missing piece was durable documentation of its role and relationship to the other learning repositories; that is now recorded here.
 
-## Portfolio Position
+## Portfolio relevance (qualitative context only — not a formal score)
 
-**Medium-high.** Strong evidence of structured learning design, mentoring ability, engineering discipline, and knowledge organization. Particularly valuable when presenting the user as both a developer and CS educator/mentor.
+Qualitatively relevant as a structured curriculum asset; this is not a verified ranking score. Strong evidence of structured learning design, mentoring ability, engineering discipline, and knowledge organization. Particularly valuable when presenting the user as both a developer and CS educator/mentor.
 
 ## Status
 
@@ -76,3 +76,16 @@ README is already concise and well-structured. No unnecessary code redesign was 
 ## Last README Verification
 
 The repository README reported **April 1, 2026** as its last verification date. Future changes should update that date when the README is materially reviewed.
+
+
+## Taxonomy and ecosystem relationships
+
+- **Primary category:** Education, Learning Hubs & Resources.
+- **Secondary tags:** Curriculum source, full-stack engineering, project-driven learning, testing, security, DevOps, mentoring.
+- **Canonical repository:** https://github.com/AliShah1029384756/web-dev-learning-track
+- **Related presentation layer:** [Web Development Learning Hub](https://github.com/AliShah1029384756/web-dev-learning-hub) · [Live hub](https://alishah1029384756.github.io/web-dev-learning-hub/).
+- **Canonical role:** Detailed curriculum and execution framework; the public hub is the student-facing navigation/presentation experience.
+- **Status evidence:** README describes the framework as active and mentor-assisted/self-driven. Actual cohort use, completion outcomes and learning impact: **Unknown — verify**.
+- **Formal ranking:** Not assigned under the central ranking framework; prior qualitative portfolio positioning is not a verified score.
+- **Remaining checks:** Validate module depth, exercise quality, link freshness, prerequisites, sequencing and alignment between hub and track.
+
