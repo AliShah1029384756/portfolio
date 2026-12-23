@@ -546,3 +546,15 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
 - **Arcade Lab child audits:** 11 of 28 complete; 17 remain. Parent audit remains complete.
 - **Next batch:** continue with the next three unaudited child games, prioritizing source-specific mechanics and provenance.
+
+
+### Arcade Lab Child Audit Batch 04 — Penalty Shootout, Sumo Showdown and Sling Puck (23 Dec 2026)
+
+- Inspected the complete standalone HTML/CSS/JavaScript source for all three games.
+- Penalty Shootout: verified CPU/local modes, five-kick regulation, sudden death, shot aiming/power, keeper control, Canvas 2D animation, Pointer Events and keyboard controls. Flagged uncancelled delayed next-kick callback on reset/mode changes, sudden-death/role transitions, canvas accessibility and mobile QA.
+- Sumo Showdown: verified CPU/local modes, best-of-three rounds, countdown, charged shove, movement damping, player collision response, ring-boundary detection, on-screen controls, WASD/arrows, pause and visibility pause. Flagged delayed transition callbacks, physics edge cases, CPU balance and touch/accessibility QA.
+- Sling Puck: verified five pucks per side, local/CPU modes, elastic drag/release launch, friction, pairwise collisions, centre-gate/wall boundaries, CPU auto-launch, pause/reset/sound and responsive Canvas sizing. Flagged drag-only accessibility, mouse/touch lifecycle, scoring boundaries and lack of visibility pause.
+- Added dedicated game READMEs in `Arcade-Lab/games/{penalty-shootout,sumo,sling-puck}/README.md` and individual central source audits in `docs/repositories/`.
+- Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
+- **Arcade Lab child audits:** 14 of 28 complete; 14 remain. Parent audit remains complete.
+- **Next batch:** select the next three unaudited games from the live repository inventory; do not infer folder names from the old plan.
