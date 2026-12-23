@@ -1,6 +1,6 @@
 # Project Catalogue
 
-> Canonical index for project-level documentation. This is a reconciliation worklist, not a final quality ranking. The 46 names below were read from the original portfolio registry; duplicates, collections, and related projects still need source-level reconciliation.
+ > Canonical index for all meaningful project and delivery work, not only repositories. Categorization and relationship rules: [PROJECT_TAXONOMY.md](PROJECT_TAXONOMY.md). This remains a reconciliation worklist, not a final quality ranking. The 46 names below were read from the original portfolio registry; duplicates, collections, and related projects still need source-level reconciliation.
 
 **Last inventory source:** original portfolio repository, projects-data.js.  
 **Current rule:** no project receives a quality rank until its ownership, implementation, current links, and evidence have been inspected.
@@ -85,3 +85,46 @@ Add these as separate records only after confirming their canonical repository, 
 - [ ] Verify links, features, technology, status, and attribution.
 - [ ] Apply evidence-based ranking after documentation.
 - [ ] Update REPOSITORY_TRACKER.md and archive README after reconciliation.
+
+
+## Additional known work beyond the original 46-entry registry
+
+These items were identified from active repositories, live URLs and recent project work. Add them to the canonical catalogue and create individual records where they represent distinct deliverables. A shared repository does not mean a shared project record.
+
+### Client, friend and community deliverables
+
+| Deliverable | Source / live destination | Purpose | Documentation action |
+|---|---|---|---|
+| TACO DE PARIS — Website 01 | [Repository](https://github.com/AliShah1029384756/taco-de-paris-website) · [Live site](https://alishah1029384756.github.io/taco-de-paris-website/) | Restaurant information, multilingual menu and WhatsApp ordering | Create its own record; preserve Website 01 |
+| TACO DE PARIS — Website 02 | Same repository, `website-02/` · [Website 02 live path](https://alishah1029384756.github.io/taco-de-paris-website/website-02/) | Separate redesigned restaurant ordering experience | Separate record; do not merge with Website 01 |
+| Hussain Abbas — Portfolio Website | [Repository](https://github.com/aaa234-design/aaa234-design) · [Live site](https://aaa234-design.github.io/aaa234-design/) | Friend's professional portfolio and digital profile | Create a client/friend-delivery record; document exact contribution and recipient context |
+| Bi’that Boys Higher Secondary School Website | [Repository](https://github.com/AliShah1029384756/bithat-boys-school-website) · [Live site](https://alishah1029384756.github.io/bithat-boys-school-website/) | School information, admissions, notices and community communication | Existing record; classify as education/community delivery |
+
+### Portfolio, identity and professional presence
+
+| Deliverable | Source / live destination | Purpose | Documentation action |
+|---|---|---|---|
+| Personal Portfolio — ALI / Digital Playground | [Repository](https://github.com/AliShah1029384756/AliShah1029384756) · [Live site](https://alishah1029384756.github.io/AliShah1029384756/) | Personal identity, project discovery, case studies, demos, CV and journey | Expand baseline into parent record; link child case studies/demos |
+| ALI — Beyond the Screen (3D Profile Website) | Repository/live URL to verify | Separate immersive 3D professional identity experience | Create separate record; mobile-first; actual photo integration deferred until final phase |
+
+### Games and interactive products
+
+| Deliverable | Source / live destination | Purpose | Documentation action |
+|---|---|---|---|
+| Arcade Lab | [Repository](https://github.com/AliShah1029384756/Arcade-Lab) · [Live site](https://alishah1029384756.github.io/Arcade-Lab/) | Parent platform for free, mobile-first browser games | Create parent product record |
+| Individual Arcade Lab games | `games/<slug>/` within Arcade Lab repository | Distinct game mechanics, rules, controls and play experiences | Create child records for substantial games; group minor exercises with links |
+
+### Education and learning products
+
+| Deliverable | Source / live destination | Purpose | Documentation action |
+|---|---|---|---|
+| Spanish Seekho | [Repository](https://github.com/AliShah1029384756/Spanish-Seekho) · [Live site](https://alishah1029384756.github.io/Spanish-Seekho/) | Spanish-learning platform for Pakistani learners | Existing record; classify under Education & Learning Hubs |
+| EduCore, Web Dev Learning Hub, FAST-NUCES Resource Hub and other learning hubs | Existing repository records and portfolio pages | Organize learning content, resources and student support | Parent hub records; link substantial child tools/resources |
+
+### Demo and case-study relationship rule
+
+The personal portfolio's project pages, case studies, demos, gallery previews and screenshots must be linked to canonical project records. Do not count each presentation page as a separate software project unless it is independently functional and has its own purpose. Conversely, distinct websites in one repository remain separate records when their scope and purpose differ.
+
+## Updated scope statement
+
+The 46-entry portfolio registry is only one discovery source. The archive must also reconcile all known live websites, friend/client/community deliverables, learning hubs, independent game projects, 3D profile work, demos, case studies and other meaningful deliverables. No item is excluded solely because it lacks a separate repository.
