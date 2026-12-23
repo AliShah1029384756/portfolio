@@ -501,3 +501,13 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Added the child audit link to the central Project Catalogue. No game source, mechanics, art or license file changed.
 - **Arcade Lab documentation count:** parent audit complete (1); child game audits complete (1 of 28); 27 child game audits remain.
 - Next: continue with the next substantial child game, preserving provenance and testing boundaries. Then audit TACO DE PARIS Website 01 and Website 02 separately.
+
+
+### Arcade Lab Child Audit — Car Parking Challenge (23 Dec 2026)
+
+- Inspected `games/car-parking/README.md` and the complete standalone `games/car-parking/index.html` implementation.
+- Created `docs/repositories/arcade-lab-car-parking.md` documenting five courses, parking alignment/hold rule, movement and collision logic, keyboard/pointer controls, timer/hit HUD, pause/restart, sound, architecture, strengths, limitations and QA roadmap.
+- Source-level findings include the parking progress indicator being cleared by the subsequent canvas redraw, an uncancelled delayed level transition, and simplified collision rollback. These are documented as issues; they were not fixed in application code.
+- No game source code changed and no browser/device QA was claimed.
+- **Arcade Lab child audits:** 2 of 28 complete; 26 remain.
+- Next: continue with another individual game source audit.
