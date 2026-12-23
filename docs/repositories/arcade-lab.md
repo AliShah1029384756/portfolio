@@ -267,3 +267,16 @@ Individual child-game source audits now cover **22 of 28 games**, with **6 child
 | Reflex Race | [Audit](arcade-lab-reflex-race.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/reflex-race/README.md) |
 
 Batch 07 consists of static source inspections only. It does not constitute browser, automated, physical-device, performance or formal accessibility QA. No game application source, rules, mechanics or assets were changed; only documentation and central indexes were updated.
+
+
+## Child audit progress addendum — Batch 08 (23 December 2026)
+
+Individual child-game source audits now cover **25 of 28 games**, with **3 child audits remaining**. The parent repository audit remains complete.
+
+| Newly documented child game | Central source audit | Dedicated game README |
+|---|---|---|
+| Sky Hopper | [Audit](arcade-lab-sky-hopper.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sky-hopper/README.md) |
+| Sliding Puzzle | [Audit](arcade-lab-sliding-puzzle.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/sliding-puzzle/README.md) |
+| Space Impact | [Audit](arcade-lab-space-impact.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/space-impact/README.md) |
+
+Batch 08 consists of static source inspections only. It does not constitute browser, automated, physical-device, performance or formal accessibility QA. No game application source, rules, mechanics or assets were changed; only documentation and central indexes were updated.
