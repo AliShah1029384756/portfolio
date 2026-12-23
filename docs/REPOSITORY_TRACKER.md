@@ -45,7 +45,7 @@
 | 25 | `expense-tracker` | Small frontend personal-finance app | **README EXPANDED / SOURCE REVIEWED** | Runtime, mobile, security and calculation QA pending |
 | 26 | `quiz-app` | Small frontend timed-quiz app | **README EXPANDED / SOURCE REVIEWED** | Runtime, accessibility, mobile and timer QA pending |
 | 27 | `weather-app` | Small frontend OpenWeatherMap API app | **README EXPANDED / SOURCE REVIEWED** | Live API, credential, mobile and accessibility QA pending |
-| 28 | `rest-api` | REST/API practice project | **DOCUMENTED** | Freeze |
+| 28 | `rest-api` | Node.js + Express CRUD Task Manager API | **README EXPANDED / SOURCE REVIEWED** | Runtime, endpoint, validation and security QA pending |
 | 29 | `AliShah1029384756` | Main GitHub profile repository | **FINAL — LATER** | Update after repository audit is complete |
 | 30 | `syed-muhammad-ali-naqvi` | Premium 3D/Vercel portfolio experiment | **HOLD** | Revisit 3D/interactive redesign later |
 | 31 | `portfolio` | Long-term documentation archive | **HUB** | Maintain whenever meaningful repository changes occur |
