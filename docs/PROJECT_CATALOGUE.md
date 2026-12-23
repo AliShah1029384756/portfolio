@@ -20,7 +20,7 @@
 | 2 | Spanish Seekho | spanish-seekho | spanish-seekho.md | **Initial record created; QA pending** | Verify offline/PWA, RTL, TTS, accessibility and curriculum coverage |
 | 3 | EduCore Open Learning Hub | educore | educore-open-learning-hub.md | Record exists / reconcile | Verify current platform and content |
 | 4 | Bi’that Boys Higher Secondary School | bithat-boys-school | bithat-boys-school-website.md | **Initial record created; approval/QA pending** | Confirm school-approved content, contact details and live behavior |
-| 5 | EduConnect | educonnect | educonnect.md | Record exists / reconcile | Verify current state and contribution |
+| 5 | EduConnect | educonnect | educonnect.md | README expanded; source reviewed | Runtime, persistence, security and attribution QA pending |
 | 6 | VisionSpeak | visionspeak | visionspeak.md | **Initial record created; runtime QA pending** | Execute Windows setup, camera, YOLO and voice workflow |
 | 7 | SmartAttend AI | smartattend-ai | smartattend-ai.md | **Initial source-backed record created; QA pending** | Verify Windows runtime, LBPH accuracy, consent and local data security |
 | 8 | ClinicOS | clinicos | ClinicOS.md / clinicOS.md | Consolidate duplicates | Reconcile and retain one canonical record |
@@ -174,7 +174,7 @@ Existing records were re-inspected against current repository READMEs and update
 
 | Deliverable | Source / live evidence | Classification and boundary |
 |---|---|---|
-| EduConnect | [Repository](https://github.com/AliShah1029384756/EduConnect) · [Case study](https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html) · [Sample preview](https://alishah1029384756.github.io/AliShah1029384756/demos/educonnect/) | **Documented / taxonomy reconciled:** `repositories/educonnect.md`; full-stack student-support application, distinct from resource hubs and later projects. Browser preview uses sample data and is not connected to original backend/auth/email. |
+| EduConnect | [Repository](https://github.com/AliShah1029384756/EduConnect) · [Case study](https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html) · [Sample preview](https://alishah1029384756.github.io/AliShah1029384756/demos/educonnect/) | **README expanded / source reviewed:** student-support prototype with modular Express routes/controllers and JWT auth. Controllers use in-memory store despite conditional Mongoose connection; email/reset are placeholders; Pages preview is standalone sample data. |
 
 
 ## University Coursework — Folder-to-Record Reconciliation (23 Dec 2026)
@@ -222,7 +222,7 @@ The detailed records for the following six projects now include a structured tec
 - TACO DE PARIS Website 01 — HTML/CSS/vanilla JavaScript, localStorage, WhatsApp handoff, GitHub Pages, GitHub Actions checks.
 - TACO DE PARIS Website 02 — HTML/CSS/vanilla JavaScript, localStorage, WhatsApp handoff, GitHub Pages.
 - Bi’that Boys Higher Secondary School Website — HTML/CSS/JavaScript, Web App Manifest, JSON content files, GitHub Pages and GitHub Actions deployment.
-- EduConnect — Node.js, Express.js, MongoDB/Mongoose, JWT/bcrypt, security middleware/utilities, Nodemailer and Multer; its GitHub Pages preview is sample-data only and does not establish backend deployment.
+- EduConnect — Node.js, Express 4, Mongoose connection attempt, bcryptjs/JWT, security middleware, Multer and Nodemailer dependency; controllers use in-memory storage, email is not wired, automated tests are absent, and GitHub Pages preview is sample-data only.
 
 Cross-project lookup: [TECHNOLOGY_STACK_INDEX.md](TECHNOLOGY_STACK_INDEX.md).
 
