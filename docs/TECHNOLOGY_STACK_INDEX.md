@@ -80,3 +80,18 @@
 | AutiSmart-Self-Test- | JavaScript / JSX; Python | React 19; Vite 7; Express 5; Mongoose 9; Socket.IO; Groq SDK; PyTorch; torchvision; Flask | GitHub; Kaggle notebook | MongoDB; Firebase dependencies declared; child/assessment/chat models | Flask ViT-B/16 experiment; model weights absent from Git tree; deployment unverified | Source inspected; no runtime/model/security QA |
 
 | Fyp-Autismart | JavaScript / JSX | React 19; Vite 7; Express 5; Mongoose 9; JWT; Groq SDK; Firebase; Nodemailer; Twilio; PDFKit | GitHub; ESLint; nodemon | MongoDB; User, Child, Assessment, AssessmentResult, Activity, ChildQuiz | Vercel SPA rewrite; original backend deployment unverified | Source inspected; no build/lint/runtime/security QA |
+
+
+## Arcade Lab — Child-game technology evidence (23 Dec 2026)
+
+These are child-level associations, not a claim that every Arcade Lab game uses the same stack. Each association is grounded in the corresponding standalone source audit.
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| Rapid Roll | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, Web Audio API, localStorage, ResizeObserver | Procedural endless track game; local best score only; no backend. |
+| Neon Rail Rush | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, Web Audio API, localStorage, ResizeObserver, Web Share API, Clipboard API, Vibration API, Fullscreen API | Three-lane runner with local progression/challenges; optional browser capabilities are feature-dependent; no backend/account. |
+| Air Hockey | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, Web Audio API, ResizeObserver | CPU/local multiplayer tabletop game; no persistence/backend found. |
+| Car Parking Challenge | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, Web Audio API, ResizeObserver | Five-course precision-parking game; no backend/persistence found. |
+| Bubble Blast | HTML, CSS, JavaScript, Canvas 2D, Web Audio API, localStorage | Adapted MIT-licensed game; preserve upstream attribution and license. |
+
+**Evidence limitation:** The table records APIs used in these inspected pages, not verified browser compatibility, runtime test results or universal Arcade Lab architecture. See each child audit for specific QA boundaries.
