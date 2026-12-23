@@ -44,7 +44,7 @@
 | 24 | `notes-app` | Small frontend productivity app | **README EXPANDED / SOURCE REVIEWED** | Runtime, mobile and security QA pending |
 | 25 | `expense-tracker` | Small frontend personal-finance app | **README EXPANDED / SOURCE REVIEWED** | Runtime, mobile, security and calculation QA pending |
 | 26 | `quiz-app` | Small frontend timed-quiz app | **README EXPANDED / SOURCE REVIEWED** | Runtime, accessibility, mobile and timer QA pending |
-| 27 | `weather-app` | Small frontend/API practice app | **DOCUMENTED** | Leave alone |
+| 27 | `weather-app` | Small frontend OpenWeatherMap API app | **README EXPANDED / SOURCE REVIEWED** | Live API, credential, mobile and accessibility QA pending |
 | 28 | `rest-api` | REST/API practice project | **DOCUMENTED** | Freeze |
 | 29 | `AliShah1029384756` | Main GitHub profile repository | **FINAL — LATER** | Update after repository audit is complete |
 | 30 | `syed-muhammad-ali-naqvi` | Premium 3D/Vercel portfolio experiment | **HOLD** | Revisit 3D/interactive redesign later |
