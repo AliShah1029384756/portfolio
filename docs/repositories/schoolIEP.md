@@ -1,25 +1,9 @@
-# SchoolIEP
+# SchoolIEP — Legacy Duplicate Record
 
-## Role
+This filename is retained as an archive pointer only.
 
-Education-focused project for Individualized Education Program (IEP) workflows.
+**Canonical source-backed audit:** schooliep.md
 
-## Purpose
+The earlier short record labelled SchoolIEP “DONE / STANDALONE PROJECT” and “High/medium-high” based on a summary-level review. That status is superseded by the source audit dated 23 Dec 2026: the backend contains five models and 32 JWT-protected route handlers, but has no token issuer, user model, role/ownership checks or automated tests; the React frontend is static/sample-data and is not connected to the API.
 
-SchoolIEP focuses on organizing student goals, educational planning, and progress-related information in a structured digital workflow.
-
-## Domain
-
-Education + student support + progress management.
-
-## Relationship to AutiSmart
-
-There is legitimate conceptual overlap around individualized support, goals, progress, and education. Reusable engineering ideas are possible, but the products have different primary scopes and should remain separate in public presentation.
-
-## Portfolio Position
-
-**High/medium-high.** Particularly useful for demonstrating education-domain product development and structured workflows.
-
-## Status
-
-**DONE / STANDALONE PROJECT**
+Do not use this legacy summary for ranking or portfolio claims. No application source was changed.
