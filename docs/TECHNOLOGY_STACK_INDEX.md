@@ -106,3 +106,14 @@ These are child-level associations, not a claim that every Arcade Lab game uses 
 | Neon Snake | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, Web Audio API, localStorage | 24×24 grid simulation with fixed-step movement and local best; no backend. |
 
 All three are separate standalone implementations. These associations do not imply automated test coverage or verified browser compatibility; see their individual source audits.
+
+
+## Arcade Lab — Child-game technology evidence, batch 03 (23 Dec 2026)
+
+| Child game | Confirmed technologies / APIs | Role and boundary |
+|---|---|---|
+| Connect Four | HTML, CSS, vanilla JavaScript, DOM button grid, Web Audio API | 7×6 board strategy game with local/CPU modes, minimax and alpha-beta pruning; in-memory board/history; no backend or persistent storage found. |
+| Ping Pong | HTML, CSS, vanilla JavaScript, Canvas 2D, requestAnimationFrame, Pointer Events, pointer capture, Web Audio API, ResizeObserver | CPU/local first-to-five table-tennis game; responsive canvas and visibility pause; no backend or persistent score storage found. |
+| Tic Tac Toe | HTML, CSS, vanilla JavaScript, DOM button grid, Web Audio API | 3×3 local/CPU strategy game with heuristic and minimax CPU modes, session-only scoreboard, keyboard controls and reduced-motion CSS; no backend or persistent storage found. |
+
+These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
