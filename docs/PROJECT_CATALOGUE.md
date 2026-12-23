@@ -118,7 +118,7 @@ These items were identified from active repositories, live URLs and recent proje
 
 | Deliverable | Source / live destination | Purpose | Documentation action |
 |---|---|---|---|
-| Spanish Seekho | [Repository](https://github.com/AliShah1029384756/Spanish-Seekho) · [Live site](https://alishah1029384756.github.io/Spanish-Seekho/) | Spanish-learning platform for Pakistani learners | Existing record; classify under Education & Learning Hubs |
+| Spanish Seekho | [Repository](https://github.com/AliShah1029384756/Spanish-Seekho) · [Live site](https://alishah1029384756.github.io/Spanish-Seekho/) | Spanish-learning platform for Pakistani learners | **Documented / taxonomy reconciled:** `repositories/spanish-seekho.md` |
 | EduCore Open Learning Hub | [Live site](https://alishah1029384756.github.io/educore-open-learning-hub/) · [Record](repositories/educore-open-learning-hub.md) | Broad/public educational-resource discovery | **Documented / taxonomy reconciled**; separate from FAST-specific and language-learning products |
 | Web Development Learning Hub + Learning Track | [Hub](https://alishah1029384756.github.io/web-dev-learning-hub/) · [Track repo](https://github.com/AliShah1029384756/web-dev-learning-track) | Student-facing curriculum layer + deeper engineering curriculum source | **Both records reconciled**; preserve the presentation/content-source relationship |
 | FAST-NUCES Resource Hub | [Live site](https://alishah1029384756.github.io/fast-nuces-resources/) · [Record](repositories/fast-nuces-resources.md) | FAST-specific semester/course resource discovery | **Documented / taxonomy reconciled**; not an official university publication |
@@ -168,3 +168,10 @@ Existing records were re-inspected against current repository READMEs and update
 **Relationship rules:** A hub and its content repository are distinct deliverables when they serve different purposes. Standalone coursework repositories remain the deep-dive source; the umbrella academic archive is not a duplicate implementation. Browser demos and case studies remain linked evidence assets unless independently functional.
 
 **Evidence limits:** README-reported counts (387/400+, 50+ exercises, 58+ guides, 16 course projects) are not treated as independently audited metrics. No formal quality rankings were assigned. Live content freshness, accessibility, mobile QA, broken links and deployment checks remain open.
+
+
+### Additional EdTech products linked to the learning ecosystem
+
+| Deliverable | Source / live evidence | Classification and boundary |
+|---|---|---|
+| EduConnect | [Repository](https://github.com/AliShah1029384756/EduConnect) · [Case study](https://alishah1029384756.github.io/AliShah1029384756/projects/educonnect.html) · [Sample preview](https://alishah1029384756.github.io/AliShah1029384756/demos/educonnect/) | **Documented / taxonomy reconciled:** `repositories/educonnect.md`; full-stack student-support application, distinct from resource hubs and later projects. Browser preview uses sample data and is not connected to original backend/auth/email. |
