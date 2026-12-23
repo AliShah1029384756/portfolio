@@ -377,3 +377,15 @@ Resolved the two multiplayer-chess references:
 - `Computer Networks/CN_proj/` is a different implementation with its own app.js/package manifest and expanded room/spectator/chat workflows; it has a separate `computer-networks-multiplayer-chess.md` record.
 
 No project scores assigned. The course archive's 16 folders are not counted as 16 solo-authored projects; authorship/team roles remain evidence-dependent.
+
+
+## GitHub Professionalization Register
+
+The master audit and remediation register is now available at [`GITHUB_PROFESSIONALIZATION_AUDIT.md`](GITHUB_PROFESSIONALIZATION_AUDIT.md). It records confirmed security/privacy risks, public correctness defects, duplicates, removal/archive candidates, repository hygiene issues, a dated 40-repository inventory snapshot, and the professionalization checklist. No destructive source or repository changes are authorized by the register alone.
+
+### First known remediation priorities
+- P0: review possible exposed Oracle credentials in the ECommerce Database and Retail Management coursework folders; remove/replace fixed coursework credentials; protect the unguarded CareBridge demo; review sensitive-data handling in both AutiSmart repositories; remove public FYP grades from the older 3D portfolio README.
+- P1: fix TACO Website 02 cart translations; reconcile the school contact email with approved current details; restore Arcade Lab social preview and reconcile its game index/roadmap; update stale 17+ university repository description to the verified folder count.
+- P2: merge case-only ClinicOS and SchoolIEP documentation duplicates; review bank-testing large media/build artifacts; expand auth-app ignore rules; resolve 3D profile repo overlap and TEST-PR1 purpose.
+
+No item is marked complete until its fix is committed and the relevant verification is recorded.
