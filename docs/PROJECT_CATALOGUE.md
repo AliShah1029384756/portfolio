@@ -17,11 +17,11 @@
 | # | Project | Registry ID | Record file | Current documentation state | Next action |
 |---:|---|---|---|---|---|
 | 1 | AutiSmart | autismart | fyp-autismart.md / separate personal record TBD | Relationship review | Keep final team FYP distinct from personal experiment |
-| 2 | Spanish Seekho | spanish-seekho | spanish-seekho.md | Missing detailed record | Inspect source, lessons, PWA, localization and offline behavior |
+| 2 | Spanish Seekho | spanish-seekho | spanish-seekho.md | **Initial record created; QA pending** | Verify offline/PWA, RTL, TTS, accessibility and curriculum coverage |
 | 3 | EduCore Open Learning Hub | educore | educore-open-learning-hub.md | Record exists / reconcile | Verify current platform and content |
-| 4 | Bi’that Boys Higher Secondary School | bithat-boys-school | bithat-boys-school.md | Missing detailed record | Inspect live site, source, school facts and maintenance |
+| 4 | Bi’that Boys Higher Secondary School | bithat-boys-school | bithat-boys-school-website.md | **Initial record created; approval/QA pending** | Confirm school-approved content, contact details and live behavior |
 | 5 | EduConnect | educonnect | educonnect.md | Record exists / reconcile | Verify current state and contribution |
-| 6 | VisionSpeak | visionspeak | visionspeak.md | Missing detailed record | Inspect offline Windows app, YOLO, voice and setup |
+| 6 | VisionSpeak | visionspeak | visionspeak.md | **Initial record created; runtime QA pending** | Execute Windows setup, camera, YOLO and voice workflow |
 | 7 | SmartAttend AI | smartattend-ai | smartattend-ai.md | Missing detailed record | Preserve student-built / mentored attribution |
 | 8 | ClinicOS | clinicos | ClinicOS.md / clinicOS.md | Consolidate duplicates | Reconcile and retain one canonical record |
 | 9 | SchoolIEP | schooliep | schoolIEP.md / schooliep.md | Consolidate duplicates | Reconcile and retain one canonical record |
