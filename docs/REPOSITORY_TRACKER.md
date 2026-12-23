@@ -606,3 +606,14 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
 - **Arcade Lab child audits:** 25 of 28 complete; 3 remain. Parent audit remains complete.
 - **Next batch:** select the final three unaudited child folders from the live inventory after checking README and central audit coverage.
+
+
+### Arcade Lab Child Audit Batch 09 — Final Three Games (23 Dec 2026)
+
+- Reconciled all 28 live game folders against both README and individual central-audit coverage. The only remaining undocumented folders were `sudoku`, `traffic-racer` and `word-quest`; `car-parking` was already documented and was not duplicated.
+- Sudoku: verified randomized valid 9×9 solution construction, uniqueness-preserving clue removal, Easy/Medium/Hard clue removal counts (34/45/52), pencil notes, three hints, three-mistake limit, timer, pause and visibility auto-pause. QA includes generation performance, keyboard/screen-reader grid navigation and rule semantics.
+- Traffic Racer: verified three-lane endless driving, random car/truck traffic, lane steering, distance/overtake scoring, distance-scaled speed/spawn pressure, rechargeable nitro, collision end state, touch/keyboard controls, visibility auto-pause and local best distance.
+- Word Quest: verified six-by-five word guessing, built-in answer/valid-word sets, duplicate-aware feedback, daily epoch-day word selection, practice mode, local streak, physical/on-screen keyboard and Web Share/clipboard fallback. Flagged daily replay/streak semantics and board navigation as QA/refinement priorities.
+- Added three dedicated game READMEs and three individual central source audits.
+- Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
+- **Arcade Lab child documentation:** 28 of 28 folders have both a README and an individual source audit. Parent audit is complete. Browser/device QA remains a separate pending activity.
