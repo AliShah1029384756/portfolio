@@ -103,3 +103,11 @@ React 18/Vite frontend and Express 4 backend are separate applications. Backend 
 
 ## Verification status
 Source inspection completed as listed above. README and API reference rewritten to match current source. Application source unchanged. No runtime, database, API, security, browser, mobile or accessibility tests executed. No numeric ranking assigned.
+
+
+## Security remediation update — 24 December 2026
+
+- Removed a MongoDB cloud connection URI and demo account email/password from the public completion report; replaced them with a local-only example and a clear statement that no demo login is configured.
+- Confirmed current `backend/server.js` reads `MONGODB_URI` from process environment and the checked-in `.env.example` uses a local MongoDB URL.
+- If the removed URI was ever valid, its database credential must be rotated/revoked. Git history was not rewritten; prior commits may retain the old value.
+- This does not close the wider ClinicOS security audit: no auth/signup route was found in the current backend route tree, and runtime, authorization, build and privacy testing remain pending.
