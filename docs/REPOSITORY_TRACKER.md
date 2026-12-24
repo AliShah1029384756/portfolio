@@ -1,6 +1,6 @@
 # Master Repository Tracker
 
-> Working source of truth for the 31 repositories currently visible in the AliShah1029384756 GitHub account.
+> Working source of truth for repository status and next actions. The latest connected-account inventory verified on 24 December 2026 contains 40 repositories; see the dated inventory section below.
 >
 > Purpose: prevent repeated audits and make it obvious what has already been completed, what is intentionally frozen, and what still needs work.
 
@@ -14,7 +14,7 @@
 - **FINAL** — reserved for final profile/portfolio work
 - **HUB** — documentation/index repository rather than a project showcase
 
-## 31-Repository Map
+## Legacy 31-Repository Status Map (historical snapshot; not exhaustive)
 
 | # | Repository | Role | Current status | Next action |
 |---:|---|---|---|---|
@@ -49,6 +49,55 @@
 | 29 | `AliShah1029384756` | Main GitHub profile repository | **FINAL — LATER** | Update after repository audit is complete |
 | 30 | `syed-muhammad-ali-naqvi` | Premium 3D/Vercel portfolio experiment | **HOLD** | Revisit 3D/interactive redesign later |
 | 31 | `portfolio` | Long-term documentation archive | **HUB** | Maintain whenever meaningful repository changes occur |
+
+## Verified GitHub Repository Inventory — 24 December 2026
+
+> Live connected-account snapshot: **40 repositories** (39 public, 1 private). This is repository inventory, not a count of distinct projects or deliverables. The 31-row status map above is a legacy status snapshot; retain its historical status notes, but do not treat it as complete coverage. Reconcile any new or changed repository against this current list before changing status.
+
+| # | Repository | Visibility |
+|---:|---|---|
+| 1 | `VisionSpeak` | public |
+| 2 | `AliShah1029384756` | public |
+| 3 | `fast-nuces-resources` | public |
+| 4 | `high-impact-student-projects` | public |
+| 5 | `educore-open-learning-hub` | public |
+| 6 | `personal-ai-agent` | public |
+| 7 | `AutiSmart-Self-Test-` | private |
+| 8 | `bus-schedule-optimizer` | public |
+| 9 | `university-course-projects` | public |
+| 10 | `web-dev-learning-hub` | public |
+| 11 | `auth-app` | public |
+| 12 | `ecommerce-website` | public |
+| 13 | `Spanish-Seekho` | public |
+| 14 | `Arcade-Lab` | public |
+| 15 | `chess-game` | public |
+| 16 | `student-learning-agent` | public |
+| 17 | `Fyp-Autismart` | public |
+| 18 | `ali-3d-profile` | public |
+| 19 | `quiz-app` | public |
+| 20 | `SchoolIEP` | public |
+| 21 | `bank-testing` | public |
+| 22 | `notes-app` | public |
+| 23 | `university-course-projects-hub` | public |
+| 24 | `bithat-boys-school-website` | public |
+| 25 | `calculator` | public |
+| 26 | `expense-tracker` | public |
+| 27 | `web-dev-learning-track` | public |
+| 28 | `TEST-PR1` | public |
+| 29 | `high-impact-student-projects-hub` | public |
+| 30 | `todo-app` | public |
+| 31 | `compiler-project` | public |
+| 32 | `rest-api` | public |
+| 33 | `portfolio` | public |
+| 34 | `EduConnect` | public |
+| 35 | `taco-de-paris-website` | public |
+| 36 | `ClinicOS` | public |
+| 37 | `html-practice-project` | public |
+| 38 | `syed-muhammad-ali-naqvi` | public |
+| 39 | `p2p-communication-system` | public |
+| 40 | `weather-app` | public |
+
+**Inventory rule:** repository count, project count, catalogue entry count and deliverable count are different measures. One repository may contain multiple distinct websites or projects; a collection may contain subprojects; external/student-owned work is documented separately and is not part of this owner-repository count.
 
 ## Locked Relationships
 
@@ -635,3 +684,12 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Added the new skills index to `docs/README.md` so it is discoverable from the central documentation hub.
 - Kept source evidence distinct from proficiency claims and runtime/device QA. The 28 games remain one collection in one repository, not 28 separate repositories.
 - Public GitHub profile/CV publishing remains part of the later final-profile phase; use the new skills index as evidence when that phase begins.
+
+
+## Master Inventory Reconciliation — Phase 1 (24 December 2026)
+
+- Queried the connected GitHub account and verified **40 owner repositories: 39 public and 1 private**. The private repository is `AutiSmart-Self-Test-`.
+- Confirmed that the older 31-repository map is a legacy status register, not a complete inventory. Preserved its existing status notes and added a current 40-repository snapshot rather than inventing statuses for the nine additional entries.
+- Confirmed that the 46-entry original project catalogue is a reconciliation worklist, not the number of current projects or repositories.
+- Reconfirmed the Arcade Lab documentation close-out: 28/28 game folders have dedicated READMEs and individual source audits; parent audit and QA Master Register are complete. Historical intermediate counts in earlier batch notes are superseded by the final close-out. Do not repeat those audits.
+- Next: map every current repository to one or more canonical project records, identify repositories without records and deliverables without owner repositories, then update catalogue and detailed records based on evidence.
