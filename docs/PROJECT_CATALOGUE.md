@@ -365,7 +365,7 @@ This is an initial coverage map of the 40 live owner repositories against the ar
 | `fast-nuces-resources` | `fast-nuces-resources.md` | Mapped |
 | `high-impact-student-projects` | `high-impact-student-projects.md` | Mapped; content source |
 | `educore-open-learning-hub` | `educore-open-learning-hub.md` | Mapped |
-| `personal-ai-agent` | — | Missing dedicated record; inspect source |
+| `personal-ai-agent` | `personal-ai-agent.md` | Source-backed record created; runtime/security QA pending |
 | `AutiSmart-Self-Test-` | `autismart-personal-experiment.md` | Mapped; private repo, keep separate from team FYP |
 | `bus-schedule-optimizer` | `bus-schedule-optimizer.md` | Mapped |
 | `university-course-projects` | `university-course-projects.md` | Mapped; collection |
@@ -375,9 +375,9 @@ This is an initial coverage map of the 40 live owner repositories against the ar
 | `Spanish-Seekho` | `spanish-seekho.md` | Mapped |
 | `Arcade-Lab` | `arcade-lab.md` + 28 child records | Mapped; documentation close-out 28/28 |
 | `chess-game` | `chess-game.md` | Mapped; archive copy is related storage, not another project |
-| `student-learning-agent` | — | Missing dedicated record; inspect source |
+| `student-learning-agent` | `student-learning-agent.md` | Source-backed record created; runtime/deployment QA pending |
 | `Fyp-Autismart` | `fyp-autismart.md` | Mapped; collaborative team FYP |
-| `ali-3d-profile` | — / `portfolio-3d.md` is linked to another repo | Relationship unresolved; do not conflate with `syed-muhammad-ali-naqvi` |
+| `ali-3d-profile` | `ali-beyond-the-screen-3d-profile.md` | Current ALI — Beyond the Screen project; separate from older 3D portfolio repo |
 | `quiz-app` | `quiz-app.md` | Mapped |
 | `SchoolIEP` | `schooliep.md` (canonical) | Mapped; case-only legacy record also exists |
 | `bank-testing` | `bank-testing.md` | Mapped |
@@ -387,7 +387,7 @@ This is an initial coverage map of the 40 live owner repositories against the ar
 | `calculator` | `calculator.md` | Mapped |
 | `expense-tracker` | `expense-tracker.md` | Mapped |
 | `web-dev-learning-track` | `web-dev-learning-track.md` | Mapped; learning content |
-| `TEST-PR1` | — | No dedicated record; purpose/retention decision needed |
+| `TEST-PR1` | `test-pr1.md` | Placeholder disposition record created; history/owner decision pending |
 | `high-impact-student-projects-hub` | `high-impact-student-projects-hub.md` | Mapped; presentation hub |
 | `todo-app` | `todo-app.md` | Mapped |
 | `compiler-project` | `compiler-project.md` | Mapped |
@@ -401,4 +401,12 @@ This is an initial coverage map of the 40 live owner repositories against the ar
 | `p2p-communication-system` | `p2p-communication-system.md` | Mapped |
 | `weather-app` | `weather-app.md` | Mapped |
 
-**Immediate documentation gaps:** `personal-ai-agent` and `student-learning-agent` need dedicated source-backed records. `TEST-PR1` needs a purpose/history decision before it is documented, archived or removed. `ali-3d-profile` must be compared with `syed-muhammad-ali-naqvi` before assigning a canonical/legacy relationship. The public profile repository and central `portfolio` archive are identity/documentation infrastructure, not ordinary product projects.
+**Remaining reconciliation items:** `TEST-PR1` has a disposition record but still needs a history/owner decision before archive or deletion. The newer `ali-3d-profile` (ALI — Beyond the Screen) and older `syed-muhammad-ali-naqvi` 3D portfolio are now documented as distinct versions/deliverables; confirm deployment/history and mark the older version as legacy only after checking current use. The public profile repository and central `portfolio` archive are identity/documentation infrastructure, not ordinary product projects.
+
+
+### Newly documented owner repositories — Phase 1 continuation (24 December 2026)
+
+- Added source-backed records for `personal-ai-agent` and `student-learning-agent` after inspecting their README, complete file trees, agent graphs, tool implementations, prompts, dependency manifests and (for Student Learning Agent) Gradio interface.
+- Added a separate record for `ali-3d-profile` (ALI — Beyond the Screen), based on its README, architecture, project plan, package manifest, main page and 3D scene source. It is distinct from the older `syed-muhammad-ali-naqvi` portfolio repository documented in `portfolio-3d.md`.
+- Added a disposition record for `TEST-PR1`: current default branch contains only a short placeholder README. History and owner decision are still required before archiving/deleting.
+- Both AI-agent records explicitly distinguish source-confirmed implementation from unverified runtime/deployment. Their restricted-builtins Python execution helpers are not represented as hardened secure sandboxes.
