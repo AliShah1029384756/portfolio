@@ -93,3 +93,30 @@ The following capabilities are supported by the source-backed records for Person
 
 - Added cross-project skills evidence for LangGraph ReAct agents, Groq integration, tool calling, prompt design, Python agent applications, Gradio UI, Next.js/React/TypeScript, Three.js/R3F, progressive enhancement and accessibility-aware interaction.
 - Kept external student-owned work and unverified sandbox/security claims out of personal skill claims.
+
+
+## Full-stack, AI, computer vision and product engineering evidence (24 December 2026)
+
+This section focuses on the owner's own repositories and collaborative/team work. Student-owned and friend-owned deliverables remain excluded from personal skill claims unless the owner's exact contribution is independently verified.
+
+| Skill area | Evidence-backed capability | Representative evidence | Safe profile wording |
+|---|---|---|---|
+| Full-stack application development | Building or contributing to React/Vite frontends and Node/Express backends with REST routes and data models | AutiSmart team FYP, personal AutiSmart experiment, ClinicOS, SchoolIEP, EduConnect | Full-stack web application development |
+| Backend/API engineering | Express route/controller/middleware structure, REST endpoints, request handling and integration patterns | AutiSmart, ClinicOS, SchoolIEP, EduConnect, REST API | Node.js and Express API development |
+| Database integration | Working with MongoDB/Mongoose models and SQLite-backed Python projects; browser-local storage in static apps | AutiSmart, ClinicOS, SchoolIEP, SmartAttend AI (student project), Spanish Seekho and small apps | Database and browser-storage integration (project-dependent) |
+| Authentication integration | JWT-based authentication flows and bcrypt password hashing appear in several project codebases | AutiSmart, ClinicOS, SchoolIEP, EduConnect, Auth App | Authentication integration in web prototypes |
+| Real-time application features | Socket.IO-based real-time messaging/events and PeerJS-related P2P architecture | AutiSmart, P2P Communication System, Computer Networks chess | Real-time web communication integration |
+| AI/LLM integration | Connecting Groq-hosted chat models to LangGraph agents and custom tools | Personal AI Agent, Student Learning Agent, AutiSmart | AI/LLM integration and tool orchestration |
+| Computer vision integration | Webcam/image processing and YOLO inference workflow with OpenCV and Streamlit | VisionSpeak | Computer vision application integration (YOLO/OpenCV) |
+| Python web applications | Flask APIs and Streamlit interfaces for local AI/learning utilities | VisionSpeak, AutiSmart inference service, personal experiments | Python application development (Flask/Streamlit) |
+| Frontend product engineering | Static and component-based web interfaces, localization, responsive layout, browser storage and client-side APIs | Spanish Seekho, TACO DE PARIS, Bi’that website, small frontend apps, ALI — Beyond the Screen | Responsive frontend development |
+| Interactive 3D web development | Client-side 3D scene composition, pointer interaction, progressive loading and fallback | ALI — Beyond the Screen | Interactive 3D web development (Three.js / React Three Fiber) |
+| Software problem solving | Algorithms and game logic across 28 browser games; source evidence is separately indexed | Arcade Lab | Algorithmic problem solving and interactive application logic |
+
+### Evidence and attribution limits
+
+- The FYP is collaborative. Use the documented role **Full-Stack Development & AI Integration** without claiming sole ownership of the whole platform or every model/backend feature.
+- The personal AutiSmart experiment and final team FYP are related but separate repositories; do not merge their feature or contribution claims.
+- Some documented backends are prototypes with missing frontend integration, persistence or authorization. “Full-stack development” is supported as implementation exposure, not a blanket claim that each app is production-ready.
+- Student-owned projects (SmartAttend AI, CareBridge, BODY ATLAS, Facial Expression, WordWise, AI Smart IQ Analyzer, Student Result Calculator) and friend-owned websites are not used as personal skill evidence without verified contribution boundaries.
+- Do not claim clinical diagnosis, production healthcare deployment, secure sandbox execution, formal accessibility compliance or measured model accuracy without separate evidence.
