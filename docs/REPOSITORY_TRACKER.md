@@ -770,3 +770,9 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Confirmed the 168 core/closing route total, while exposing the distribution mismatch against the approved 28-per-level plan: A1 has 29 core+closing routes; A2 has 27; B1–C2 have 28 each.
 - Updated Spanish Seekho README, AGENTS.md, curriculum tracker, project handoff and curriculum master plan to distinguish route presence from curriculum mapping and quality completion. Updated stale B1 count and documented B2/C1/C2 route availability.
 - No lesson content, public route, localStorage key or service-worker cache list was changed in this count-reconciliation batch.
+
+
+### Phase 4 — TACO Website 02 mobile navigation source check (24 December 2026)
+
+- Confirmed current source includes a mobile menu toggle, `aria-expanded` state updates, close-on-link behavior, body scroll lock, and narrow-screen CSS for visible menu/toggle layers.
+- Updated audit status to source fix verified. No physical Android/device interaction test was run; mobile release QA remains pending.
