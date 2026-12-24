@@ -784,3 +784,10 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Replaced the FYP's realistic-looking public demo child identity, DOB, diagnosis level, assessment labels and individualized notes with generic UI placeholders; demo chat now explicitly disclaims clinical guidance.
 - Verified the demo-data file no longer contains the previous child name, specific diagnosis or DOB; the only tracked image assets in the FYP tree are logo/framework assets.
 - This does not close the P0 privacy review: full source/history secret scan, endpoint/object authorization, storage rules, consent, retention/deletion, logs, upload validation and synthetic-data end-to-end testing remain pending.
+
+
+### Phase 4 — Arcade Lab live social-preview verification (24 December 2026)
+
+- Fetched the deployed Arcade Lab homepage and confirmed its Open Graph/Twitter image metadata references the intended social preview JPEG.
+- Fetched the exact deployed image URL successfully; the asset resolves as a 1200×675 JPEG with no fetch error.
+- The remaining uncertainty is WhatsApp's own preview cache/refresh behavior, not a missing source asset or metadata path. No additional image change was made.
