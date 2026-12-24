@@ -719,3 +719,11 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Corrected the 46-entry catalogue's record paths to the actual existing canonical files for Banking, E-commerce Database, Inventory, Operations Research, Probability & Statistics, Retail, Student Management and the attributed third-party Snake source.
 - Added the missing Student Result Calculator record as student-owned external work, with the user's role explicitly left unknown pending confirmation. Added the Frontend Application Collection as a grouping record rather than an extra product.
 - Verified that all 46 original catalogue rows now point to existing detailed or relationship/disposition records. This is record-file coverage, not proof that all underlying work is complete, correctly attributed or quality-audited.
+
+
+## Phase 2 — Skills and technology consolidation (24 December 2026)
+
+- Added verified stack matrices for Personal AI Agent, Student Learning Agent and ALI — Beyond the Screen to `TECHNOLOGY_STACK_INDEX.md` using inspected manifests and source imports.
+- Added Student Result Calculator's original HTML/CSS/JavaScript, localStorage and browser print/export stack as external/student-owned context only; explicitly excluded it from personal skill claims pending role verification.
+- Added cross-project skill evidence for LangGraph ReAct orchestration, Groq LLM integration, tool definitions, system prompts, Python agent applications, Gradio UI, Next.js/React/TypeScript, Three.js/React Three Fiber, progressive enhancement and accessibility-aware interaction.
+- Recorded security and QA boundaries: restricted-builtins Python execution is not a proven sandbox; live model/runtime/deployment and mobile/WebGL testing remain pending.
