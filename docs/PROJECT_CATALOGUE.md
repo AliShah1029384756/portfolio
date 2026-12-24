@@ -345,3 +345,10 @@ The following child games now have individual source-backed records. Arcade Lab 
 ## Arcade Lab documentation close-out — 24 December 2026
 
 The Arcade Lab child documentation inventory is complete: all 28 game folders have dedicated game READMEs and individual central source audits. The parent platform audit is complete. See [Arcade Lab QA Master Register](ARCADE_LAB_QA_MASTER_REGISTER.md) for the full 28-game index, user-confirmed basic operation and accurately separated source-level follow-ups. Earlier batch entries above are historical progress notes; their intermediate counts are superseded by this final 28/28 milestone.
+
+
+## Phase 1 — Current repository reconciliation baseline (24 December 2026)
+
+The connected GitHub account currently returns **40 repositories (39 public, 1 private)**. The authoritative dated repository list and visibility are maintained in [REPOSITORY_TRACKER.md](REPOSITORY_TRACKER.md#verified-github-repository-inventory--24-december-2026). This 40-repository count must not be equated with the 46 original registry entries: catalogue entries may be subprojects, collections, duplicate presentations, or deliverables sharing one repository. External/student-owned work and client/friend deliverables without an owner repository remain separately documented.
+
+**Arcade Lab final state:** the parent audit is complete and all 28 game folders have dedicated READMEs and individual source audits. The QA Master Register is the detailed index; earlier intermediate batch counts in this catalogue are historical and superseded by the 28/28 close-out. Basic playability is owner-confirmed; do not describe the source audit as a substitute for extended device/accessibility/performance QA.
