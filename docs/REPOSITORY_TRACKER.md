@@ -797,3 +797,9 @@ No item is marked complete until its fix is committed and the relevant verificat
 
 - A live fetch of the deployed Boys Campus page confirms `mailto:info.bithatschool@gmail.com` in the contact block and footer.
 - The corrected address is present in current source and deployed output; outdated address was replaced in the repository README, missing-information checklist and homepage.
+
+
+### Phase 4 — Third-party Snake source attribution (24 December 2026)
+
+- Updated the University Course Projects root README and Snake Game folder README to label the x86 Assembly code as third-party reference source, retain the original author attribution and exclude it from personal authorship/skills claims.
+- No source was deleted. No explicit license/permission grant was found; reuse/retention rights and coursework relevance remain pending confirmation.
