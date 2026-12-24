@@ -809,3 +809,11 @@ No item is marked complete until its fix is committed and the relevant verificat
 
 - Recounted the current tree: 17 top-level directories including `.github`, therefore 16 actual coursework project folders. README badge and folder index are correct at 16.
 - The GitHub repository description still says “17+”; no authenticated repository-settings edit was available through the current file-edit workflow, so this metadata mismatch remains open. No incorrect numeric claim was added to the README.
+
+
+### Phase 4 — ClinicOS exposed-credential cleanup (24 December 2026)
+
+- Targeted account-wide code search found a MongoDB cloud URI and demo account email/password in the public `ClinicOS/CLINICOS_COMPLETION_REPORT.md`.
+- Removed the cloud URI and demo identifiers/password from the current report; replaced the database example with a local-only URI and clarified that no demo login is configured.
+- Confirmed current backend configuration reads `MONGODB_URI` from process environment and the checked-in `.env.example` uses local MongoDB.
+- **Pending:** rotate/revoke the old database credential if it was ever valid, inspect Git history, and complete the wider account-wide secret scan. No history rewrite or database rotation was performed.
