@@ -9,6 +9,7 @@ This repository is the working source of truth for project audits, repository st
 0. [Project Taxonomy & Documentation Architecture](PROJECT_TAXONOMY.md) — how university work, learning hubs, client/friend websites, games, demos, case studies and all other deliverables are categorized without duplication.
 
 1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
+1A. [Master Professional Profile](MASTER_PROFESSIONAL_PROFILE.md) — canonical education, experience, positioning, evidence-backed skills, project highlights and public-claim safeguards.
 2. [Project Catalogue](PROJECT_CATALOGUE.md) — index of the 46 projects currently listed in the original portfolio, plus reconciliation work for newer projects.
 3. [Project Documentation Template](PROJECT_DOCUMENTATION_TEMPLATE.md) — the required detailed record structure for every distinct project, including tools and full technical stack.
 4. [Technology Stack Index](TECHNOLOGY_STACK_INDEX.md) — searchable index of verified languages, tools, frameworks, libraries, databases, APIs, platforms and deployment technologies across projects.
