@@ -352,3 +352,53 @@ The Arcade Lab child documentation inventory is complete: all 28 game folders ha
 The connected GitHub account currently returns **40 repositories (39 public, 1 private)**. The authoritative dated repository list and visibility are maintained in [REPOSITORY_TRACKER.md](REPOSITORY_TRACKER.md#verified-github-repository-inventory--24-december-2026). This 40-repository count must not be equated with the 46 original registry entries: catalogue entries may be subprojects, collections, duplicate presentations, or deliverables sharing one repository. External/student-owned work and client/friend deliverables without an owner repository remain separately documented.
 
 **Arcade Lab final state:** the parent audit is complete and all 28 game folders have dedicated READMEs and individual source audits. The QA Master Register is the detailed index; earlier intermediate batch counts in this catalogue are historical and superseded by the 28/28 close-out. Basic playability is owner-confirmed; do not describe the source audit as a substitute for extended device/accessibility/performance QA.
+
+
+## Verified owner-repository to project-record mapping — Phase 1 (24 December 2026)
+
+This is an initial coverage map of the 40 live owner repositories against the archive's current record files. “Mapped” confirms a likely documentation relationship, not a completed quality audit. Missing records and unresolved identity relationships are deliberately explicit.
+
+| Repository | Canonical record / treatment | Reconciliation note |
+|---|---|---|
+| `VisionSpeak` | `visionspeak.md` | Mapped; source-backed record exists |
+| `AliShah1029384756` | Profile/identity repository | Profile asset, not a standalone product record |
+| `fast-nuces-resources` | `fast-nuces-resources.md` | Mapped |
+| `high-impact-student-projects` | `high-impact-student-projects.md` | Mapped; content source |
+| `educore-open-learning-hub` | `educore-open-learning-hub.md` | Mapped |
+| `personal-ai-agent` | — | Missing dedicated record; inspect source |
+| `AutiSmart-Self-Test-` | `autismart-personal-experiment.md` | Mapped; private repo, keep separate from team FYP |
+| `bus-schedule-optimizer` | `bus-schedule-optimizer.md` | Mapped |
+| `university-course-projects` | `university-course-projects.md` | Mapped; collection |
+| `web-dev-learning-hub` | `web-dev-learning-hub.md` | Mapped; presentation hub |
+| `auth-app` | `auth-app.md` | Mapped |
+| `ecommerce-website` | `ecommerce-website.md` | Mapped |
+| `Spanish-Seekho` | `spanish-seekho.md` | Mapped |
+| `Arcade-Lab` | `arcade-lab.md` + 28 child records | Mapped; documentation close-out 28/28 |
+| `chess-game` | `chess-game.md` | Mapped; archive copy is related storage, not another project |
+| `student-learning-agent` | — | Missing dedicated record; inspect source |
+| `Fyp-Autismart` | `fyp-autismart.md` | Mapped; collaborative team FYP |
+| `ali-3d-profile` | — / `portfolio-3d.md` is linked to another repo | Relationship unresolved; do not conflate with `syed-muhammad-ali-naqvi` |
+| `quiz-app` | `quiz-app.md` | Mapped |
+| `SchoolIEP` | `schooliep.md` (canonical) | Mapped; case-only legacy record also exists |
+| `bank-testing` | `bank-testing.md` | Mapped |
+| `notes-app` | `notes-app.md` | Mapped |
+| `university-course-projects-hub` | `university-course-projects-hub.md` | Mapped; presentation hub |
+| `bithat-boys-school-website` | `bithat-boys-school-website.md` | Mapped |
+| `calculator` | `calculator.md` | Mapped |
+| `expense-tracker` | `expense-tracker.md` | Mapped |
+| `web-dev-learning-track` | `web-dev-learning-track.md` | Mapped; learning content |
+| `TEST-PR1` | — | No dedicated record; purpose/retention decision needed |
+| `high-impact-student-projects-hub` | `high-impact-student-projects-hub.md` | Mapped; presentation hub |
+| `todo-app` | `todo-app.md` | Mapped |
+| `compiler-project` | `compiler-project.md` | Mapped |
+| `rest-api` | `rest-api.md` | Mapped |
+| `portfolio` | Central documentation archive | Documentation system, not a portfolio showcase project |
+| `EduConnect` | `educonnect.md` | Mapped |
+| `taco-de-paris-website` | `taco-de-paris-website-01.md` + `taco-de-paris-website-02.md` | Mapped; two distinct deliverables in one repo |
+| `ClinicOS` | `ClinicOS.md` (canonical) | Mapped; case-only legacy pointer also exists |
+| `html-practice-project` | `html-practice-project.md` | Mapped |
+| `syed-muhammad-ali-naqvi` | `portfolio-3d.md` | Mapped; overlap with `ali-3d-profile` requires comparison |
+| `p2p-communication-system` | `p2p-communication-system.md` | Mapped |
+| `weather-app` | `weather-app.md` | Mapped |
+
+**Immediate documentation gaps:** `personal-ai-agent` and `student-learning-agent` need dedicated source-backed records. `TEST-PR1` needs a purpose/history decision before it is documented, archived or removed. `ali-3d-profile` must be compared with `syed-muhammad-ali-naqvi` before assigning a canonical/legacy relationship. The public profile repository and central `portfolio` archive are identity/documentation infrastructure, not ordinary product projects.
