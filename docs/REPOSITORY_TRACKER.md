@@ -745,3 +745,13 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Explicitly excluded grades/CGPA/transcript details, credentials, student personal data and unsupported claims; separated personal, team, coursework, student-owned, friend/client and third-party work.
 - Read-back verification confirmed the profile file and its archive README navigation link.
 - Next: P0 security/privacy review and authorized public-correctness fixes before public profile publishing.
+
+
+## Phase 4 — P0 public privacy and coursework credential remediation (24 December 2026)
+
+- Removed private FYP grades from the older public 3D portfolio README and three additional public components/data files; updated the component binding to use neutral team-project status text. Read-back of all five files confirms the current default branch no longer contains grade strings. Git history was not rewritten.
+- E-Commerce Database and Retail Management coursework: replaced current-tree hard-coded Oracle connection strings with `ORACLE_CONNECTION_STRING`, replaced checked-in config values with placeholders, moved Admin credentials to local environment variables and changed Seller login to compare username and password. README security/configuration notes were updated.
+- Inventory Management coursework: removed the fixed `admin/admin` source check and README disclosure; administrator credentials now require local `IMS_ADMIN_USERNAME` and `IMS_ADMIN_PASSWORD` environment variables.
+- Bubble Blast attribution and full MIT license file were verified in the current Arcade Lab tree.
+- Arcade Lab PUB-04/PUB-05 are resolved by the verified 28-game README and rewritten roadmap. PUB-06 now distinguishes owner-confirmed basic operation from extended device/accessibility/performance QA.
+- **Not claimed complete:** no C#/C++ compile or runtime tests were run; any previously valid Oracle credentials still need rotation/revocation, Git-history review remains pending, Seller passwords remain plain text, and the Inventory Management environment-based login is not production authentication.
