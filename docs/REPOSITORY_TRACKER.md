@@ -776,3 +776,11 @@ No item is marked complete until its fix is committed and the relevant verificat
 
 - Confirmed current source includes a mobile menu toggle, `aria-expanded` state updates, close-on-link behavior, body scroll lock, and narrow-screen CSS for visible menu/toggle layers.
 - Updated audit status to source fix verified. No physical Android/device interaction test was run; mobile release QA remains pending.
+
+
+### Phase 4 — AutiSmart public demo-data minimization (24 December 2026)
+
+- Scanned current default-branch trees for the public team FYP and private personal experiment. No tracked `.env`, database/SQLite, CSV/XLSX, uploads/children/patients or report-data paths were found in the tree scans.
+- Replaced the FYP's realistic-looking public demo child identity, DOB, diagnosis level, assessment labels and individualized notes with generic UI placeholders; demo chat now explicitly disclaims clinical guidance.
+- Verified the demo-data file no longer contains the previous child name, specific diagnosis or DOB; the only tracked image assets in the FYP tree are logo/framework assets.
+- This does not close the P0 privacy review: full source/history secret scan, endpoint/object authorization, storage rules, consent, retention/deletion, logs, upload validation and synthetic-data end-to-end testing remain pending.
