@@ -803,3 +803,9 @@ No item is marked complete until its fix is committed and the relevant verificat
 
 - Updated the University Course Projects root README and Snake Game folder README to label the x86 Assembly code as third-party reference source, retain the original author attribution and exclude it from personal authorship/skills claims.
 - No source was deleted. No explicit license/permission grant was found; reuse/retention rights and coursework relevance remain pending confirmation.
+
+
+### Phase 4 — University coursework repository count audit (24 December 2026)
+
+- Recounted the current tree: 17 top-level directories including `.github`, therefore 16 actual coursework project folders. README badge and folder index are correct at 16.
+- The GitHub repository description still says “17+”; no authenticated repository-settings edit was available through the current file-edit workflow, so this metadata mismatch remains open. No incorrect numeric claim was added to the README.
