@@ -703,3 +703,11 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Flagged `ali-3d-profile` vs `syed-muhammad-ali-naqvi` as unresolved identity overlap; `portfolio-3d.md` currently names the latter repository and cannot be assumed to cover the former.
 - Confirmed that TACO Website 01 and Website 02 remain separate records in one repository; Arcade Lab remains one parent product with 28 documented child games.
 - Next: inspect the three unresolved repositories (personal AI agent, student learning agent, TEST-PR1) and compare both 3D-profile repositories; then reconcile the 46-entry catalogue's remaining academic subprojects, external/student-owned deliverables and live-site-only work.
+
+
+### Phase 1 — Missing-record close-out and identity resolution (24 December 2026)
+
+- Created dedicated records for Personal AI Agent and Student Learning Agent from source inspection; recorded their distinct audience/interface scope and shared LangGraph/Groq foundation.
+- Created a dedicated ALI — Beyond the Screen 3D profile record for `ali-3d-profile`; the older `syed-muhammad-ali-naqvi` 3D portfolio remains a separate predecessor/legacy candidate, not the same repository or implementation.
+- Created a non-project disposition record for `TEST-PR1`; its single-README current tree is insufficient grounds for deletion, so history and owner approval remain required.
+- Phase 1 inventory/mapping coverage now has a record or explicit infrastructure/disposition classification for all 40 owner repositories. This does not mean every project record or repository audit is complete.
