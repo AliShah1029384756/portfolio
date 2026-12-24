@@ -293,3 +293,10 @@ Batch 08 consists of static source inspections only. It does not constitute brow
 | Word Quest | [Audit](arcade-lab-word-quest.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/word-quest/README.md) |
 
 This closes the child-game documentation inventory. It does **not** mean all games have passed runtime testing. Browser/device QA, touch ergonomics, accessibility, performance and cross-browser checks remain separate validation work. Batch 09 changed documentation and central indexes only; no game source, rules, mechanics or assets were modified.
+
+
+## Documentation close-out correction — 24 December 2026
+
+This section supersedes the earlier audit text that said only a subset of child games had dedicated records or that the child audit inventory remained in progress. The final inventory is **28/28 game folders with dedicated game READMEs and 28/28 individual central source audits**, plus this complete parent platform audit. See [Arcade Lab QA Master Register](../ARCADE_LAB_QA_MASTER_REGISTER.md) for the canonical child index and existing source-level follow-ups.
+
+The user has personally checked the games and confirms they run. Record this as user-confirmed basic operation at collection level; it is not a formal per-game test report and does not imply every edge case, browser, device, accessibility path or performance condition has passed. No game source, mechanics or assets were modified as part of this documentation close-out.
