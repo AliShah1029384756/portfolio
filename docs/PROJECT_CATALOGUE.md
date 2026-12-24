@@ -111,8 +111,8 @@ These items were identified from active repositories, live URLs and recent proje
 
 | Deliverable | Source / live destination | Purpose | Documentation action |
 |---|---|---|---|
-| Arcade Lab | [Repository](https://github.com/AliShah1029384756/Arcade-Lab) · [Live site](https://alishah1029384756.github.io/Arcade-Lab/) | Parent platform; 28 standalone browser game folders across arcade, strategy and sports | [Parent audit](./repositories/arcade-lab.md); child game records to follow |
-| Individual Arcade Lab games | `games/<slug>/` within Arcade Lab repository | 28 distinct game folders with separate mechanics, rules, controls and play experiences | [Bubble Blast child audit](./repositories/arcade-lab-bubble-blast.md); 27 other child audits pending |
+| Arcade Lab | [Repository](https://github.com/AliShah1029384756/Arcade-Lab) · [Live site](https://alishah1029384756.github.io/Arcade-Lab/) | Parent platform; 28 standalone browser game folders across arcade, strategy and sports | **Parent + 28/28 child README/source audits complete**; see [QA register](ARCADE_LAB_QA_MASTER_REGISTER.md) |
+| Individual Arcade Lab games | `games/<slug>/` within Arcade Lab repository | 28 distinct game folders with separate mechanics, rules, controls and play experiences | **28/28 dedicated READMEs + 28/28 central source audits complete**; see [QA register](ARCADE_LAB_QA_MASTER_REGISTER.md) |
 
 ### Education and learning products
 
@@ -340,3 +340,8 @@ The following child games now have individual source-backed records. Arcade Lab 
 | Word Quest | [Source audit](repositories/arcade-lab-word-quest.md) | [README](https://github.com/AliShah1029384756/Arcade-Lab/blob/main/games/word-quest/README.md) |
 
 **Child documentation coverage:** 28 of 28 game folders now have a dedicated README and an individual central source audit. Parent repository audit is complete. This milestone means documentation/source-audit coverage only; browser/device QA remains separate and pending. Only documentation and central indexes changed in this batch; game source and mechanics remain untouched.
+
+
+## Arcade Lab documentation close-out — 24 December 2026
+
+The Arcade Lab child documentation inventory is complete: all 28 game folders have dedicated game READMEs and individual central source audits. The parent platform audit is complete. See [Arcade Lab QA Master Register](ARCADE_LAB_QA_MASTER_REGISTER.md) for the full 28-game index, user-confirmed basic operation and accurately separated source-level follow-ups. Earlier batch entries above are historical progress notes; their intermediate counts are superseded by this final 28/28 milestone.
