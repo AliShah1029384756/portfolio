@@ -40,11 +40,11 @@
 | 22 | Bus Schedule Optimizer | bus-schedule | bus-schedule-optimizer.md | Record exists / reconcile | Verify algorithm, inputs, outputs and source |
 | 23 | University Banking System | banking | banking-system-os-simulation.md | Record exists / reconcile | Confirm individual contribution and build/runtime evidence |
 | 24 | E-commerce Website | ecommerce-web | ecommerce-website.md | Record exists / reconcile | Verify code, features and project scope |
-| 25 | E-commerce Database | ecommerce-db | ecommerce-database-desktop.md | Record exists / reconcile | Resolve P0 credentials/authentication findings before any real use |
-| 26 | Inventory Management | inventory | inventory-management-system.md | Record exists / reconcile | Resolve documented default-admin credential risk; retain coursework boundary |
+| 25 | E-commerce Database | ecommerce-db | ecommerce-database-desktop.md | Current-tree credential remediation applied | Credential history/rotation, compile/runtime and plain-text password limitations remain |
+| 26 | Inventory Management | inventory | inventory-management-system.md | Default credential removed from current source/docs | Compile/runtime and local environment setup verification pending |
 | 27 | Operations Research | operations-research | operations-research-algorithms.md | Record exists / reconcile | Numerical/algorithmic correctness validation pending |
 | 28 | Probability & Statistics | probability | probability-valorant-analysis.md | Record exists / reconcile | Confirm dataset provenance, group attribution and reproducibility |
-| 29 | Retail Management | retail | retail-management-system.md | Record exists / reconcile | Resolve documented credentials/authentication findings |
+| 29 | Retail Management | retail | retail-management-system.md | Current-tree credential remediation applied | Credential history/rotation, compile/runtime and plain-text password limitations remain |
 | 30 | Student Management System | student-management | student-management-system-coursework.md | Record exists / reconcile | Verify attribution and build/runtime evidence |
 | 31 | Snake Game | snake | snake-game-external-source.md | Third-party attributed archive item | Preserve original author attribution; not a personal-authorship claim |
 | 32 | Student Result Calculator | student-result | student-result-calculator.md | Student-owned external project; documented | Preserve student ownership; verify user's guidance role before making claims |
