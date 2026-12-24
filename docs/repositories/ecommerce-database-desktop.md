@@ -63,3 +63,12 @@ The browser preview uses fictional data and local browser storage. It does not e
 ## Change log
 
 - 2026-12-23 — Initial record created from README and source-repair notes.
+
+
+## Security remediation update — 24 December 2026
+
+- Replaced hard-coded Oracle connection strings in current source with the local `ORACLE_CONNECTION_STRING` environment variable; checked-in `App.config` now contains placeholders only.
+- Admin login now reads `COURSEWORK_ADMIN_USERNAME` and `COURSEWORK_ADMIN_PASSWORD` from the local process environment. Seller login query now checks both username and password.
+- Seller passwords are still stored/compared as plain text in this coursework implementation. This is not production authentication.
+- README now documents local-only configuration and warns that previously committed credentials must be rotated/revoked if they were ever valid.
+- **Pending:** confirm credential rotation/revocation where applicable, inspect Git history, compile/run against a disposable Oracle database and verify all forms. No build/runtime test is claimed.
