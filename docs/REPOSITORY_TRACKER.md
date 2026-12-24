@@ -762,3 +762,11 @@ No item is marked complete until its fix is committed and the relevant verificat
 - TACO DE PARIS Website 02: source review confirms Spanish, English and French cart/checkout dictionaries, dynamic labels driven by the active locale and a MutationObserver that re-renders after language changes. Marked source remediation verified; live language-switch, cart persistence and WhatsApp-order QA remain pending.
 - Bi’that Boys School Website: replaced the outdated email with owner-confirmed `info.bithatschool@gmail.com` in README, missing-information checklist, homepage structured data, contact link and footer; updated central record and remediation status.
 - Arcade Lab: confirmed Open Graph/Twitter metadata references the existing social preview image in the repository. External image fetch and WhatsApp cache behavior remain unverified; do not mark the preview issue fully closed.
+
+
+### Phase 4 — Spanish Seekho route-count and public-copy reconciliation (24 December 2026)
+
+- Recounted the six course directories from the current Git tree: 144 numbered core lesson pages, 24 closing activities, six indexes, one A1 practice page and six Spain Life pages = 181 HTML pages and 183 total files (two non-HTML A1 app-shell assets).
+- Confirmed the 168 core/closing route total, while exposing the distribution mismatch against the approved 28-per-level plan: A1 has 29 core+closing routes; A2 has 27; B1–C2 have 28 each.
+- Updated Spanish Seekho README, AGENTS.md, curriculum tracker, project handoff and curriculum master plan to distinguish route presence from curriculum mapping and quality completion. Updated stale B1 count and documented B2/C1/C2 route availability.
+- No lesson content, public route, localStorage key or service-worker cache list was changed in this count-reconciliation batch.
