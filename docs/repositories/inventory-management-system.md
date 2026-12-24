@@ -60,3 +60,11 @@ The portfolio demo uses fictional data and local in-memory state. It does not ex
 ## Change log
 
 - 2026-12-23 — Initial record created from README and folder inventory.
+
+
+## Security remediation update — 24 December 2026
+
+- Removed the hard-coded `admin/admin` administrator comparison from the current C++ source.
+- Administrator credentials are now read from local `IMS_ADMIN_USERNAME` and `IMS_ADMIN_PASSWORD` environment variables; access fails when they are not configured.
+- Removed the default credential disclosure from both repository README files and documented the local coursework-only configuration.
+- **Pending:** compile and test the updated C++ application, verify Windows/Visual Studio environment setup and confirm no default credential remains in any current tracked file. This is basic coursework authentication, not production security.
