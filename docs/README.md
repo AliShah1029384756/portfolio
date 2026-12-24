@@ -12,6 +12,7 @@ This repository is the working source of truth for project audits, repository st
 2. [Project Catalogue](PROJECT_CATALOGUE.md) — index of the 46 projects currently listed in the original portfolio, plus reconciliation work for newer projects.
 3. [Project Documentation Template](PROJECT_DOCUMENTATION_TEMPLATE.md) — the required detailed record structure for every distinct project, including tools and full technical stack.
 4. [Technology Stack Index](TECHNOLOGY_STACK_INDEX.md) — searchable index of verified languages, tools, frameworks, libraries, databases, APIs, platforms and deployment technologies across projects.
+4A. [Evidence-Based Skills Index](SKILLS_EVIDENCE_INDEX.md) — maps verified project work, including Arcade Lab's 28 completed game audits, to defensible profile/CV skill evidence without inflating proficiency.
 5. [Project Ranking Framework](PROJECT_RANKING_FRAMEWORK.md) — consistent evidence-based scoring and purpose-specific selection.
 6. [New Project Intake Workflow](NEW_PROJECT_INTAKE.md) — mandatory process for adding every future project or meaningful update.
 7. [Master Repository Tracker](REPOSITORY_TRACKER.md) — repository-level status and next action.
