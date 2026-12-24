@@ -791,3 +791,9 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Fetched the deployed Arcade Lab homepage and confirmed its Open Graph/Twitter image metadata references the intended social preview JPEG.
 - Fetched the exact deployed image URL successfully; the asset resolves as a 1200×675 JPEG with no fetch error.
 - The remaining uncertainty is WhatsApp's own preview cache/refresh behavior, not a missing source asset or metadata path. No additional image change was made.
+
+
+### Bi’that Boys School contact update — live deployment verified (24 December 2026)
+
+- A live fetch of the deployed Boys Campus page confirms `mailto:info.bithatschool@gmail.com` in the contact block and footer.
+- The corrected address is present in current source and deployed output; outdated address was replaced in the repository README, missing-information checklist and homepage.
