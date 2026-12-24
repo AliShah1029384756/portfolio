@@ -185,3 +185,71 @@ These are source-level technology associations only. They do not establish brows
 These are source-level technology associations only. They do not establish browser compatibility, runtime performance, automated test coverage or physical-device behavior. Refer to the individual source audits for limitations and QA priorities.
 
 **Documentation milestone:** all 28 Arcade Lab game folders now have both a dedicated README and an individual central source audit. Browser/device QA remains pending.
+
+
+## AI agents and interactive 3D profile — verified source evidence (24 Dec 2026)
+
+### Personal AI Agent
+
+| Layer | Confirmed technology | Evidence / boundary |
+|---|---|---|
+| Language | Python (README: 3.10+) | `main.py`, `agent/` modules |
+| Agent orchestration | LangGraph `create_react_agent`; LangGraph `MemorySaver` | `agent/graph.py`; in-process memory only |
+| LLM | Groq via `langchain-groq` / `ChatGroq` | `agent/graph.py`; API key from environment; model override supported |
+| Tool framework | LangChain, `langchain-core`, `langchain-community` | `agent/tools.py`; tool decorators and community integrations |
+| External search | DuckDuckGo search; Wikipedia API wrapper | `agent/tools.py`; network/service availability required |
+| Python utilities | `ast`, `operator`, `math`, `zoneinfo` | Whitelisted calculator AST and timezone lookup |
+| Configuration / CLI | python-dotenv; Rich | `main.py`, `.env.example`, `requirements.txt` |
+| Runtime boundary | CLI application; no server UI in original repository | Portfolio browser preview is a separate static sample-data asset |
+
+Direct requirements declare ranges: LangGraph >=0.2.0; LangChain >=0.3.0; langchain-groq >=0.2.0; langchain-community >=0.3.0; langchain-core >=0.3.0; python-dotenv >=1.0.0; duckduckgo-search >=6.0.0; wikipedia >=1.4.0; Rich >=13.0.0. Exact resolved versions are not pinned in the listed requirements file.
+
+### Student Learning Agent
+
+| Layer | Confirmed technology | Evidence / boundary |
+|---|---|---|
+| Language | Python | `main.py`, `app.py`, `agent/` modules |
+| Agent orchestration | LangGraph `create_react_agent`; `MemorySaver` | `agent/graph.py`; per-thread in-memory checkpoints |
+| LLM | Groq via `langchain-groq` / `ChatGroq` | `agent/graph.py`; environment-configured key/model |
+| Web interface | Gradio Blocks, Chatbot, Textbox, Buttons, State | `app.py`; local Python web UI, not evidence of live hosting |
+| Tool framework | LangChain, `langchain-core`, `langchain-community` | `agent/tools.py` |
+| External search | DuckDuckGo; Wikipedia API wrapper | `agent/tools.py` |
+| Python utilities | `ast`, `operator`, `math`, `zoneinfo`, `uuid` | Calculator, timezone lookup and per-chat thread IDs |
+| Configuration / CLI | python-dotenv; Rich dependency | `.env.example`, `main.py`, `requirements.txt` |
+
+Direct requirements additionally declare Gradio >=4.0.0. Exact resolved versions are not pinned in the requirements file. The portfolio preview is separate sample data, not a connected Gradio backend.
+
+### ALI — Beyond the Screen 3D Profile
+
+| Layer | Confirmed technology | Evidence / boundary |
+|---|---|---|
+| Framework / language | Next.js 15 App Router; TypeScript 5.7; React 19 | `package.json`, `ARCHITECTURE.md`, `src/app/` |
+| 3D rendering | Three.js ^0.180.0; React Three Fiber ^9.3.0; Drei ^10.7.6 | `package.json`, `DigitalScene.tsx` |
+| Motion / icons | Motion ^12.23.24; lucide-react ^0.468.0 | `package.json`; confirm individual imports before listing each as shipped UI feature |
+| Styling / build | CSS; Tailwind CSS ^3.4.17; PostCSS ^8.5.1; TypeScript | `globals.css`, config files, npm scripts |
+| Hosting | Vercel target / connected deployment documented in architecture | Live deployment and production state require separate verification |
+| Browser capabilities | WebGL/Three.js; matchMedia reduced-motion preference; pointer interaction | Client-only scene with DOM/CSS fallback and semantic activation path |
+| Backend/data | No auth, database or backend in the initial static profile scope | Do not imply server-side user data or dynamic backend services |
+
+### Student Result Calculator — external/student-owned
+
+| Layer | Confirmed technology | Evidence / boundary |
+|---|---|---|
+| Original app | HTML, CSS, vanilla JavaScript | External repository `aaa234-design/Student-Result-Calculator`, `index.html` |
+| Persistence | Browser localStorage | Original source; browser/device-local records only |
+| Export / reports | JSON export; browser print-to-PDF | Client-side implementation; print dialog, not server-generated PDF |
+| Backend | None identified | Offline/local-first design |
+
+This is a student-owned external project. Its technology is documented for project context and must **not** be added to the owner's personal skills evidence without a verified contribution/mentoring role.
+
+## Collection and placeholder boundaries
+
+- **Frontend Application Collection:** grouping of independently documented mini-apps, not a shared framework or one additional product. Extract stack evidence from each child record.
+- **TEST-PR1:** current tree contains only a placeholder README; no technology or skill claim is supported.
+- **Snake Game archive item:** third-party x86 Assembly source; preserve attribution and exclude from personal skill claims unless original contribution is independently established.
+
+## Change log — 24 December 2026
+
+- Added source-backed stack entries for Personal AI Agent, Student Learning Agent and ALI — Beyond the Screen.
+- Documented Student Result Calculator as an external student-owned project, explicitly excluded from personal skills claims pending role verification.
+- Corrected collection/placeholder/third-party boundaries; no runtime success or proficiency level is inferred.
