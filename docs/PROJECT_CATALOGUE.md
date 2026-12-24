@@ -33,10 +33,10 @@
 | 15 | AI Smart IQ Analyzer | iq-test | ai-smart-iq-analyzer.md | **Initial source-backed record created; QA pending** | Review quiz logic; retain explicit non-psychometric limitation |
 | 16 | VisionSpeak — Student Project | visionspeak-student | visionspeak-student.md | **Evidence-limited record created; original source missing** | Recover student repository and verify implementation; keep separate from personal VisionSpeak |
 | 17 | P2P Communication System | p2p | p2p-communication-system.md | Record exists / reconcile | Verify current source and technical design |
-| 18 | Computer Networks — Multiplayer Chess | computer-networks | computer-networks-multiplayer-chess.md | Relationship review | Compare with university chess record and archive |
+| 18 | Computer Networks — Multiplayer Chess | computer-networks | computer-networks-multiplayer-chess.md | Separate implementation confirmed | Distinct networked chess codebase with separate record |
 | 19 | Compiler Project | compiler | compiler-project.md | Record exists / reconcile | Verify language phases and current source |
 | 20 | Discrete Mathematics Project | discrete | discrete-mathematics-project.md | Relationship review | Inspect academic collection and decide standalone record |
-| 21 | Chess Game (Multiplayer) | university-chess | chess-game.md | Relationship review | Determine whether this is same project as #18 |
+| 21 | Chess Game (Multiplayer) | university-chess | chess-game.md | Canonical project confirmed | Standalone repo and archive folder are duplicate storage for one implementation |
 | 22 | Bus Schedule Optimizer | bus-schedule | bus-schedule-optimizer.md | Record exists / reconcile | Verify algorithm, inputs, outputs and source |
 | 23 | University Banking System | banking | banking-system-os-simulation.md | Record exists / reconcile | Confirm individual contribution and build/runtime evidence |
 | 24 | E-commerce Website | ecommerce-web | ecommerce-website.md | Record exists / reconcile | Verify code, features and project scope |
@@ -81,7 +81,7 @@ Add these as separate records only after confirming their canonical repository, 
 - [x] Resolve AutiSmart identity boundary: final team FYP and personal experimental repository have separate canonical records. Individual contribution and runtime evidence still require deeper validation.
 - [x] Consolidate ClinicOS duplicate records: ClinicOS.md is canonical; clinicOS.md is retained as a legacy pointer.
 - [x] Consolidate SchoolIEP duplicate records: schooliep.md is canonical; schoolIEP.md is retained as a legacy pointer.
-- [ ] Resolve the two multiplayer chess entries.
+- [x] Resolve the two multiplayer chess entries: standalone `chess-game` plus archive copy are one implementation; `Computer Networks/CN_proj` is a distinct implementation.
 - [ ] Decide which university collection items deserve standalone records.
 - [x] Create initial records for all 46 original registry entries, including relationship/attribution records where an entry is a collection item or third-party source; continue improving evidence and completeness.
 - [ ] Verify links, features, technology, status, and attribution.
@@ -100,6 +100,7 @@ These items were identified from active repositories, live URLs and recent proje
 | TACO DE PARIS — Website 01 | [Repository](https://github.com/AliShah1029384756/taco-de-paris-website) · [Live site](https://alishah1029384756.github.io/taco-de-paris-website/) | Restaurant information, multilingual menu and WhatsApp ordering | **Documented:** `repositories/taco-de-paris-website-01.md` |
 | TACO DE PARIS — Website 02 | Same repository, `website-02/` · [Website 02 live path](https://alishah1029384756.github.io/taco-de-paris-website/website-02/) | Separate redesigned restaurant ordering experience | **Documented:** `repositories/taco-de-paris-website-02.md`; separate from Website 01 |
 | Hussain Abbas — Portfolio Website | [Repository](https://github.com/aaa234-design/aaa234-design) · [Live site](https://aaa234-design.github.io/aaa234-design/) | Friend's professional portfolio and digital profile | **Documented:** `repositories/hussain-abbas-portfolio-website.md`; dual root/React source architecture flagged for verification |
+| Student Result Calculator | [Student-owned repository](https://github.com/aaa234-design/Student-Result-Calculator) · portfolio preview and case study | Offline student marks/result utility | **Documented:** `repositories/student-result-calculator.md`; ownership retained; user's exact guidance role unknown |
 | Bi’that Boys Higher Secondary School Website | [Repository](https://github.com/AliShah1029384756/bithat-boys-school-website) · [Live site](https://alishah1029384756.github.io/bithat-boys-school-website/) | School information, admissions, notices and community communication | Existing record; classify as education/community delivery |
 
 ### Portfolio, identity and professional presence
