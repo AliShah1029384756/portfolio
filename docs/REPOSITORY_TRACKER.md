@@ -626,3 +626,12 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Corrected the homepage document title and footer from 27 to 28 games to match the 28 cards and metadata. No game mechanics or individual game source files were changed.
 - Read-back verification confirmed 28 game links in the root README, current roadmap wording, and matching 28-game homepage title/footer.
 - Arcade Lab documentation close-out: root README, roadmap, homepage count metadata, parent audit, 28 child READMEs, 28 central child audits and QA Master Register reconciled.
+
+## Arcade Lab — professional skills extraction close-out (24 December 2026)
+
+- Confirmed the final Arcade Lab documentation milestone: 28/28 game folders have dedicated READMEs and individual source audits; the parent audit and QA Master Register are complete.
+- Verified that the game-by-game technology evidence is already consolidated in `docs/TECHNOLOGY_STACK_INDEX.md`; no duplicate technology inventory was needed.
+- Added `docs/SKILLS_EVIDENCE_INDEX.md` to translate the completed audits into evidence-backed professional skill areas: browser game development, interactive UI, Canvas 2D, animation/game loops, pointer/touch/keyboard input, game logic/state, algorithms, physics/collision logic, browser storage/APIs, accessibility-aware interaction and responsive interaction design.
+- Added the new skills index to `docs/README.md` so it is discoverable from the central documentation hub.
+- Kept source evidence distinct from proficiency claims and runtime/device QA. The 28 games remain one collection in one repository, not 28 separate repositories.
+- Public GitHub profile/CV publishing remains part of the later final-profile phase; use the new skills index as evidence when that phase begins.
