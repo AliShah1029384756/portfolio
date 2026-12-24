@@ -58,7 +58,7 @@ The repository README currently lists:
 - Email: `info.bithatschool@gmail.com`, with the README itself stating that the official address still requires school confirmation.
 - Facebook: https://www.facebook.com/Bithat.school/
 
-The owner-confirmed Boys Campus email is `info.bithatschool@gmail.com`; current README, missing-information checklist, homepage structured data, contact link and footer were updated. Keep the Trust's contact details separate.
+The owner-confirmed Boys Campus email is `info.bithatschool@gmail.com`; current README, missing-information checklist, homepage structured data, contact link and footer were updated and the live deployment was fetched to confirm the corrected mailto link. Keep the Trust's contact details separate.
 
 ## 7. Deployment and evidence
 
