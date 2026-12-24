@@ -693,3 +693,13 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Confirmed that the 46-entry original project catalogue is a reconciliation worklist, not the number of current projects or repositories.
 - Reconfirmed the Arcade Lab documentation close-out: 28/28 game folders have dedicated READMEs and individual source audits; parent audit and QA Master Register are complete. Historical intermediate counts in earlier batch notes are superseded by the final close-out. Do not repeat those audits.
 - Next: map every current repository to one or more canonical project records, identify repositories without records and deliverables without owner repositories, then update catalogue and detailed records based on evidence.
+
+
+### Repository-to-record coverage map — Phase 1 (24 December 2026)
+
+- Compared the live 40-repository inventory against the current `docs/repositories/` record tree and added a repository-to-record map to `PROJECT_CATALOGUE.md`.
+- Confirmed likely coverage for most owner repositories, while explicitly separating the public profile repository and the central documentation archive from product projects.
+- Identified two missing source-backed records: `personal-ai-agent` and `student-learning-agent`. `TEST-PR1` remains a purpose/history decision, not an automatic deletion candidate.
+- Flagged `ali-3d-profile` vs `syed-muhammad-ali-naqvi` as unresolved identity overlap; `portfolio-3d.md` currently names the latter repository and cannot be assumed to cover the former.
+- Confirmed that TACO Website 01 and Website 02 remain separate records in one repository; Arcade Lab remains one parent product with 28 documented child games.
+- Next: inspect the three unresolved repositories (personal AI agent, student learning agent, TEST-PR1) and compare both 3D-profile repositories; then reconcile the 46-entry catalogue's remaining academic subprojects, external/student-owned deliverables and live-site-only work.
