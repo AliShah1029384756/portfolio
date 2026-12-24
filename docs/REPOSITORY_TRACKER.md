@@ -711,3 +711,11 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Created a dedicated ALI — Beyond the Screen 3D profile record for `ali-3d-profile`; the older `syed-muhammad-ali-naqvi` 3D portfolio remains a separate predecessor/legacy candidate, not the same repository or implementation.
 - Created a non-project disposition record for `TEST-PR1`; its single-README current tree is insufficient grounds for deletion, so history and owner approval remain required.
 - Phase 1 inventory/mapping coverage now has a record or explicit infrastructure/disposition classification for all 40 owner repositories. This does not mean every project record or repository audit is complete.
+
+
+### Phase 1 — Coursework identity and attribution reconciliation (24 December 2026)
+
+- Resolved the two multiplayer-chess catalogue entries using the earlier source comparison: the standalone `chess-game` repo and archive folder are one implementation; `Computer Networks/CN_proj` is a separate networked implementation.
+- Corrected the 46-entry catalogue's record paths to the actual existing canonical files for Banking, E-commerce Database, Inventory, Operations Research, Probability & Statistics, Retail, Student Management and the attributed third-party Snake source.
+- Added the missing Student Result Calculator record as student-owned external work, with the user's role explicitly left unknown pending confirmation. Added the Frontend Application Collection as a grouping record rather than an extra product.
+- Verified that all 46 original catalogue rows now point to existing detailed or relationship/disposition records. This is record-file coverage, not proof that all underlying work is complete, correctly attributed or quality-audited.
