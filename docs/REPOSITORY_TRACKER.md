@@ -617,3 +617,12 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Added three dedicated game READMEs and three individual central source audits.
 - Updated Project Catalogue and Technology Stack Index with child-specific evidence. No game source code or mechanics changed. No browser, automated or physical-device QA is claimed.
 - **Arcade Lab child documentation:** 28 of 28 folders have both a README and an individual source audit. Parent audit is complete. Browser/device QA remains a separate pending activity.
+
+
+### Arcade Lab documentation close-out — 24 December 2026
+
+- Reconciled the Arcade Lab root README: confirmed all 28 game links are present and added the verified 12 Arcade / 10 Think & Strategy / 6 Sports category totals plus an accurate basic-playability qualification.
+- Rewrote `GAME-ROADMAP.md` to separate the 28 implemented games from future concepts, remove duplicated completed titles and stale build-order claims, and preserve evidence-based release criteria.
+- Corrected the homepage document title and footer from 27 to 28 games to match the 28 cards and metadata. No game mechanics or individual game source files were changed.
+- Read-back verification confirmed 28 game links in the root README, current roadmap wording, and matching 28-game homepage title/footer.
+- Arcade Lab documentation close-out: root README, roadmap, homepage count metadata, parent audit, 28 child READMEs, 28 central child audits and QA Master Register reconciled.
