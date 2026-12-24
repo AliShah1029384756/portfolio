@@ -140,3 +140,10 @@ Whenever a new project or meaningful project update appears:
 3. Update REPOSITORY_TRACKER.md if repository status or scope changed.
 4. Recalculate ranking only when new evidence materially changes the assessment.
 5. Record what changed and when.
+
+
+## Current repository inventory reference — 24 December 2026
+
+The connected GitHub account inventory has been rechecked and contains **40 repositories (39 public, 1 private)**. The dated, repository-by-repository list is maintained in [REPOSITORY_TRACKER.md](REPOSITORY_TRACKER.md#verified-github-repository-inventory--24-december-2026). The older 31-repository tracker table is a historical status snapshot, not the current complete inventory. The 46-entry catalogue is a separate project-discovery worklist; repository count and distinct deliverable count must never be conflated.
+
+Arcade Lab documentation/source-audit coverage is closed at **28/28 game folders**, with parent audit and QA Master Register complete. Earlier intermediate batch counts are historical only. User-confirmed basic playability is separate from extended accessibility, edge-case and device QA.
