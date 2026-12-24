@@ -55,10 +55,10 @@ Exact workflow success history, accessibility audit results, browser compatibili
 
 The repository README currently lists:
 - Phone / WhatsApp: +92 318 7408699.
-- Email: `bithat.info@gmail.com`, with the README itself stating that the official address still requires school confirmation.
+- Email: `info.bithatschool@gmail.com`, with the README itself stating that the official address still requires school confirmation.
 - Facebook: https://www.facebook.com/Bithat.school/
 
-The displayed email and any newer school-approved contact details must be reconciled before the next public release. Do not treat old README text as final institutional confirmation.
+The owner-confirmed Boys Campus email is `info.bithatschool@gmail.com`; current README, missing-information checklist, homepage structured data, contact link and footer were updated. Keep the Trust's contact details separate.
 
 ## 7. Deployment and evidence
 
@@ -70,7 +70,7 @@ The displayed email and any newer school-approved contact details must be reconc
 
 ## 8. Risks and remaining checks
 
-1. Confirm the correct official school email and all public contact information with authorized school staff.
+1. Email address: updated to the owner-confirmed `info.bithatschool@gmail.com`. Continue to reconfirm other public contact details with authorized school staff before future changes.
 2. Confirm which admissions, fees, timings, hostel and staff details are approved for publication.
 3. Keep student results disabled until explicit school authorization and a safe publishing process exist.
 4. Test mobile navigation, quick-contact links, map directions and lightbox.
