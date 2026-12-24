@@ -253,3 +253,63 @@ This is a student-owned external project. Its technology is documented for proje
 - Added source-backed stack entries for Personal AI Agent, Student Learning Agent and ALI — Beyond the Screen.
 - Documented Student Result Calculator as an external student-owned project, explicitly excluded from personal skills claims pending role verification.
 - Corrected collection/placeholder/third-party boundaries; no runtime success or proficiency level is inferred.
+
+
+## Expanded project technology coverage — source-backed batch (24 December 2026)
+
+The following associations are extracted from existing project records and inspected repository source/manifests. Where a project is student-owned, team-based or external, that boundary is stated; the table is not an ownership claim.
+
+| Project / deliverable | Confirmed technologies | Evidence and important boundary |
+|---|---|---|
+| AutiSmart — personal experiment | React 19, Vite 7, React Router 7, Express 5, MongoDB driver 7, Mongoose 9, Socket.IO, Groq SDK, Flask, PyTorch, torchvision, Pillow | Personal experimental repo manifests/source; model weights/runtime and sensitive-data security remain unverified. |
+| AutiSmart — team FYP | React 19, Vite 7, Express 5, Mongoose 9, JWT, Groq SDK, Firebase, Nodemailer, Twilio, PDFKit | Collaborative FYP record; do not claim sole authorship. Some integrations require runtime verification. |
+| ClinicOS | React 18, React Router 6, Vite 5, Express 4, Mongoose 8, MongoDB, JWT | Frontend sample-data preview is not connected to backend; source audit records auth/integration gaps. |
+| SchoolIEP | React 18, React Router 6, Vite 5, Express 4, Mongoose 8, MongoDB, JWT | Frontend disconnected from backend; no token issuer or RBAC found in inspected source. |
+| EduConnect | Node.js, Express 4, JavaScript, HTML, CSS, Bootstrap 5.3, Mongoose connection attempt, bcryptjs, JWT, Multer, Helmet and security middleware | Feature controllers use in-memory store; Mongoose models/persistence and email sending are not implemented in inspected paths. |
+| VisionSpeak | Python 3.11 target, Streamlit, OpenCV, Ultralytics YOLO11n, pyttsx3 | Local Windows app; GitHub Pages preview is illustrative only. |
+| SmartAttend AI | Python, Streamlit, OpenCV LBPH, SQLite | Student-built/mentored project; preserve student attribution; runtime/accuracy/privacy QA pending. |
+| BODY ATLAS | Python, Flask, SQLite, HTML, CSS, vanilla JavaScript | Student-owned/mentored work; source-backed web/API record; biology content accuracy and runtime QA pending. |
+| AI Facial Expression Recognition | Python, Flask, DeepFace, OpenCV, HTML, CSS, JavaScript | Student-built/mentored attribution; model limitations and privacy need careful presentation. |
+| AI Smart IQ Analyzer | Python, Streamlit | Student-built/mentored project; retain explicit non-psychometric limitation. |
+| CareBridge | PHP 8+, MySQL 8+, Apache, PDO MySQL | Student-owned external work; admin route protection/security limitations are recorded; do not modify without permission. |
+| Personal AI Agent | Python, LangGraph, LangChain, Groq, DuckDuckGo, Wikipedia, python-dotenv, Rich | Personal CLI prototype; code-execution helper is not a proven secure sandbox. |
+| Student Learning Agent | Python, LangGraph, LangChain, Groq, Gradio, DuckDuckGo, Wikipedia, python-dotenv | Separate student-focused prototype; no live deployment verified; code-execution helper is not a proven secure sandbox. |
+| P2P Communication System | React 18, Node.js, Express, PeerJS / ExpressPeerServer, Electron, styled-components, react-icons | Source-backed desktop/web communication project; networking/security and runtime verification remain separate. |
+| Chess Game (standalone) | Node.js, Socket.IO, chess.js, HTML, CSS, JavaScript | One implementation; university archive copy is duplicate storage, not a second project. |
+| Computer Networks — Multiplayer Chess | Node.js 18 target, Express 4, Socket.IO 4, EJS, chess.js, Node built-in test runner | Distinct codebase from standalone `chess-game`; expanded room/spectator/chat workflows. |
+| Compiler Project | C, Flex/Lex-style lexer tooling, GCC, Bison/Yacc where used by individual parser deliverables | University coursework; exact tool use varies by sub-deliverable. |
+| Banking System — OS Simulation | C++, POSIX threads/semaphores, System V IPC, Linux/POSIX build environment | University coursework; user contribution and runtime validation remain to be confirmed. |
+| Discrete Mathematics Project | C++, Visual Studio project folders, console programs | Matrix relation checks, graph traversal and Boolean expression evaluation; coursework attribution remains evidence-dependent. |
+| E-Commerce Database | C#, Windows Forms, .NET Framework 4.7.2, Entity Framework 6 references, Oracle Managed Data Access | Coursework; hard-coded credentials/authentication defects are P0 remediation items. |
+| Inventory Management System | C++, Visual Studio C++ solution, plain-text file persistence | Coursework; fixed/default admin credential risk is recorded. |
+| Operations Research | Python, C++ | Algorithm collection; numerical correctness and edge-case validation pending. |
+| Probability & Statistics — Valorant analysis | R, Shiny, shinythemes, ggplot2 | Group coursework; dataset provenance and exact personal contribution remain to be verified. |
+| Retail Management System | C#, .NET Framework 4.7.2, Windows Forms, Oracle Managed Data Access, Entity Framework references | Coursework; hard-coded database credentials and weak login checks are P0 remediation items. |
+| Student Management System | C++, g++ | Coursework; contribution and runtime evidence remain to be verified. |
+| Bank Testing | Java, JUnit | QA automation coursework; tests/runtime not rerun in this documentation pass. |
+| WordWise | HTML, CSS, vanilla JavaScript, Free Dictionary API, MyMemory Translation API, Web Speech API, PDF.js, Tesseract.js | Static browser app; CDN-loaded libraries and external APIs depend on network/browser support. |
+| Student Result Calculator | HTML, CSS, vanilla JavaScript, localStorage, JSON export, browser print-to-PDF | External student-owned work; exclude from personal skill claims until role is verified. |
+| Hussain Abbas — Portfolio Website | HTML, CSS, vanilla JavaScript; React 18, Vite 6, lucide-react declared in additional source | Friend-owned external repository; root static vs React source of truth and deployed build path remain unknown. |
+| Older 3D Portfolio (`syed-muhammad-ali-naqvi`) | Next.js, React, TypeScript, Three.js, React Three Fiber, Drei, CSS | Older separate 3D portfolio implementation; public README contains grade references flagged for removal. |
+| ALI — Beyond the Screen | Next.js 15, React 19, TypeScript, Three.js, React Three Fiber, Drei, Motion, Tailwind CSS | Current separate 3D profile project; deployment/mobile/WebGL QA remains pending. |
+| Spanish Seekho | HTML, CSS, vanilla JavaScript, localStorage, Web App Manifest, Service Worker API, SpeechSynthesis API, GitHub Pages | Static PWA; external Word Explorer provider identity remains unknown. |
+| TACO DE PARIS — Websites 01/02 | HTML, CSS, vanilla JavaScript, localStorage, GitHub Pages, GitHub Actions checks (Website 01) | Two separate website deliverables in one repository; WhatsApp is an order handoff, not a payment/backend service. |
+| Bi’that Boys School Website | HTML, CSS, JavaScript, JSON data files, GitHub Pages, GitHub Actions | Static school website; approval/contact correctness and mobile QA are separate. |
+| EduCore Open Learning Hub | HTML5, CSS3, vanilla JavaScript, JSON, localStorage, Font Awesome, GitHub Pages | Static learning hub. |
+| FAST-NUCES Resources | HTML5, CSS3, vanilla JavaScript, GitHub Pages | Static resource hub; no backend/database required for core site. |
+| High-Impact Student Projects Hub | No specific implementation stack added from the current central record | Keep content repository and navigation/presentation hub distinct; verify source before asserting stack. |
+| Web Dev Learning Track / Hub | Learning content discusses HTML/CSS/JavaScript, React, Node/Express, REST, SQL/NoSQL, CI/CD and Docker | These are curriculum topics, not automatically technologies implemented by the hub. |
+| Calculator, To-Do, Notes, Expense Tracker, Quiz App | HTML5, CSS3, vanilla JavaScript; localStorage where documented | Individual records specify exact persistence/API boundaries; no shared framework or backend inferred. |
+| Weather App | HTML5, CSS3, vanilla JavaScript, Fetch API, async/await, OpenWeatherMap Current Weather API | Browser API integration; API key/configuration and live service behavior require verification. |
+| REST API — Task Manager | Node.js, Express 4, JSON middleware, in-memory JavaScript array | No database/auth/frontend/test framework found in inspected repository. |
+| Auth App | Node.js, Express 5, EJS, bcryptjs, Mocha, Chai, Supertest, Mochawesome | In-memory storage; express-session declared but unused; Jenkins is README example only, no committed Jenkinsfile found. |
+| HTML Practice Project | HTML5, CSS3, Bootstrap, JavaScript, Font Awesome, GitHub Pages | Learning/practice repository; dependency-ready structure does not imply all dependencies are actively used. |
+
+### Exclusions and interpretation rules
+
+- The `university-course-projects` repository is an umbrella archive; its folder contents are represented through the dedicated records above. Do not add the umbrella's entire language list as personal proficiency evidence.
+- `VisionSpeak — Student Project` has no original source repository in the current record; do not copy the personal VisionSpeak stack into it.
+- The Snake Game entry is attributed third-party x86 Assembly source, not a personal project. Keep its provenance separate.
+- `Frontend Application Collection` is a grouping of small apps; it has no single common technology stack.
+- `TEST-PR1` has no supported technology evidence.
+- Student-owned, team and friend-owned technologies are documented for context, not automatically included in the owner's personal skill claims.
