@@ -727,3 +727,11 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Added Student Result Calculator's original HTML/CSS/JavaScript, localStorage and browser print/export stack as external/student-owned context only; explicitly excluded it from personal skill claims pending role verification.
 - Added cross-project skill evidence for LangGraph ReAct orchestration, Groq LLM integration, tool definitions, system prompts, Python agent applications, Gradio UI, Next.js/React/TypeScript, Three.js/React Three Fiber, progressive enhancement and accessibility-aware interaction.
 - Recorded security and QA boundaries: restricted-builtins Python execution is not a proven sandbox; live model/runtime/deployment and mobile/WebGL testing remain pending.
+
+
+### Phase 2 — Expanded technology and skills evidence batch (24 December 2026)
+
+- Extended the technology index across the wider project catalogue: full-stack healthcare/EdTech prototypes, Python/AI/CV projects, coursework languages and algorithms, browser utilities, external/student-owned work, friend deliverables and the current 3D profile.
+- Added explicit exclusions for curriculum topics, third-party Snake source, student-owned projects and the frontend grouping so they do not become false personal technology/proficiency claims.
+- Expanded the skills index with source-backed full-stack, API/backend, database, authentication, real-time, AI/LLM, computer-vision, Python web application, responsive frontend and interactive 3D capabilities.
+- Kept evidence, ownership and proficiency separate. Project records remain the detailed evidence source; the indexes are cross-project lookup layers.
