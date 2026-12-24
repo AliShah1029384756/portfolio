@@ -38,21 +38,21 @@
 | 20 | Discrete Mathematics Project | discrete | discrete-mathematics-project.md | Relationship review | Inspect academic collection and decide standalone record |
 | 21 | Chess Game (Multiplayer) | university-chess | chess-game.md | Relationship review | Determine whether this is same project as #18 |
 | 22 | Bus Schedule Optimizer | bus-schedule | bus-schedule-optimizer.md | Record exists / reconcile | Verify algorithm, inputs, outputs and source |
-| 23 | University Banking System | banking | university-banking-system.md | Missing detailed record | Inspect academic collection and implementation |
+| 23 | University Banking System | banking | banking-system-os-simulation.md | Record exists / reconcile | Confirm individual contribution and build/runtime evidence |
 | 24 | E-commerce Website | ecommerce-web | ecommerce-website.md | Record exists / reconcile | Verify code, features and project scope |
-| 25 | E-commerce Database | ecommerce-db | ecommerce-database.md | Relationship review | Inspect database coursework and relationship to website |
-| 26 | Inventory Management | inventory | inventory-management.md | Relationship review | Inspect academic collection and decide record scope |
-| 27 | Operations Research | operations-research | operations-research.md | Relationship review | Inspect academic collection and actual exercises |
-| 28 | Probability & Statistics | probability | probability-statistics.md | Relationship review | Inspect academic collection and actual material |
-| 29 | Retail Management | retail | retail-management.md | Relationship review | Inspect academic collection and actual implementation |
-| 30 | Student Management System | student-management | student-management-system.md | Relationship review | Inspect academic collection and actual implementation |
-| 31 | Snake Game | snake | snake-game.md | Missing detailed record | Inspect current demo and implementation |
-| 32 | Student Result Calculator | student-result | student-result-calculator.md | Missing detailed record | Preserve student-built attribution; inspect offline and PDF behavior |
+| 25 | E-commerce Database | ecommerce-db | ecommerce-database-desktop.md | Record exists / reconcile | Resolve P0 credentials/authentication findings before any real use |
+| 26 | Inventory Management | inventory | inventory-management-system.md | Record exists / reconcile | Resolve documented default-admin credential risk; retain coursework boundary |
+| 27 | Operations Research | operations-research | operations-research-algorithms.md | Record exists / reconcile | Numerical/algorithmic correctness validation pending |
+| 28 | Probability & Statistics | probability | probability-valorant-analysis.md | Record exists / reconcile | Confirm dataset provenance, group attribution and reproducibility |
+| 29 | Retail Management | retail | retail-management-system.md | Record exists / reconcile | Resolve documented credentials/authentication findings |
+| 30 | Student Management System | student-management | student-management-system-coursework.md | Record exists / reconcile | Verify attribution and build/runtime evidence |
+| 31 | Snake Game | snake | snake-game-external-source.md | Third-party attributed archive item | Preserve original author attribution; not a personal-authorship claim |
+| 32 | Student Result Calculator | student-result | student-result-calculator.md | Student-owned external project; documented | Preserve student ownership; verify user's guidance role before making claims |
 | 33 | Auth App | auth-app | auth-app.md | README expanded; source reviewed | Runtime/test rerun, security and Jenkins evidence verification pending |
 | 34 | Web Dev Learning Hub | webtrack | web-dev-learning-hub.md | Record exists / reconcile | Verify hub vs learning-track relationship |
 | 35 | FAST-NUCES Resource Hub | resource-hub | fast-nuces-resources.md | Record exists / reconcile | Verify current content and audience |
 | 36 | High-Impact Student Projects Hub | high-impact-hub | high-impact-student-projects-hub.md | Record exists / reconcile | Verify relationship to content repository |
-| 37 | Frontend Application Collection | frontend-collection | frontend-application-collection.md | Missing detailed record | Inspect collection; avoid treating each exercise as a flagship |
+| 37 | Frontend Application Collection | frontend-collection | frontend-application-collection.md | Collection relationship documented | Group existing small apps; do not count as an extra standalone product |
 | 38 | University Course Projects | university-course-projects | university-course-projects.md | Record exists / reconcile | Treat as collection; link standalone records |
 | 39 | Calculator | calculator | calculator.md | Record exists / reconcile | Verify current state |
 | 40 | Expense Tracker | expense-tracker | expense-tracker.md | README expanded; source reviewed | Runtime/mobile QA and final audit scoring pending |
@@ -69,7 +69,9 @@ Add these as separate records only after confirming their canonical repository, 
 
 - TACO DE PARIS Website 02 — separate website design within the existing restaurant website repository.
 - Arcade Lab and its individual games — document the arcade as a product/hub, and each substantial standalone game separately where it has its own meaningful scope.
-- ALI — Beyond the Screen 3D profile website — separate from the original portfolio.
+- ALI — Beyond the Screen 3D profile website — documented separately in `repositories/ali-beyond-the-screen-3d-profile.md`; distinct from the older 3D portfolio.
+- Personal AI Agent and Student Learning Agent — now documented as separate LangGraph/Groq projects with different audiences/interfaces.
+- Student Result Calculator — student-owned external project; portfolio preview/case study are presentation assets, not original ownership.
 - Personal AutiSmart experimental repository — documented separately from the team FYP in `repositories/autismart-personal-experiment.md`.
 - Any other newly created websites, games, applications, APIs, or experiments.
 
@@ -81,7 +83,7 @@ Add these as separate records only after confirming their canonical repository, 
 - [x] Consolidate SchoolIEP duplicate records: schooliep.md is canonical; schoolIEP.md is retained as a legacy pointer.
 - [ ] Resolve the two multiplayer chess entries.
 - [ ] Decide which university collection items deserve standalone records.
-- [ ] Create missing records from inspected source, not assumptions.
+- [x] Create initial records for all 46 original registry entries, including relationship/attribution records where an entry is a collection item or third-party source; continue improving evidence and completeness.
 - [ ] Verify links, features, technology, status, and attribution.
 - [ ] Apply evidence-based ranking after documentation.
 - [ ] Update REPOSITORY_TRACKER.md and archive README after reconciliation.
