@@ -62,3 +62,34 @@ When updating the public GitHub profile, CV or portfolio:
 | Date | Change |
 |---|---|
 | 2026-12-24 | Added Arcade Lab-derived skills from the completed 28/28 child-game source audits and parent audit; separated source evidence from proficiency and runtime QA claims. |
+
+
+## Cross-project skills evidence — AI agents and interactive 3D (24 December 2026)
+
+The following capabilities are supported by the source-backed records for Personal AI Agent, Student Learning Agent and ALI — Beyond the Screen. They are evidence of implementation exposure, not a formal proficiency rating.
+
+| Skill area | Evidence-backed capability | Representative source | Safe profile wording |
+|---|---|---|---|
+| AI agent orchestration | Constructing LangGraph ReAct agents and connecting model/tool cycles | `personal-ai-agent/agent/graph.py`; `student-learning-agent/agent/graph.py` | AI agent orchestration with LangGraph |
+| LLM integration | Configuring Groq chat models through environment-based credentials and model settings | Both agents' `agent/graph.py` | LLM integration (Groq) |
+| Tool integration | Defining callable tools for web search, Wikipedia, calculations, time lookup and Python snippets | Both agents' `agent/tools.py` | Tool-using AI application development |
+| Prompt design | Maintaining role- and audience-specific system prompts | Both agents' `agent/prompts.py` | System prompt design for AI assistants |
+| Python AI applications | Structuring CLI agent applications with modules, configuration and dependency manifests | Personal AI Agent; Student Learning Agent | Python application development for AI workflows |
+| AI web interfaces | Building a Gradio Blocks chat interface with message history, per-thread IDs and clear controls | Student Learning Agent `app.py` | Gradio-based AI interface development |
+| Interactive 3D frontend | Building a client-only 3D scene using Three.js, React Three Fiber and Drei | ALI — Beyond the Screen `DigitalScene.tsx` | Interactive 3D web development |
+| Modern frontend engineering | Using Next.js App Router, React and TypeScript for a semantic single-page profile | ALI — Beyond the Screen `src/app/page.tsx` | React / Next.js / TypeScript development |
+| Progressive enhancement | Lazy client-side scene loading, DOM/CSS fallback, responsive camera and reduced-motion handling | ALI — Beyond the Screen architecture and scene components | Performance-aware interactive UI design |
+| Accessibility-aware interaction | Semantic DOM activation path and reduced-motion preference support for the 3D scene | ALI — Beyond the Screen `SceneLoader.tsx`, `DigitalScene.tsx` | Accessibility-aware interaction implementation |
+
+### Important limits
+
+- Both Python agents contain restricted-builtins code-execution helpers, but no adversarial sandbox/security validation has been performed. Do not advertise secure arbitrary-code execution or sandbox engineering from this evidence.
+- Agent runtime, live Groq calls, Gradio hosting and current dependency/model compatibility remain unverified.
+- The 3D profile's mobile, accessibility, WebGL and production performance claims still require real-device QA; source provisions are not formal conformance results.
+- Student Result Calculator is student-owned external work and is excluded from personal skill evidence until the owner's exact contribution is verified.
+- The older `syed-muhammad-ali-naqvi` 3D portfolio is separate from ALI — Beyond the Screen; do not merge their implementation evidence.
+
+## Change log — 24 December 2026
+
+- Added cross-project skills evidence for LangGraph ReAct agents, Groq integration, tool calling, prompt design, Python agent applications, Gradio UI, Next.js/React/TypeScript, Three.js/R3F, progressive enhancement and accessibility-aware interaction.
+- Kept external student-owned work and unverified sandbox/security claims out of personal skill claims.
