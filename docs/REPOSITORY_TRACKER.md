@@ -755,3 +755,10 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Bubble Blast attribution and full MIT license file were verified in the current Arcade Lab tree.
 - Arcade Lab PUB-04/PUB-05 are resolved by the verified 28-game README and rewritten roadmap. PUB-06 now distinguishes owner-confirmed basic operation from extended device/accessibility/performance QA.
 - **Not claimed complete:** no C#/C++ compile or runtime tests were run; any previously valid Oracle credentials still need rotation/revocation, Git-history review remains pending, Seller passwords remain plain text, and the Inventory Management environment-based login is not production authentication.
+
+
+### Phase 4 — P1 public correctness batch (24 December 2026)
+
+- TACO DE PARIS Website 02: source review confirms Spanish, English and French cart/checkout dictionaries, dynamic labels driven by the active locale and a MutationObserver that re-renders after language changes. Marked source remediation verified; live language-switch, cart persistence and WhatsApp-order QA remain pending.
+- Bi’that Boys School Website: replaced the outdated email with owner-confirmed `info.bithatschool@gmail.com` in README, missing-information checklist, homepage structured data, contact link and footer; updated central record and remediation status.
+- Arcade Lab: confirmed Open Graph/Twitter metadata references the existing social preview image in the repository. External image fetch and WhatsApp cache behavior remain unverified; do not mark the preview issue fully closed.
