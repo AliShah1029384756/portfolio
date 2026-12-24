@@ -16,6 +16,7 @@ This repository is the working source of truth for project audits, repository st
 6. [New Project Intake Workflow](NEW_PROJECT_INTAKE.md) — mandatory process for adding every future project or meaningful update.
 7. [Master Repository Tracker](REPOSITORY_TRACKER.md) — repository-level status and next action.
 8. [Detailed repository records](repositories/) — project-by-project evidence and audit notes.
+9. [Arcade Lab QA Master Register](ARCADE_LAB_QA_MASTER_REGISTER.md) — 28/28 child-game README and source-audit links, user-confirmed basic operation, and existing QA follow-ups.
 
 ## Why this archive exists
 
@@ -38,6 +39,6 @@ A project being documented does not automatically make it a flagship project. Se
 
 ## Status
 
-The catalogue is an inventory and reconciliation worklist. The 46 entries in the original portfolio registry are not assumed to be 46 equally independent or complete projects. Source-level verification and documentation coverage are still in progress.
+The catalogue is an inventory and reconciliation worklist. The 46 entries in the original portfolio registry are not assumed to be 46 equally independent or complete projects. Arcade Lab's child-game documentation is now complete at 28/28; other catalogue reconciliation remains a separate ongoing task.
 
 The repository tracker contains an older 31-repository snapshot. It must be reconciled against the current GitHub account and project catalogue before it is treated as a complete current inventory.
