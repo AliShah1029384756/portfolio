@@ -67,3 +67,18 @@ The portfolio preview simulates rooms, players, moves and chat locally. It does 
 ## Change log
 
 - 2026-12-23 — Initial record created after inspecting the nested README, package manifest and root coursework README.
+
+
+## Direct source audit — 25 December 2026
+
+Inspected `app.js`, browser `script.js`, `lib/validation.js`, `package.json` and both Node test files.
+
+- Server-side architecture is present: Express serves EJS/static assets, Socket.IO manages rooms, and server-side `chess.js` validates player moves and broadcasts FEN state. Role/turn checks prevent spectators and the wrong player from moving.
+- Room names are validated and stored in a null-prototype object; room count and spectator count have caps. Usernames and chat messages are normalized and length-limited. Chat identity is taken from the server socket session, not the client-supplied username.
+- Membership is checked before move/chat/seat-promotion actions. The test suite includes validation cases and a Socket.IO integration scenario for room creation/joining, outsider chat rejection, server-derived chat identity and spectator promotion.
+- Browser client still loads chess.js and Tailwind from CDNs; offline operation is not established. The browser script uses drag-and-drop for piece movement; touch/mobile interaction and accessibility are not established by the inspected source.
+- Server state is held in memory, there is no authentication/account system or private invitation mechanism, and the chat is not end-to-end encrypted. The README appropriately classifies this as coursework, not production service.
+- The integration test opens a local server and exercises a representative room/chat/promotion flow, but source presence alone does not prove it passes. No npm install, build, test command, real browser play, multi-device test, deployment/HTTPS check or dependency/security audit was executed in this documentation pass.
+- Individual contribution remains unverified; do not attribute the entire team deliverable to the user without evidence.
+
+**Assessment:** A more complete networked coursework project than the portfolio's local browser simulation: real Socket.IO server architecture and meaningful server-side validation are present in source. Keep the preview-versus-real-server distinction explicit.
