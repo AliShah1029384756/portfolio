@@ -32,3 +32,13 @@ Qualitatively relevant as an educational knowledge collection; this is not a ver
 - **Formal ranking:** Not assigned under the central ranking framework; previous qualitative impact positioning is not a verified score.
 - **Remaining checks:** Guide freshness, source/link quality, overlapping content, factual review, navigation integrity and contribution governance.
 
+## Additional content inventory and freshness review — 2026-12-25
+
+Reviewed the current repository tree, README, `LAST_VERIFIED.md` and complete guide index.
+
+- The repository currently contains **63 Markdown files total**, including README, contribution/governance documents, indexes, trackers and guides. Of these, **31 files are numbered core guides** under `guides/`; additional FAST-specific and platform-specific guides are separate supporting collections. The README's “58+ Markdown guides and templates” is therefore a broad repository content claim, not a count of 58 numbered core guides. Keep these counts distinct in public descriptions.
+- `LAST_VERIFIED.md` still records the resource/index review as 30 March 2026 with next review dates in April 2026. These dates are now stale and do not establish that external course, platform, scholarship or job links remain active or accurate.
+- The main guide index and README also retain 30 March 2026 review/update badges. A repository file count does not prove factual freshness, link validity, or editorial quality.
+- The guide content includes external resources and time-sensitive career/scholarship/platform references. Those need periodic source-level revalidation before being presented as current recommendations.
+
+**Verification boundary:** Static repository tree and selected index/tracker review only. No external links were crawled, and no individual guide was fully fact-checked in this pass. No content files changed.
