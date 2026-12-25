@@ -1082,3 +1082,12 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - Team FYP AutiSmart backend package has no test/build/lint scripts; frontend declares `npm run build` and `npm run lint`, but neither has been executed in this pass.
 - GitHub Vercel bot comments on both AutiSmart PRs report preview deployments as Ready. This is deployment-provider status only; it does not verify backend startup, database connectivity, API authorization, chat, attachment downloads or caregiver/admin/expert behavior. EduConnect has no corresponding preview evidence in the fetched PR record.
 - **Result:** regression testing is blocked at source/CI level by absent automated tests and absent GitHub Actions runs. No runtime test is claimed. Keep all three PRs in draft and unmerged. Next practical gate is local execution with disposable/synthetic data: install dependencies, run the two frontend build/lint scripts, start each backend with test-only secrets/services, then exercise the listed role/ownership/chat/attachment cases. Do not use real child or student data.
+
+
+## FYP AutiSmart access-policy unit tests — 25 December 2026
+
+- Added `backend/middleware/childAccessPolicy.js` and refactored the existing caregiver router to use the extracted policy after JWT verification.
+- Added Node's built-in test runner command (`npm test`) and four unit tests: caregiver allowed, admin allowed, expert denied with HTTP 403, and missing/unknown roles denied (fail closed).
+- The four tests passed in an isolated Node.js test run using the exact committed middleware/test logic. GitHub read-back confirms the middleware, tests, route import/use and package script are present on `security/batch-02-expert-access`.
+- This is **middleware unit-test evidence only**. It does not test Express route mounting, JWT verification, MongoDB, child-record ownership, assessment routes, or full Expert Dashboard behavior. No integrated backend test suite or deployment test has been run.
+- PR #2 remains draft and unmerged; the temporary expert restriction remains intentionally disruptive until an assignment model is implemented and tested.
