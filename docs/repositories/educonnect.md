@@ -101,3 +101,12 @@ Working branch: `security/batch-01-educonnect`; draft PR: https://github.com/Ali
 - `utils/adminBootstrap.js` validates optional first-admin environment configuration; the in-memory store uses the validated config before hashing the password.
 - `tests/securityPolicy.test.js` covers five cases: public signup cannot request admin/counselor role, optional bootstrap, normalized valid config, incomplete config rejection and minimum password length.
 - All five helper tests passed in an isolated Node.js run; branch files were read back. Full HTTP/JWT/password/login/admin route integration tests remain outstanding. PR #1 remains draft and unmerged.
+
+
+## Auth API integration tests — 25 December 2026
+
+- Added `tests/authApi.integration.test.js` and GitHub Actions CI on the security branch.
+- GitHub Actions: **10/10 tests passed** — five HTTP tests against the actual Express auth router and five existing policy unit tests.
+- Verified signup role injection is ignored, missing fields and duplicate email are rejected, incorrect password is rejected, and issued JWTs verify through `/check-token`.
+- Test setup uses the in-memory feature store. It does not verify MongoDB persistence, email/reset delivery, upload validation, broader authorization, production CORS or deployment.
+- Draft PR #1 remains open and unmerged.
