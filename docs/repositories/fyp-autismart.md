@@ -256,4 +256,18 @@ Reviewed the current FYP server, child routes/controller/service, auth/role midd
 - The FYP server's current MongoDB failure logging reports only whether the URI is set and explicitly avoids printing the URI value. This is safer than the personal experimental repository's current source; do not conflate their findings.
 - The FYP child profile model contains DOB, diagnosis, special needs, notes and image reference. This remains sensitive child data; use synthetic data until authorization, consent, retention/deletion and deployment controls are verified.
 
-No source code was changed. Static review only; no exploit attempt, database test or runtime authorization test was performed. Priority: enforce approved expert assignment checks consistently for child lists, individual reads, stats, activities, reports, assessments and result history; then verify with caregiver/expert/admin test accounts and synthetic child records.
+At the time of this initial review, no source code had been changed. A follow-up mitigation is now recorded below. Static review only; no exploit attempt, database test or runtime authorization test was performed.
+
+
+## Security remediation — Batch 2 (25 December 2026)
+
+Working branch: `security/batch-02-expert-access`  
+Draft PR: https://github.com/AliShah1029384756/Fyp-Autismart/pull/2
+
+- Added a temporary fail-closed middleware at the `/api/caregiver` router level, immediately after JWT verification. Requests from users whose role is `expert` now receive HTTP 403 for that child route group because no expert-to-child assignment model exists in the current Child schema.
+- Existing caregiver and administrator behavior is not intentionally changed by this guard.
+- The Expert Dashboard's child-record features are intentionally unavailable until explicit assignments and object-level checks are implemented and tested.
+- Separately reviewed `backend/routes/assessmentRoutes.js`: personalized quiz retrieval, result submission and result history already check that the requester is the child's caregiver, with admin as the only bypass. General assessment definitions remain authenticated read access.
+- This is a temporary mitigation, not a completed assignment workflow.
+
+**Verification boundary:** branch source was fetched/read back and the guard's placement was confirmed. No automated tests, runtime API tests, build/lint, CI or deployment verification has been performed. Draft PR remains unmerged. Before merge, test caregiver owner access, expert denial, admin behavior and assessment result ownership using synthetic records; review the intentional Expert Dashboard impact with the FYP team.
