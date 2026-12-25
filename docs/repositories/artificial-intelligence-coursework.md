@@ -40,3 +40,12 @@ The README states that this folder currently contains a document-based course su
 ### Source recheck — 25 December 2026
 
 The archive README still describes this as a document-only AI subject submission containing `AI Complete project.docx`; no runnable implementation is listed. The DOCX binary was retrieved, but its contents could not be reliably extracted in this review. Therefore its topic, methods, algorithms, dataset, findings, references, academic term and team members remain unverified. Do not infer an AI model/product or personal implementation from the folder title. Next step is a readable report export or page-by-page inspection, followed by attribution verification.
+
+
+### User clarification — 25 December 2026
+
+The user clarified that this was a DOCX-based Artificial Intelligence coursework submission. The assignment involved writing code to solve AI problems/questions; it was not intended to be a standalone AI application or deployable software product.
+
+**Correct classification:** AI coursework / coded problem-solving submission (document-based deliverable). Do not describe it as an AI app, product, model deployment or independent software project.
+
+The DOCX's actual problem statements, code snippets, algorithms, outputs and citations still need readable document inspection before naming any specific AI topics or claiming particular algorithms. Individual/team contribution also remains unverified.
