@@ -1071,3 +1071,14 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - Test FYP caregiver owner access, expert 403 behavior, admin access and assessment child-result ownership with synthetic records; then review PR #2 with team context.
 - For EduConnect and personal AutiSmart, run build/runtime/regression tests before considering PR merges.
 - Continue purpose-fit triage: simple learning guides and concept demos receive correctness/usability fixes, not unnecessary account/database infrastructure.
+
+
+## Regression verification pass — 25 December 2026
+
+- Re-fetched all three open draft PRs and confirmed each remains unmerged and marked draft; each branch is mergeable against its current main base.
+- Checked GitHub Actions workflow runs for the exact PR head commits: **no pull_request workflow runs were returned** for EduConnect, personal AutiSmart or team FYP AutiSmart.
+- EduConnect root package manifest has no real test suite: `npm test` is an explicit placeholder that exits with an error. No build/lint scripts are declared.
+- Personal AutiSmart backend package has no test/build/lint scripts; frontend declares `npm run build` and `npm run lint`, but neither has been executed in this pass.
+- Team FYP AutiSmart backend package has no test/build/lint scripts; frontend declares `npm run build` and `npm run lint`, but neither has been executed in this pass.
+- GitHub Vercel bot comments on both AutiSmart PRs report preview deployments as Ready. This is deployment-provider status only; it does not verify backend startup, database connectivity, API authorization, chat, attachment downloads or caregiver/admin/expert behavior. EduConnect has no corresponding preview evidence in the fetched PR record.
+- **Result:** regression testing is blocked at source/CI level by absent automated tests and absent GitHub Actions runs. No runtime test is claimed. Keep all three PRs in draft and unmerged. Next practical gate is local execution with disposable/synthetic data: install dependencies, run the two frontend build/lint scripts, start each backend with test-only secrets/services, then exercise the listed role/ownership/chat/attachment cases. Do not use real child or student data.
