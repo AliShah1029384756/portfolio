@@ -313,3 +313,13 @@ The following associations are extracted from existing project records and inspe
 - `Frontend Application Collection` is a grouping of small apps; it has no single common technology stack.
 - `TEST-PR1` has no supported technology evidence.
 - Student-owned, team and friend-owned technologies are documented for context, not automatically included in the owner's personal skill claims.
+
+## E-commerce platform learning — NEXORA (25 December 2026)
+
+| Technology / tool | Project | Role / evidence | Verification boundary |
+|---|---|---|---|
+| Shopify Admin | NEXORA | Store setup, product/variant management, collections and navigation configuration; Admin readbacks confirm 15 active sample products, two eight-product collections and a five-item main menu. | Basic practical exposure; trial store only. |
+| Shopify Online Store / Horizon theme | NEXORA | Hosted storefront and customized theme; saved theme changes and theme identity read back from Shopify. | Theme changes are pending publication; visual captures returned no usable preview for independent inspection. |
+| Shopify theme configuration (JSON) and CSS/Liquid theme sections | NEXORA | Theme configuration/section customization evidenced by pending theme file changes. | No custom Shopify app or advanced theme-development claim; exact coding depth is limited to the recorded theme edits. |
+
+Do not list Shopify as a certified or advanced skill from this exercise. The storefront is fictional, unpublished and has no commercial operations.
