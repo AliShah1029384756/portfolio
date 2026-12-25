@@ -61,3 +61,20 @@ A small, focused mentored project demonstrating beginner Python/Streamlit learni
 ## Change log
 
 - 2026-12-23 — Initial record created from the original repository README and source tree.
+
+## Source-level review update — 25 December 2026
+
+Original repository inspected directly:
+- `app.py`, `requirements.txt`, `README.md`; repository contains only these three tracked files.
+- The application is deterministic Python/Streamlit logic. No AI model, ML inference, external AI API or adaptive question engine is present in the inspected source. The “AI” wording is a project title, not evidence of AI functionality.
+- Five questions and their correct answers are hard-coded in `QUESTIONS`; scoring is a direct equality comparison and each question contributes one point.
+- `performance(score)` maps the five possible score bands to fixed labels and feedback. This is quiz feedback, not a validated IQ scale.
+- The app checks that all five questions are answered before accepting submission and provides explanations in the result review.
+- Retake-state issue: the Retake Test handler removes `started`, `submitted`, `answers` and `name`, but does not clear the Streamlit radio widget state keys `q1` through `q5`. Because those widget keys are reused, prior selections can remain populated on a retake rather than presenting a guaranteed fresh attempt. The name input widget state is also not explicitly reset.
+- No persistence, account system, database, analytics, timer, question randomization or test-validation methodology is implemented in the inspected code.
+- Dependency declaration is `streamlit>=1.32,<2.0`; no lockfile or test framework/script is present.
+- The README and in-app notices correctly warn that five questions cannot measure actual IQ. Preserve this limitation prominently; avoid clinical, psychometric or scientifically validated IQ claims.
+
+## Verification boundary
+
+This was a static source review only. No Streamlit runtime, automated tests, browser/mobile checks or deployment verification were performed. Application source was not changed. The retake issue is a source-level finding and has not been reproduced in a running app.
