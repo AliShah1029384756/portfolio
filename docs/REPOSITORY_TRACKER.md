@@ -1025,6 +1025,7 @@ No application source code was changed and no runtime tests were executed in thi
 The 40/40 README/documentation quality pass is complete. Remediation is now being performed according to each project's original purpose; educational guides and simple concept demonstrations must not be expanded into unnecessary production systems.
 
 ### EduConnect — working branch
+- Draft PR: https://github.com/AliShah1029384756/EduConnect/pull/1.
 - Branch: `security/batch-01-educonnect` (7 commits ahead of `main`).
 - Removed the hard-coded `Admin@123` seeded account; optional first-admin creation now uses `EDUCONNECT_ADMIN_EMAIL` and `EDUCONNECT_ADMIN_PASSWORD` environment variables.
 - Removed the `dev-secret` JWT fallback and made startup fail when a 32+ character `JWT_SECRET` is absent.
