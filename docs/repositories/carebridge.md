@@ -66,3 +66,17 @@ Shows mentoring context around PHP/MySQL, database-backed intake workflows, clin
 ## Change log
 
 - 2026-12-23 — Initial record created from the original repository README and source tree.
+## Source review update — 25 December 2026
+
+Reviewed current PHP handlers, database schema, README and configuration. Static review only; PHP/MySQL runtime, browser behavior and deployment were not tested.
+
+### Additional verified findings
+- `config.php` contains a local MySQL account configuration with username `root` and an empty password. This is a local-development default, not a safe deployment secret-management pattern.
+- The clinician review page `admin.php` performs status and notes updates without any authentication or role/ownership check. Its visible warning correctly says not to expose it publicly; the warning does not enforce access control.
+- No CSRF token validation is present in the inspected POST forms/handlers (`register.php`, `checkup.php`, `admin.php`).
+- `checkup.php` exposes a dropdown populated with every patient record and accepts a selected patient ID; there is no authenticated patient identity or ownership boundary.
+- PHP session startup is present, but no explicit secure/HttpOnly/SameSite cookie policy or session-ID rotation is configured in the inspected `config.php`.
+- Prepared statements are used for the principal patient/checkup insertions, admin update and medicine search; output is generally passed through the shared HTML-escaping helper.
+
+### Assessment
+The project demonstrates a relational patient-intake workflow and prepared SQL statements, but the admin review route, patient data access and absence of CSRF/authentication make it unsuitable for real patient data or public deployment. Preserve the educational-only classification and do not claim clinical privacy/security compliance. No source files were changed and no tests were executed.
