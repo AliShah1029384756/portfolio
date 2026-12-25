@@ -6,6 +6,8 @@ This repository is the working source of truth for project audits, repository st
 
 0A. [GitHub Professionalization & Remediation Register](GITHUB_PROFESSIONALIZATION_AUDIT.md) — all known fixes, removals, duplicate decisions, security risks, cleanup candidates and the 40-repository audit plan.
 
+0B. [Master Inventory Reconciliation](MASTER_INVENTORY_RECONCILIATION.md) — reconciles all 91 detailed Markdown files, the original 46-entry portfolio catalogue, 13 supplemental records, 28 Arcade Lab child games, duplicate pointers, 16 university archive folders and all 40 GitHub repositories.
+
 0. [Project Taxonomy & Documentation Architecture](PROJECT_TAXONOMY.md) — how university work, learning hubs, client/friend websites, games, demos, case studies and all other deliverables are categorized without duplication.
 
 1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
@@ -48,6 +50,6 @@ A project being documented does not automatically make it a flagship project. Se
 
 ## Status
 
-The catalogue is an inventory and reconciliation worklist. The 46 entries in the original portfolio registry are not assumed to be 46 equally independent or complete projects. Arcade Lab's child-game documentation is now complete at 28/28; other catalogue reconciliation remains a separate ongoing task.
+The master inventory reconciliation is complete at the inventory/identity level as of 25 December 2026: 91 detailed Markdown files are classified; all 47 file references used by the original 46-entry catalogue exist; 13 supplemental records are identified; the 28 Arcade Lab child-game audits remain complete; two legacy duplicate pointers are mapped to canonical records; the university archive is reconciled at 16/16 folders; and the current connected-account list matches all 40 tracker repository names. These counts describe different things and must not be added together as a project count.
 
-The repository tracker now includes a verified 40-repository snapshot (39 public, 1 private) dated 24 December 2026. The older 31-row status map is retained as a historical status snapshot, not a complete current inventory.
+This does not mean every project has complete individual-contribution evidence, runtime/device QA, security review, deployment verification, or final portfolio ranking. The next phase is the Profile & Skills Evidence Audit. The older 31-row status map remains a historical status snapshot, not a complete current inventory.
