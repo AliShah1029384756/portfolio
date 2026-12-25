@@ -93,3 +93,16 @@ Additional source-level risks observed:
 3. Compile C++ and test the six implemented routines separately.
 4. Decide whether to implement the eight C++ placeholders or accurately retain the partial-implementation scope.
 5. Confirm team attribution and the user's own contribution from coursework evidence.
+
+### Additional Python source findings — 25 December 2026
+
+Further static inspection of the remaining Python routines found:
+- Staged shortest/longest-path reconstruction assumes a reachable final-stage node. If the selected endpoint has no predecessor, reconstruction can insert `None` and later fail; zero stages or empty node layers are also not guarded.
+- Fractional knapsack computes `value / weight` and later `take / weight` without rejecting zero/negative weights.
+- The primal-to-dual converter assumes a simplified sign pattern for primal variables: every type other than the literal `free` is treated as non-negative. It does not model non-positive primal variables, and malformed dimensions/operators/objective values are not validated.
+- Binary ILP branch-and-bound assumes maximization with binary variables and constraints of the form `a·x <= b`; it does not support arbitrary constraint senses or minimization. Input row lengths are not checked.
+- 0/1 knapsack assumes non-negative integer capacity and weights; negative weights can produce invalid indexing, and input dimensions are not validated.
+- TSP treats values at or above 9999 as unavailable for outbound edges, but does not check the final return edge before adding it. Thus a missing return edge can be counted as a large finite tour cost rather than making the tour infeasible.
+- The transportation routines assume the entered supply, demand and cost matrix dimensions match the declared source/destination counts. They do not comprehensively reject negative quantities or malformed matrices.
+
+These are code-inspection findings, not observed runtime failures. They should be verified with executable regression tests before being represented as confirmed bug reports.
