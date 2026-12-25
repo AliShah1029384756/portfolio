@@ -46,3 +46,14 @@ Keep the repository clean and documented. Do not spend significant engineering t
 ## Status
 
 **DOCUMENTED / FROZEN / LOW PRIORITY**
+
+## Additional static source review — 2026-12-25
+
+Reviewed the complete current `index.html` and README.
+
+- The page uses semantic `header`, `main`, `section` and `footer` elements, responsive Bootstrap grid classes, and custom CSS. The README's mention of JavaScript is broader than the inspected implementation: the current page contains no application JavaScript or script block.
+- The page imports Bootstrap `5.3.0-alpha1` and Font Awesome `6.1.1` from public CDNs. These are external runtime dependencies; the page does not bundle local copies, so availability and integrity depend on those providers. Bootstrap alpha is a pre-release dependency and should not be represented as a current stable release.
+- The metadata and README position the page as a fundamentals exercise, which matches the actual limited scope. It is not a full interactive application.
+- The source link and live-page link are hard-coded in the HTML. A change in repository or Pages URL requires manual maintenance.
+
+**Verification boundary:** Static source inspection only; no browser, responsive breakpoint, external CDN, keyboard/accessibility or deployment checks were run. No source files changed.
