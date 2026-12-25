@@ -95,3 +95,12 @@ No numerical score or final ranking is assigned in this pass. Technical complexi
 **Documentation status:** README expanded and verified.  
 **Audit status:** Static source review complete; runtime and mobile QA pending.  
 **Classification:** Supporting project.
+## Focused source re-audit — 25 December 2026
+
+Re-read the current `app.js` and confirmed a concrete autosave race:
+- The 600 ms timer calls `autoSave()`, which looks up the *current* `activeId` and reads the shared editor fields when it fires. If the user switches to another note, deletes a note, or creates a new note before the timer fires, unsaved text from the previous note can be written into the newly active note.
+- `openNote()`, `createNote()` and `deleteNote()` do not clear or flush a pending `saveTimer`.
+- The note title and body are interpolated into list `innerHTML`, creating a stored HTML/script injection risk when a note contains markup.
+- localStorage JSON parsing at startup has no corruption recovery; malformed stored data can stop initialization.
+
+Recommended fix: cancel/flush pending edits against the note ID captured when scheduling the save, and render note content through `textContent`. No source files were changed. Static review only; no browser race-condition or security test was run.
