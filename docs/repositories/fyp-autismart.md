@@ -289,3 +289,11 @@ Draft PR: https://github.com/AliShah1029384756/Fyp-Autismart/pull/2
 - The HTTP harness supplies a simulated authenticated role, then executes the real child access policy: expert denied with 403; caregiver/admin pass through; missing/unknown role denied.
 - This does not exercise production JWT verification, MongoDB, child ownership controllers, assessment endpoints or frontend dashboard behavior.
 - Temporary expert denial remains pending team review and a future explicit expert–child assignment model. Draft PR #2 remains open and unmerged.
+
+
+## Assessment ownership policy coverage — 25 December 2026
+
+- Added `backend/middleware/assessmentAccessPolicy.js` and wired personalized quiz retrieval, assessment result submission and result-history routes to the same caregiver/admin ownership rule.
+- Added five tests covering owner caregiver, unrelated caregiver, admin, expert without assignment and missing ownership/identity.
+- GitHub Actions passed **13/13 tests** across assessment ownership policy, child route policy and HTTP middleware harness.
+- The tests do not execute production JWT verification or MongoDB-backed controllers. The temporary expert block remains until assignment-based authorization is designed and reviewed.
