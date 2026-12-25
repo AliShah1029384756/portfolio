@@ -61,6 +61,61 @@ Use this as a positioning draft, not as a claim that every project is production
 
 No other formal certification is recorded in this profile baseline.
 
+## 4A. Academic coursework — FAST-NUCES BSCS
+
+**Programme:** BS Computer Science, Chiniot-Faisalabad Campus  
+**Study period:** Fall 2022–Spring 2026  
+**Transcript handling:** Course titles are retained for an accurate education profile. Grades, grade points, GPA/CGPA, percentages and grade explanations are intentionally excluded.
+
+### Programming and software development
+- Introduction to Information and Communication Technology
+- Programming Fundamentals (and Lab)
+- Object Oriented Programming (and Lab)
+- Data Structures (and Lab)
+- Web Programming
+- Software Engineering
+- Software Design and Analysis
+- Software Testing
+- Databases (and Lab)
+
+### Computer systems, networks and infrastructure
+- Digital Logic Design (and Lab)
+- Computer Organization and Assembly Language (and Lab)
+- Operating Systems (and Lab)
+- Networks (and Lab)
+- Information Security
+- Parallel and Distributed Computing
+- Cloud Computing
+
+### Artificial intelligence and advanced computing
+- Artificial Intelligence (and Lab)
+- Deep Learning for Perception
+- Generative AI
+- Numerical Computing
+- Operations Research
+- Theory of Automata
+- Compiler Construction
+
+### Mathematics and natural sciences
+- Applied / Differential Calculus
+- Linear Algebra
+- Probability and Statistics
+- Applied Physics
+- Linear Circuit Analysis (and Lab)
+
+### Communication, professional and general education
+- English Language
+- Communication and Presentation Skills (and Lab)
+- Technical and Business Writing
+- Professional Practices in IT
+- Accounting and Finance
+- Entrepreneurship
+- Psychology
+- Islamic Studies / Ethics
+- Pakistan Studies
+
+**Use in public materials:** This is a course-completion/academic exposure list, not a proficiency claim. Mention relevant courses selectively for a role; do not imply advanced practical expertise from course titles alone.
+
 ## 5. Skills and technology evidence
 
 Use the companion [Evidence-Based Skills Index](SKILLS_EVIDENCE_INDEX.md) and [Technology Stack Index](TECHNOLOGY_STACK_INDEX.md) as detailed evidence sources. The categories below are not proficiency rankings.
