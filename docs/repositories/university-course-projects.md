@@ -93,3 +93,12 @@ Re-fetched `university-course-projects/README.md` and the recursive default-bran
 2. Resolve the user's individual/team role for group-labelled coursework from available source/report evidence; do not guess.
 3. Keep runtime/build/database validation separate from archive mapping and record coverage.
 4. Review whether the separate Chess Game and Computer Networks multiplayer chess folders are distinct deliverables or historical copies before portfolio ranking.
+
+## Chess-folder identity clarification — 25 December 2026
+
+A follow-up comparison of the canonical Chess Game record and the current archive README/tree resolves the earlier open question:
+
+- `university-course-projects/Chess Game/` is the archive copy of the standalone `chess-game` repository. The existing canonical record reports matching Git blob SHAs for README, server.js, package.json, package-lock.json and public directory. Count these as one project in two storage locations, not two projects.
+- `university-course-projects/Computer Networks/CN_proj/` is a separate implementation with its own `app.js`, package manifest, EJS views, validation helper and tests. Its documented scope expands to named rooms, player/spectator seats, room chat and server-authoritative board updates.
+- Both are chess/networking coursework, but the source structure and feature scope support keeping separate technical records. This does not establish the user's individual contribution or prove both were separate graded submissions; attribution/coursework context still requires evidence.
+- Portfolio counting rule: one canonical Chess Game project plus one separate CN multiplayer chess implementation; archive duplicates are not additional projects.
