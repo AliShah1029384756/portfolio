@@ -82,7 +82,7 @@ Source inspection completed for app bootstrap, manifest, controllers, routes, mi
 
 ## Security remediation — 25 December 2026
 
-Working branch: `security/batch-01-educonnect`.
+Working branch: `security/batch-01-educonnect`; draft PR: https://github.com/AliShah1029384756/EduConnect/pull/1.
 
 - Removed the seeded `admin@educonnect.com / Admin@123` credentials. An initial administrator is created only when both `EDUCONNECT_ADMIN_EMAIL` and `EDUCONNECT_ADMIN_PASSWORD` are explicitly configured; the password must be at least 12 characters.
 - Removed the JWT `dev-secret` fallback from signing and verification. Server startup now requires a configured `JWT_SECRET` of at least 32 characters.
