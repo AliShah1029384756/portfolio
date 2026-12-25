@@ -949,3 +949,28 @@ No item is marked complete until its fix is committed and the relevant verificat
 ## Repository identity reconciliation — 25 December 2026
 
 The older `syed-muhammad-ali-naqvi` immersive 3D portfolio is now matched to its exact GitHub repository and documented in `docs/repositories/portfolio-3d.md`. It remains distinct from `ali-3d-profile` (ALI — Beyond the Screen) and from the conventional portfolio/profile site. No code or deployment settings were changed; the older experience remains on hold pending a deliberate product decision.
+
+
+## Documentation Quality Pass — 25 December 2026
+
+> This is a separate README/documentation quality pass, not a claim that runtime, mobile, security, accessibility or deployment QA is complete. The 40-repository inventory is the denominator; **30 repositories have been reviewed so far** (25 in the current five-batch pass, plus the previously completed Web Dev Learning Track and EduCore reviews, and the three repositories in the latest batch). Avoid repeating completed checks unless new source changes justify a re-review.
+
+### Latest completed batch — source-backed documentation corrections
+
+| Repository | Outcome | Commit |
+|---|---|---|
+| `high-impact-student-projects` | README and index distinguish 63 Markdown files from 31 numbered core guides; stale link-verification dates marked overdue rather than presented as current | `28c26bd`, `27b41a7`, `d3f52d6` |
+| `bank-testing` | README clarifies that 92 tests/0 failures are README-reported and coverage figures come from the checked-in JaCoCo report, not a fresh test run; tracked `target/` report caveat retained | `a40c87f` |
+| `bus-schedule-optimizer` | README documents greedy Hungarian matching, iteration-cap, dummy-cost and weak unbounded-test limitations | `a4261f2` |
+
+Canonical repository records synchronized for all three projects. No application source was changed and no runtime tests were executed in this batch.
+
+### Previously completed reviews not to repeat
+
+- `web-dev-learning-track` — commit `cc1ea4d`; 12-week curriculum scope and security checklist boundary documented.
+- `educore-open-learning-hub` — commit `188a214`; CI/link-check limitations and local-only progress behavior documented.
+- `high-impact-student-projects-hub` — commits `235d1bf` and `ae27dc5`; 58+ claim vs individually mapped entries/placeholders clarified.
+
+### Next action
+
+Continue with repositories not yet inspected in the 40-repository inventory. Check this tracker and each canonical record first; do not re-open frozen repositories without a new source-backed reason.
