@@ -81,3 +81,6 @@ The portfolio demo uses fictional data and local in-memory state. It does not ex
 
 
 - 2026-12-25 — Owner-confirmed dummy records replaced with clearly synthetic fixtures; README boundaries and archive status updated. Plain-text password storage and Git-history review remain separate limitations.
+
+
+- 2026-12-25 — Source-level fixture compatibility check: both deserializers expect 11 pipe-delimited fields; the new synthetic rows preserve that shape. Runtime validation remains outstanding.
