@@ -75,3 +75,7 @@ The browser preview uses fictional data and local browser storage. It does not e
 - Seller passwords are still stored/compared as plain text in this coursework implementation. This is not production authentication.
 - README now documents local-only configuration and warns that previously committed credentials must be rotated/revoked if they were ever valid.
 - **Pending:** confirm credential rotation/revocation where applicable, inspect Git history, compile/run against a disposable Oracle database and verify all forms. No build/runtime test is claimed.
+
+### Archive README cross-check — 25 December 2026
+
+The current archive README documents a C# WinForms desktop e-commerce management coursework app using .NET Framework 4.7.2, Entity Framework 6 and Oracle Managed Data Access. Described workflows include Admin/Seller login, category and seller CRUD, product CRUD/filtering, cart, bill creation/history and print preview. The archive also documents a reconstructed Product_Form code-behind; that repair is explicitly not recovered original author code and has not been verified against a live Oracle schema. Individual contribution and group attribution remain unconfirmed.
