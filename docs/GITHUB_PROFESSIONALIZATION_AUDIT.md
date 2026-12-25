@@ -242,3 +242,11 @@ This first register combines source-backed repository inspection, existing proje
 - Rechecked the current `syed-muhammad-ali-naqvi` default-branch README: it contains no FYP grade values or grade references. `SEC-06` is resolved in the current tree; historical commits may still retain prior material and were not rewritten.
 - `TEST-PR1` contains only a placeholder README in its current default-branch tree. Keep the disposition decision pending history review and owner approval; no deletion or archival has been performed.
 - The Personal AI Agent and Student Learning Agent now have source-backed central records. Runtime, dependency, tool behavior and code-execution security validation remain separate follow-up work.
+
+
+## P0/P1 documentation reconciliation — 25 December 2026
+
+- Rechecked the older `syed-muhammad-ali-naqvi` portfolio README in the current default branch: no private grade values or grade references remain. Historical commits were not rewritten.
+- Rechecked the current coursework sources for SEC-01 to SEC-03: Oracle connection strings are placeholders in checked-in config and are read from local environment variables; Admin credentials are environment-configured; Seller login compares username and password; Inventory Management reads local admin environment variables and has no fixed default login.
+- Corrected stale public documentation discovered during this pass: Retail Management README and central E-Commerce/Retail/Inventory project records now describe the current code rather than the earlier insecure implementation. Retail Seller passwords remain plain text and all three coursework apps still require build/runtime validation; previously valid Oracle credentials still require rotation/revocation and history review.
+- Removed private academic result values from the public `REPOSITORY_TRACKER.md`; the tracker now records only that private academic results are intentionally excluded.
