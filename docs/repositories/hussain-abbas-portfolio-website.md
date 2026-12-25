@@ -91,3 +91,10 @@ Potential evidence for friend/client website delivery, personal-brand informatio
 ## 10. Change log
 
 - 2026-12-23 — Initial record created after inspecting repository README, root HTML/CSS/JS references, React source tree, package manifest and Vite configuration.
+
+## Reconciliation update — 25 December 2026
+
+- Re-fetched the external friend-owned repository README. It identifies the site as Hussain Abbas's portfolio and describes both a root static HTML/CSS/JavaScript site and a React/Vite source stack in the wider repository.
+- The README attributes the portfolio subject's education, work and contact content to Hussain Abbas and separately labels a list of student projects as projects he guided/mentored. These are the recipient's own profile statements; they are not evidence that the current user authored those student projects.
+- The root-versus-React source of truth, Pages build/deployment path, recipient approval, handover and maintenance owner remain unresolved.
+- Preserve friend ownership and do not import the friend's personal details or student-project list into the current user's skills evidence.
