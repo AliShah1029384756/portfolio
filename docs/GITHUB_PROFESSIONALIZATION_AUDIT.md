@@ -283,3 +283,11 @@ This first register combines source-backed repository inspection, existing proje
 - Read-only inspection of the two tracked text records confirms that they contain person-like names, contact/location fields, a health-related field and password-like values. Exact values are intentionally not reproduced.
 - Synthetic-vs-real status is unknown. Do not publish, quote, copy or use these records as portfolio evidence. Owner confirmation is required before modifying or removing them; if real or uncertain, replace current-tree records with clearly synthetic fixtures and assess history cleanup. Treat any exposed password-like values as compromised and rotate them if they were ever used.
 - Status remains **P0 — owner confirmation required**; no record values or source files were changed.
+
+
+### Owner-repository credential-pattern search — 25 December 2026
+
+- Queried public code search across the owner's indexed repositories for common high-risk patterns: MongoDB SRV URI, GitHub personal access token prefix, Stripe live secret prefix, Google API-key prefix, private-key header and a common default admin-password pair. No matches were returned for the tested MongoDB/GitHub/Stripe/private-key/default-password patterns.
+- The Google-key-prefix search returned three Spanish lesson files, but read-back showed ordinary lesson text only; the match was a substring false positive, not a key.
+- The `api_key` search results were environment-variable references, empty OpenWeatherMap placeholder, and explicit example placeholders; no literal active key was observed in those returned snippets.
+- This is a targeted search of indexed current public code, **not** a full repository/history scan, GitHub Secret Scanning report, branch/deployment-secret audit or credential rotation confirmation. Do not mark the overall secret review complete.
