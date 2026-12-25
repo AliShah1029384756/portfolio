@@ -267,3 +267,6 @@ This first register combines source-backed repository inspection, existing proje
 
 
 | PUB-13 | `portfolio/01_Profile_and_Hubs/AliShah1029384756/README.md` | Archived profile README still presented old student status, unsupported proficiency badges and unverified student/project metrics as current. | Replaced the README with an archive notice and links to the current canonical profile/CV and master professional profile. Other archived site files were not modified. | README corrected — remaining archived pages require separate review |
+
+
+| SEC-10 | `university-course-projects/Inventory Management System` | Current tracked `customer.txt` and `shopkeeper.txt` sample records contain names, contact details, location and a health-related field. Whether these are synthetic examples or real individuals is not established. | **Do not reproduce the values.** Obtain owner confirmation. If real or uncertain, remove/replace the records with clearly synthetic fixtures and assess Git-history cleanup; if synthetic, label them explicitly as fabricated demo data and remove any realistic contact details. Preserve the application schema and verify parsing after changes. | Potential personal data — owner confirmation required / P0 |
