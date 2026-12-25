@@ -225,3 +225,25 @@ Do not force every label into a personal project. Do not ask the owner to recove
 - Docker retains its existing **basic** scope qualifier.
 - No specific VM configuration, EC2 deployment, monitoring dashboard, Ceph cluster or Sensu setup is invented. Those details can be added later if already documented in a project record.
 - These classifications recognize tool use; they do not claim production infrastructure ownership or advanced administration.
+
+
+## Step 2 progress — Batch 4: Networking & Hardware (25 December 2026)
+
+**Classification principle:** Owner-confirmed use/exposure is accepted. Existing project records are used to preserve context and attribution; where the record shows student-built hardware, that mentorship boundary remains explicit and does not erase the owner's practical exposure.
+
+| Tools-page label | Technology category / use | Evidence / context | Public-profile treatment |
+|---|---|---|---|
+| Wireshark | Network protocol analysis / packet inspection | Owner-confirmed use; exact lab, capture and protocol-analysis tasks are not separately mapped. | Record network-analysis tool use; do not imply professional network-security operations. |
+| Cisco Packet Tracer | Network simulation and learning | Owner-confirmed use; exact topology and lab exercises are not separately mapped. | Record network simulation exposure; do not imply production Cisco network administration. |
+| Cisco tools | Networking vendor tools / learning environment | Owner-confirmed use; the exact Cisco product/tool name is not specified in this label. | Retain as general Cisco networking-tool exposure; avoid naming specific products not identified. |
+| Proteus | Electronics circuit design and simulation | Owner-confirmed use; exact circuit/simulation exercises are not separately mapped. | Record circuit-simulation tool use; do not imply professional PCB/electronics design. |
+| ADXL345 | MEMS accelerometer sensor / embedded hardware | Owner-confirmed exposure; existing records place ADXL345 in a student-guided hand-gesture controller build. Preserve mentorship attribution rather than claiming sole project authorship. | Record hardware/sensor exposure in student-guided STEM context; not a personally authored product claim. |
+| nRF24L01 | 2.4 GHz wireless transceiver module / embedded hardware | Owner-confirmed exposure; existing records place nRF24L01 in a student-guided hand-gesture controller build. Preserve mentorship attribution. | Record wireless hardware exposure in student-guided STEM context; not a personally authored product claim. |
+| Arduino | Microcontroller prototyping platform | Owner-confirmed exposure; existing records place Arduino UNO in student-guided STEM projects. Preserve the documented guidance/mentorship role. | Record Arduino/electronics project guidance and exposure; do not claim sole authorship of student-built hardware. |
+
+### Batch 4 outcome
+
+- **7/7 labels recorded as owner-confirmed use/exposure.**
+- Wireshark, Cisco Packet Tracer and Cisco tools are categorized under networking; Proteus under circuit simulation; ADXL345, nRF24L01 and Arduino under embedded/electronics hardware.
+- The existing hand-gesture controller evidence remains **student-guided/mentorship context**. The user's exposure and guidance are recognized without changing student authorship into personal ownership.
+- No specific network topology, packet-capture result, circuit design or hardware performance result is invented.
