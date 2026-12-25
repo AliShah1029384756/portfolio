@@ -303,3 +303,10 @@ This first register combines source-backed repository inspection, existing proje
 - **Current-tree status:** sanitized. **History status:** not scrubbed; older commits may retain the former dummy rows. Do not rewrite history without explicit approval. This does not resolve the separate coursework limitation that account passwords are stored in plain text by the application.
 
 - Follow-up source check — inspected the C++ storage serializers/deserializers for customer and shopkeeper records. The replacement fixtures retain the expected 11-field pipe-delimited schema. No compile or runtime test was performed.
+
+
+### University coursework repository follow-up secret-pattern search — 25 December 2026
+
+- Additional indexed current-branch searches across `university-course-projects` for `mongodb://`, `apiKey`, `secret`, `admin/admin` and `YOUR_ORACLE_PASSWORD` found only the local MongoDB URI and obvious credential placeholders in `.env.example` / Oracle config templates, plus documentation describing secret setup.
+- No `apiKey` or `admin/admin` matches were returned. The `mongodb://` match is the local loopback example in `.env.example`; Oracle config matches use explicit `YOUR_ORACLE_*` placeholders.
+- This remains limited to GitHub indexed code search on the default branch and the tested patterns. It is not a full file-by-file, branch or history scan, and it does not establish that old credentials were rotated.
