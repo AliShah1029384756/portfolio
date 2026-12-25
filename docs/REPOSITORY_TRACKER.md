@@ -852,3 +852,10 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Personal AutiSmart: removed logging of the first six and last four characters of the Groq API key from `backend/services/gemini.service.js`; environment-based secret loading remains. Read-back verified. Team FYP copy was inspected but not changed.
 - Inventory Management System: read-only review found person-like contact/location/health fields and password-like values in two tracked data files. Synthetic-vs-real status is unknown; files remain untouched pending owner confirmation. Treat any active/reused password-like values as compromised and rotate them.
 - SEC-05 remains partially mitigated, not closed. SEC-10 remains P0 and blocks a privacy-clean claim for the coursework repository.
+
+
+### Targeted public credential-pattern search — 25 December 2026
+
+- Searched indexed public code across owner repositories for common MongoDB/GitHub/Stripe/private-key/default-admin credential patterns; no matches were returned for those exact tested patterns.
+- Reviewed false-positive Google-key-prefix hits in three Spanish lessons; all were ordinary lesson text. Reviewed `api_key` hits: environment variables, empty API-key slot and documented placeholders, not active literal credentials in the returned snippets.
+- Scope is limited to indexed current public code and tested patterns. No full history, all branches, GitHub Secret Scanning alerts, deployment variables or third-party services were audited. Overall credential review remains open.
