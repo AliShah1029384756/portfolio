@@ -111,3 +111,14 @@ Potential evidence for mobile-first front-end product design, multilingual UX, m
 - Existing source audit records the separate HTML/CSS/vanilla-JavaScript files, cart module, multilingual ES/EN/FR cart labels, local cart persistence and WhatsApp handoff.
 - A previous professionalization audit records the source-level mobile-menu and cart-translation fixes as present. This does not close live-device QA, language-switching, persistent-cart or WhatsApp-message verification.
 - No client selection/acceptance or production ordering test is claimed.
+
+
+## Shared CI scope and cart-safety review — 2026-12-25
+
+- The parent repository's current .github/workflows/validate.yml reads only root app.js, index.html and styles.css. It does not run node --check on website-02/app.js or website-02/cart.js, nor does it validate Website 02's HTML, translations, cart rules or metadata. A green parent workflow is not evidence that Website 02 passed CI.
+- The Website 02 cart code escapes dynamic item names and IDs before rendering cart rows through innerHTML. Stored cart restoration also applies basic shape/type/range checks and caps the number of restored entries. These are positive source-level controls, not a complete trust boundary or end-to-end test.
+- The implementation persists cart data in browser localStorage and hands orders to WhatsApp; it does not create a server-side order record or verify restaurant acceptance. The customer must still confirm availability and delivery fee directly with the restaurant.
+
+**Recommended next technical gate:** Add separate syntax and required-feature checks for both Website 02 JavaScript files, while preserving the root Website 01 checks. Then run mobile browser tests for language switching, cart restore, delivery validation and WhatsApp message content.
+
+**Verification boundary:** Static workflow/source inspection only; no CI run, browser test, WhatsApp order or stakeholder acceptance was performed. Website 01 was not changed.
