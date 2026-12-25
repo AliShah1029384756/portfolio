@@ -104,3 +104,10 @@ Potential evidence for mobile-first front-end product design, multilingual UX, m
 | IDE/editor, design tools, browser test automation | Unknown — verify | No specific authoring or automated browser-testing tool is established | — |
 
 **Tooling boundary:** The three-language UI and cart dictionary do not establish complete translation coverage or successful runtime behavior. Do not claim a framework, database, payment integration or specific IDE without evidence.
+
+## Reconciliation update — 25 December 2026
+
+- Re-fetched the parent repository README and confirmed that Website 02 remains a separate experience in `website-02/`, while the repository root remains Website 01.
+- Existing source audit records the separate HTML/CSS/vanilla-JavaScript files, cart module, multilingual ES/EN/FR cart labels, local cart persistence and WhatsApp handoff.
+- A previous professionalization audit records the source-level mobile-menu and cart-translation fixes as present. This does not close live-device QA, language-switching, persistent-cart or WhatsApp-message verification.
+- No client selection/acceptance or production ordering test is claimed.
