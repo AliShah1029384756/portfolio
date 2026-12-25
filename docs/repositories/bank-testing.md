@@ -29,3 +29,13 @@ No unnecessary code changes were made. The repository was intentionally frozen b
 ## Status
 
 **FROZEN / AUDITED**
+
+## Repository hygiene verification update — 25 December 2026
+
+A fresh recursive Git tree and direct source/report inspection identified one correction to the earlier repository-quality note:
+- `.gitignore` contains `target/`, but generated JaCoCo report artifacts under `target/site/jacoco/` are nevertheless present in the tracked repository tree. Ignore rules do not untrack files that were already committed.
+- The checked-in JaCoCo HTML/CSV report records **91% overall line coverage and 84% overall branch coverage**; the `com.bank` package reports 96% line and 87% branch coverage. These are values in the committed report, not a fresh test run in this review.
+- README reports 92 test cases and 0 failures; the checked-in report confirms coverage figures but does not independently prove the current test suite passes on a clean environment.
+- This is a repository-hygiene/documentation correction, not a reason to reopen the frozen implementation or alter application code.
+
+**Recommended optional cleanup:** remove generated `target/` artifacts from Git tracking while retaining `.gitignore`, and regenerate reports locally/through CI when needed. No files were changed in the source repository and no tests were executed for this update.
