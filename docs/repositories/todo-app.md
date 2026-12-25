@@ -59,3 +59,14 @@ Existing README ideas include due dates, priority levels and drag-and-drop order
 ## Status
 
 **DOCUMENTED / FROZEN / SUPPORTING PROJECT**
+
+## Additional static review — 2026-12-25
+
+Current `app.js` confirms the core CRUD workflow uses DOM node creation and `textContent` for task text, avoiding direct HTML interpolation of user-entered task names. Additional reliability gaps:
+
+- Initial `JSON.parse(localStorage.getItem('tasks'))` is not protected by a try/catch. Corrupt or manually edited storage can stop the app before initial render.
+- Parsed storage is not schema-validated. The app assumes an array of task objects with usable `id`, `text` and `completed` fields; malformed entries can break filtering/rendering.
+- IDs use `Date.now()`; two tasks created within the same millisecond can share an ID, making find/toggle behavior ambiguous.
+- `localStorage.setItem` is not guarded against quota/security exceptions, so persistence failure can interrupt an action before render completes.
+
+**Verification boundary:** Current source files reviewed; no browser, storage-corruption, duplicate-ID or mobile runtime tests were executed. No application source was changed.
