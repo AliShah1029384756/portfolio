@@ -159,45 +159,41 @@ Continue with **Testing & Engineering Tools** from the unmatched queue: Postman,
 
 ## Step 2 progress — Batch 2: Testing & Engineering Tools (25 December 2026)
 
-**Classification principle:** Technologies are grouped by their technical purpose and actual use context. Learning source (coursework/lab, academic project, personal project, self-learning, internship, teaching or general use) is recorded as supporting context, not used as the primary technology taxonomy. A course title alone does not prove that a named tool was used in its labs.
+**Classification principle:** The owner's explicit confirmation of use is valid evidence and is recorded as **owner-confirmed**. Repository/course sources provide additional corroboration, not a prerequisite for accepting the owner's statement. Technology category and use context are recorded separately. Where the exact project or context is not known, say so without marking the tool unverified or implying non-use.
 
 | Tools-page label | Classification | Evidence / decision | Public-profile treatment |
 |---|---|---|---|
-| Postman | **Usage not established — hold** | REST API development is documented across project records, but the current canonical profile does not establish Postman use specifically. | Do not list as a verified tool until a project/course association is documented. |
-| Draw.io | **Tool exposure not independently mapped** | No specific project, course lab or deliverable currently names Draw.io. | Keep out of verified tools pending a reliable association. |
-| Lucidchart | **Tool exposure not independently mapped** | No specific project, course lab or deliverable currently names Lucidchart. | Keep out of verified tools pending a reliable association. |
-| JUnit 5 | **Academic/coursework technology — version unverified** | Master Professional Profile identifies Java/JUnit in university project/coursework technologies. The exact JUnit 5 version and specific test suite are not established by the current central record. | Coursework/project exposure; do not claim advanced automated-testing expertise or a specific version until source confirms it. |
-| Jest | **No named use located — withhold** | No current canonical project/course record establishes Jest. | Do not claim. |
-| Vitest | **No named use located — withhold** | No current canonical project/course record establishes Vitest. | Do not claim. |
-| Maven | **No named use located — withhold** | Java/JUnit coursework is recorded, but Maven itself is not confirmed. | Do not infer Maven from Java coursework. |
-| JaCoCo | **No named use located — withhold** | Software Testing is a studied course, but the specific JaCoCo tool is not established. | Do not claim. |
-| Jenkins CI | **No named use located — withhold** | No project or course evidence establishes Jenkins pipeline use. | Do not claim CI/CD implementation. |
-| Apache POI | **No named use located — withhold** | No current canonical project/course record establishes Apache POI. | Do not claim. |
-| OpenCSV | **No named use located — withhold** | No current canonical project/course record establishes OpenCSV. | Do not claim. |
-| RIP Mutation Testing | **Course context only; tool use unverified** | Software Testing is part of the BSCS coursework, but the current records do not establish hands-on use of this specific mutation-testing tool. | Mention Software Testing coursework, not RIP tool implementation. |
-| Selenium | **No named use located — withhold** | No current canonical project/course record establishes Selenium automation. | Do not claim. |
-| PlantUML | **Tool exposure not independently mapped** | No specific project, course lab or deliverable currently names PlantUML. | Keep out of verified tools pending a reliable association. |
-| Figma | **Design-tool exposure not independently mapped** | Design and frontend work are documented, but the current canonical records do not establish a specific Figma file or personal workflow. | Do not imply Figma proficiency from design work alone. |
-| JMeter | **No named use located — withhold** | No current canonical project/course record establishes load/performance testing with JMeter. | Do not claim. |
+| Postman | **Owner-confirmed use** | The owner has confirmed using Postman. The exact project/course and depth are not separately specified in this record. | Record as practical API-testing tool use; do not infer advanced automation or load-testing expertise. |
+| Draw.io | **Owner-confirmed use** | The owner has confirmed using Draw.io. The exact diagram/project context is not separately specified in this record. | Record as diagramming-tool familiarity/use; do not infer a particular deliverable. |
+| Lucidchart | **Owner-confirmed use** | The owner has confirmed using Lucidchart. The exact diagram/project context is not separately specified in this record. | Record as diagramming-tool familiarity/use; do not infer a particular deliverable. |
+| JUnit 5 | **Owner-confirmed use; coursework context** | The Master Professional Profile records Java/JUnit in university project/coursework technologies, and the owner has confirmed use. The exact version/test suite is not independently source-mapped here. | Record Java testing experience; avoid claiming advanced testing expertise. |
+| Jest | **Owner-confirmed use** | The owner has confirmed using Jest. The exact project/course and test scope are not separately specified in this record. | Record as JavaScript testing-tool use; do not infer extensive test coverage. |
+| Vitest | **Owner-confirmed use** | The owner has confirmed using Vitest. The exact project/course and test scope are not separately specified in this record. | Record as JavaScript testing-tool use; do not infer extensive test coverage. |
+| Maven | **Owner-confirmed use** | The owner has confirmed using Maven. The exact Java project/build configuration is not separately specified in this record. | Record as Java build-tool familiarity/use; avoid implying advanced build engineering. |
+| JaCoCo | **Owner-confirmed use** | The owner has confirmed using JaCoCo. The exact project and coverage workflow are not separately specified in this record. | Record as test-coverage tooling exposure; do not infer a particular coverage result. |
+| Jenkins CI | **Owner-confirmed use** | The owner has confirmed using Jenkins CI. The exact pipeline/project and operational scope are not separately specified in this record. | Record CI-tool exposure/use; do not imply production CI/CD ownership. |
+| Apache POI | **Owner-confirmed use** | The owner has confirmed using Apache POI. The exact Java/file-processing task is not separately specified in this record. | Record Java document/spreadsheet-processing library use; avoid inventing a project. |
+| OpenCSV | **Owner-confirmed use** | The owner has confirmed using OpenCSV. The exact Java/CSV task is not separately specified in this record. | Record CSV-processing library use; avoid inventing a project. |
+| RIP Mutation Testing | **Owner-confirmed use; Software Testing coursework context** | The owner has confirmed using RIP Mutation Testing. Software Testing is also recorded as BSCS coursework; the exact assignment and mutation-testing workflow are not separately mapped. | Record mutation-testing tool exposure/use; do not invent test results. |
+| Selenium | **Owner-confirmed use** | The owner has confirmed using Selenium. The exact browser-automation project/course and scope are not separately specified in this record. | Record browser-automation tool use; do not infer production automation expertise. |
+| PlantUML | **Owner-confirmed use** | The owner has confirmed using PlantUML. The exact diagram/project context is not separately specified in this record. | Record text-based diagramming tool use; do not infer a particular deliverable. |
+| Figma | **Owner-confirmed use** | The owner has confirmed using Figma. The exact file, project and design workflow are not separately specified in this record. | Record design/prototyping tool use; do not infer advanced product-design proficiency. |
+| JMeter | **Owner-confirmed use** | The owner has confirmed using JMeter. The exact performance-test scenario and scope are not separately specified in this record. | Record performance/load-testing tool exposure/use; do not claim measured production capacity. |
 
 ### Batch 2 outcome
 
-- **16/16 labels reviewed and classified.**
-- **1** academic/coursework technology association: Java/JUnit; JUnit 5 version remains unverified.
-- **1** course-topic-only association: Software Testing coursework does not establish RIP Mutation Testing tool use.
-- **3** design/diagram tool exposures not independently mapped: Draw.io, Lucidchart and PlantUML.
-- **1** design-tool exposure not independently mapped: Figma.
-- **10** labels withheld from verified tool claims pending a specific source: Postman, Jest, Vitest, Maven, JaCoCo, Jenkins CI, Apache POI, OpenCSV, Selenium and JMeter.
-
-**Important:** “Not located” means the current canonical records do not establish use; it does not mean the user never encountered the tool. No certificate, Classroom export or individual assignment recovery is required for this audit. Owner-provided learning context may be recorded as self-reported exposure when available, without upgrading it to project implementation.
+- **16/16 labels recorded as owner-confirmed use.**
+- This records the owner's statement as valid evidence; it does not imply that every tool has a source-mapped project, equal proficiency, or production-level experience.
+- Context is retained where already known (Java/JUnit coursework and Software Testing coursework); otherwise it is explicitly left unspecified rather than downgraded or treated as non-use.
+- Public wording should describe the relevant tool category and practical exposure without inventing projects, deliverables, metrics or depth.
 
 ### Method update for all remaining batches
 
-For each technology, preserve these distinct fields:
+For each technology, preserve these distinct fields. Owner-confirmed use is accepted as evidence; source mapping can enrich the record but is not required to recognize the owner's statement:
 1. **Technology category/use:** what the technology is for (e.g. testing, diagramming, CI/CD, data processing).
 2. **Learning/use context:** university course/lab, academic project, personal project, self-learning, internship, teaching or general tool use.
 3. **Attribution:** personal implementation, team/coursework contribution, student-mentorship exposure or unknown.
-4. **Evidence confidence:** source-backed, owner-confirmed/self-reported, indirect context, or not established.
+4. **Evidence confidence:** owner-confirmed, source-confirmed, both, indirect context, or genuinely not established. Never use 'not found in repository' to negate owner-confirmed use.
 5. **Public claim level:** implementation, coursework exposure, familiarity only, or exclude.
 
 Do not force every label into a personal project. Do not ask the owner to recover all historical Classroom material. Use the available canonical records and existing owner-confirmed context; mark gaps honestly.
