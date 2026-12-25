@@ -19,10 +19,10 @@
 | # | Repository | Role | Current status | Next action |
 |---:|---|---|---|---|
 | 1 | `Fyp-Autismart` | Collaborative FAST-NUCES final-year flagship | **README + SOURCE AUDIT COMPLETE** | Runtime/build/lint, role/ownership, mobile and deployment QA pending |
-| 2 | `AutiSmart-Self-Test-` | Personal/experimental full-stack AI project | **README EXPANDED / SOURCE REVIEWED** | Verify dataset/metrics, model artifact, security, personal-vs-FYP contributions and runtime |
+| 2 | `AutiSmart-Self-Test-` | Personal/experimental full-stack AI project | **SECURITY REMEDIATION BRANCH OPEN** | Review/merge after regression tests; Flask API auth/upload limits, CORS, DB startup behavior, ML artifact/provenance and child-data lifecycle QA remain |
 | 3 | `ClinicOS` | Therapy operations full-stack project | **README / API DOCS RECONCILED; SOURCE REVIEWED** | Auth integration, frontend workflows, authorization and runtime QA pending |
 | 4 | `SchoolIEP` | Education/IEP workflow full-stack prototype | **README / API / PHASE REPORT + CENTRAL AUDIT RECONCILED; VERIFIED** | Auth issuer, RBAC, frontend integration, data relationships, tests and runtime QA pending |
-| 5 | `EduConnect` | Student-support full-stack prototype | **README EXPANDED / SOURCE REVIEWED** | Persistence, auth, email, security and runtime QA pending |
+| 5 | `EduConnect` | Student-support full-stack prototype | **SECURITY REMEDIATION BRANCH OPEN** | Review/merge after regression checks; persistence, email/reset, upload validation, CORS, authorization coverage and runtime QA remain |
 | 6 | `educore-open-learning-hub` | Public open-learning platform | **DOCUMENTED** | Freeze |
 | 7 | `fast-nuces-resources` | FAST-specific resource hub | **DOCUMENTED** | UI polish later; otherwise freeze |
 | 8 | `high-impact-student-projects` | Learning/impact content repository | **FROZEN** | Freeze |
@@ -1018,3 +1018,32 @@ No application source code was changed and no runtime tests were executed in thi
 - No repository remains in the original 40-repository review queue.
 - This milestone is separate from the 28/28 Arcade Lab child-game audits, 16/16 university archive folder reconciliation, project catalogue completeness and outstanding runtime/device/security/deployment QA.
 - Next phase: use the canonical tracker and project records to prioritize substantive follow-up work (especially security/privacy findings and explicitly recorded QA gates); do not restart the completed README pass without a new source change or a specific reason.
+
+
+## Security Remediation — Fast-track Batch 1 (25 December 2026)
+
+The 40/40 README/documentation quality pass is complete. Remediation is now being performed according to each project's original purpose; educational guides and simple concept demonstrations must not be expanded into unnecessary production systems.
+
+### EduConnect — working branch
+- Branch: `security/batch-01-educonnect` (7 commits ahead of `main`).
+- Removed the hard-coded `Admin@123` seeded account; optional first-admin creation now uses `EDUCONNECT_ADMIN_EMAIL` and `EDUCONNECT_ADMIN_PASSWORD` environment variables.
+- Removed the `dev-secret` JWT fallback and made startup fail when a 32+ character `JWT_SECRET` is absent.
+- Public signup now creates student accounts only; counselor access is assigned by an authenticated administrator. The public role selector was removed.
+- Added/updated `.env.example` and setup/security documentation.
+- **Verification:** branch/file read-back confirms the intended source changes. No runtime/API tests or automated CI runs have been recorded. Do not mark merged or deployed.
+
+### Personal AutiSmart — working branch
+- Branch: `security/batch-01-autismart` (19 commits ahead of `main`).
+- Removed raw MongoDB URI/error-object logging and SMTP credential-fragment debug output; removed the TLS certificate-verification bypass.
+- Replaced the hard-coded `admin@autismart.com / Admin@123` bootstrap with explicit environment-configured admin creation.
+- Added approved caregiver–expert relationship checks to REST chat history, messaging, read receipts and Socket.IO messaging/typing.
+- Removed public static serving of chat attachments; added authenticated participant-only attachment retrieval and updated the frontend to fetch protected files through the authenticated API. Legacy attachment URL records are mapped by filename for compatibility.
+- Added JWT-secret startup validation, backend `.env.example`, and README remediation/setup notes.
+- **Verification:** source changes and branch read-back completed. No runtime, browser, build or regression tests have been run. Vercel check was pending at last check; no deployment success is claimed.
+- The final team repository `Fyp-Autismart` was not changed. Keep personal and team project identities separate.
+- If the old AutiSmart default admin account was ever created in a live database, rotate/remove that existing database account separately; source changes do not modify existing database records. Git history has not been rewritten.
+
+### Remaining Batch 1 queue
+- Continue with other confirmed high-impact risks only after checking the current default branch and existing fixes; preserve simple educational projects at their intended scope.
+- For both branches above, complete regression/build checks, review changes, merge only after verification, then update deployment status.
+- Keep Flask inference endpoint protection, full child-data authorization/retention, upload content-signature validation, and deployment CORS/database-failure behavior as open AutiSmart work.
