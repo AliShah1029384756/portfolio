@@ -381,3 +381,23 @@ This first register combines source-backed repository inspection, existing proje
 - Extracted filename safety checks and the participant-scoped MongoDB filter into `backend/services/attachmentAccessPolicy.js`; the chat file route now uses the helper.
 - Added three tests for path traversal rejection, current/legacy URL matching plus participant requirement, and requesting-user scoping. All three passed in an isolated Node.js run; branch read-back confirms the route integration.
 - Alongside the five chat relationship policy tests, eight focused policy unit tests now exist. These are not database/HTTP/file-system integration tests; upload content validation and full protected download behavior remain unverified.
+
+
+## Security regression tests and CI — 25 December 2026
+
+### EduConnect
+- Added five HTTP integration tests against the real Express auth router, plus the existing five security-policy unit tests.
+- GitHub Actions: **10/10 passed**. Verified student-only signup despite caller-supplied admin role, required-field and duplicate-email responses, invalid-password rejection, JWT issuance/verification and token-check endpoint.
+- This does not address the in-memory-only feature store, email/reset placeholders, upload content validation, broad CORS or full role authorization.
+
+### Final team FYP — AutiSmart
+- Added four Express HTTP middleware-harness tests plus four policy unit tests.
+- GitHub Actions: **8/8 passed**. The HTTP harness injects a simulated authenticated role before the real fail-closed child access policy; expert gets 403 while caregiver/admin pass through.
+- It does not test the production JWT verifier, MongoDB, child ownership handlers, assessment routes or full Expert Dashboard. Temporary expert denial remains a mitigation pending assignment-based authorization and team review.
+
+### Personal experimental AutiSmart
+- Added backend GitHub Actions CI. Existing suite now runs eight focused policy unit tests.
+- GitHub Actions: **8/8 passed** across approved caregiver–expert chat policy and protected-attachment filename/query policy.
+- Not yet tested against MongoDB, actual Express chat HTTP routes, Socket.IO, on-disk attachment serving, upload middleware or Flask inference API.
+
+All three security pull requests remain **draft, open and unmerged**. GitHub Actions results are the verified execution evidence; local dependency installation was unavailable in the working container. CI success is not a production-readiness or full-security certification.
