@@ -1109,3 +1109,11 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - Added backend `npm test` using Node's built-in test runner and five tests covering approved caregiver→expert access, approved expert→caregiver access, pending/rejected requests, unapproved expert IDs, and same-user/missing-user/unrelated-role denial.
 - All five tests passed in an isolated Node.js run of the committed policy/test logic; GitHub read-back verified the helper, test, service wiring and package script.
 - This tests only the pure relationship policy. It does not exercise MongoDB query behavior, REST route middleware, Socket.IO events, attachment download authorization, uploads or end-to-end chat. PR #3 remains draft and unmerged.
+
+
+## Personal AutiSmart attachment access unit tests — 25 December 2026
+
+- Extracted safe attachment filename validation and the MongoDB participant-scoped attachment query into `backend/services/attachmentAccessPolicy.js`; the protected download route now uses those helpers.
+- Added three Node built-in tests for simple/path-traversal filenames, current+legacy URL matching combined with sender/receiver participation, and scoping to the requesting user.
+- All three tests passed in an isolated Node.js run of the committed helper/test logic; GitHub read-back verified helper, test and route wiring.
+- Combined with the five chat relationship tests, the personal AutiSmart branch now has eight focused policy unit tests. They do not execute MongoDB, Express HTTP, Socket.IO, file serving or upload middleware. PR #3 remains draft and unmerged.
