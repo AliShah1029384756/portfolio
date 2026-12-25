@@ -1049,3 +1049,25 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - Continue with other confirmed high-impact risks only after checking the current default branch and existing fixes; preserve simple educational projects at their intended scope.
 - For both branches above, complete regression/build checks, review changes, merge only after verification, then update deployment status.
 - Keep Flask inference endpoint protection, full child-data authorization/retention, upload content-signature validation, and deployment CORS/database-failure behavior as open AutiSmart work.
+
+
+## Security Remediation — Batch 2 (25 December 2026)
+
+### Team FYP AutiSmart — temporary expert-access restriction
+- Draft PR: https://github.com/AliShah1029384756/Fyp-Autismart/pull/2.
+- Working branch: `security/batch-02-expert-access`.
+- Added a fail-closed router-level policy after JWT verification: expert-role requests to the `/api/caregiver` child route group receive HTTP 403 until expert–child assignments and object-level checks exist.
+- Caregiver-owned flows and existing admin workflows remain available in source; the policy intentionally makes Expert Dashboard child features unavailable temporarily.
+- Reviewed `/api/assessments` separately: child quiz/result endpoints already enforce caregiver ownership and do not grant expert bypass (admin only).
+- **Verification:** source read-back only. No runtime/API regression tests, CI result or deployment verification. Draft PR is unmerged.
+- This is the collaborative team FYP. Keep the change reviewable in a separate branch and do not merge until the team-impact/regression review is complete.
+
+### SchoolIEP — scope decision
+- No application source was changed. The repository is an academic prototype: it has a JWT verifier but no user model, token-issuing route, role system or school/record ownership model; the frontend is a disconnected static shell.
+- Because the authorization identity and school tenancy rules are undefined, adding arbitrary role/ownership assumptions would risk inventing requirements and breaking the prototype. Keep it explicitly synthetic-data-only and do not use real student/IEP records.
+- A real authorization implementation requires first defining who issues accounts/tokens, school tenancy, user roles, and which users may access each student/IEP/parent/progress record. This is a separate product decision, not a quick middleware patch.
+
+### Next verification gates
+- Test FYP caregiver owner access, expert 403 behavior, admin access and assessment child-result ownership with synthetic records; then review PR #2 with team context.
+- For EduConnect and personal AutiSmart, run build/runtime/regression tests before considering PR merges.
+- Continue purpose-fit triage: simple learning guides and concept demos receive correctness/usability fixes, not unnecessary account/database infrastructure.
