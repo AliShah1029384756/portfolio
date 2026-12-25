@@ -1130,3 +1130,12 @@ Three security PRs remain open, draft and unmerged:
 Each repository now has GitHub Actions CI running its backend `npm test` suite on pushes and pull requests. The local container lacked project dependencies, so the verified executions above are GitHub-hosted Actions runs, not local runs.
 
 **Next:** add safe synthetic-data integration coverage for personal AutiSmart chat authorization and protected downloads; test the FYP production JWT + database/ownership boundary; then expand EduConnect beyond auth endpoints. Do not merge these draft PRs without review.
+
+
+## Expanded security policy regression tests — 25 December 2026
+
+- **Personal AutiSmart PR #3:** GitHub Actions passed **12/12 tests**. Added shared chat-upload MIME/20 MB metadata policy and four tests; Multer now uses the shared allowlist and size constant. This does not validate file signatures/content or actual multipart/file download flows. MIME spoofing remains possible until content inspection is added.
+- **Fyp-Autismart PR #2:** GitHub Actions passed **13/13 tests**. Extracted and wired one shared caregiver/admin child-assessment ownership policy across personalized quiz retrieval, result submission and result history; five policy tests verify owner/admin access and deny other caregiver/expert/missing ownership.
+- **EduConnect PR #1:** GitHub Actions remains **10/10 passed** for auth-route HTTP tests and security-policy unit tests.
+- Aggregate: **35 passing tests** across the three draft branches. These are a mixture of policy unit tests and selected Express HTTP harness/API tests; they are not full end-to-end tests.
+- All three PRs remain draft, open and unmerged. No live child/student data was used.
