@@ -320,4 +320,17 @@ Do not force every label into a personal project. Do not ask the owner to recove
 
 ### Microsoft Office application-level clarification
 
-The Microsoft Office suite label is expanded into eight individually owner-confirmed applications: **Word, Excel, PowerPoint, Outlook, Access, OneNote, Visio and Teams**. **Publisher is explicitly excluded** because the owner has not used it. Keep the Tools page focused on software/platforms, while capabilities such as document writing, spreadsheet analysis and presentation design belong on the Skills page.
+The Microsoft Office suite label is expanded into eight individually owner-confirmed applications:
+
+| Application | Classification |
+|---|---|
+| Microsoft Word | Owner-confirmed use |
+| Microsoft Excel | Owner-confirmed use; also listed separately for Excel/CSV analysis |
+| Microsoft PowerPoint | Owner-confirmed use |
+| Microsoft Outlook | Owner-confirmed use |
+| Microsoft Access | Owner-confirmed use |
+| Microsoft OneNote | Owner-confirmed use |
+| Microsoft Visio | Owner-confirmed use |
+| Microsoft Teams | Owner-confirmed use |
+
+**Microsoft Publisher is explicitly excluded** because the owner has not used it. The five applications added after the original Batch 6 table (Outlook, Access, OneNote, Visio and Teams) are owner-confirmed through this clarification. Keep the Tools page focused on software/platforms, while capabilities such as document writing, spreadsheet analysis and presentation design belong on the Skills page.
