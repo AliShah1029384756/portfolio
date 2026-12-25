@@ -116,3 +116,14 @@ README-level scope was rechecked for Banking System, Inventory Management, Stude
 - AI coursework: report binary was retrieved but not reliably text-extracted; its actual subject, methods, results and attribution remain unknown. No AI product/model claim is justified.
 
 This is a source-documentation pass, not a build, database, or runtime test. See each linked canonical record for limitations and next verification steps.
+
+## Additional archive and workflow review — 2026-12-25
+
+Reviewed the current README and `.github/workflows/p2p-validation.yml`.
+
+- The README lists 16 coursework entries and clearly marks Snake Game as third-party reference source, not owner-authored work. Preserve this attribution and do not count it as a personal software project.
+- The P2P workflow runs dependency installation, `npm audit fix`, an audit summary, tests and a React build when relevant paths change. On success it commits and pushes an updated lockfile back to the repository.
+- That automation declares `permissions: contents: write`; this is broader than read-only CI and is required by the workflow's self-committing lockfile step. Keep the workflow limited to trusted branches/events and review dependency changes before relying on its output. The workflow's `npm audit fix` is not a substitute for manual review of breaking upgrades or unresolved advisories.
+- The README says “Last verified: April 3, 2026”; treat that as a stale self-reported timestamp, not a fresh audit date.
+
+**Verification boundary:** Static README/workflow review only; workflow runs, tests, dependency audit, build and generated lockfile commits were not executed or independently validated in this review. No coursework source files changed.
