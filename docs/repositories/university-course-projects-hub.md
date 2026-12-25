@@ -70,3 +70,13 @@ Only worthwhile if needed:
 - **Formal ranking:** Not assigned under the central ranking framework; earlier qualitative positioning is not a verified score.
 - **Remaining checks:** Synchronize project counts and links, verify demo/case-study mapping, accessibility, mobile layout and live deployment.
 
+## Additional source and catalogue review — 2026-12-25
+
+Reviewed the current hub README and page structure.
+
+- The README reports 16 academic projects, while the current public demo list is a smaller selected subset. This is intentional: the hub is a presentation/index layer, not a claim that every archived coursework folder has a polished interactive demo.
+- The README explicitly identifies Snake Game as third-party x86 Assembly reference source, not owner-authored coursework. Preserve that attribution in all public portfolio presentations.
+- The hub explains that browser previews are educational adaptations and documents that they are not connected to original runtime systems. Do not present a static preview as a full backend/networked implementation.
+- The hub's role remains distinct from the underlying `university-course-projects` academic archive and the standalone deep-dive repositories.
+
+**Verification boundary:** Static README/tree review only; no link crawl, browser interaction, mobile/accessibility check or reconciliation of all 16 archive folders against individual case studies was performed. No source files changed.
