@@ -1145,3 +1145,10 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 - Updated `docs/MASTER_PROFESSIONAL_PROFILE.md` to record the completed **40/40 repository README/documentation quality pass** and the latest **35/35 GitHub Actions security-test result** (EduConnect 10/10, team FYP AutiSmart 13/13, personal AutiSmart 12/12).
 - Preserved the evidence boundary: all three security PRs remain draft, open and unmerged; focused CI tests do not establish production security/readiness.
 - Next work is limited to the highest-priority confirmed P0 security/privacy review. Do not repeat completed README audits, add optional tests, rewrite Git history, rotate live credentials, or merge collaborative changes without the required approval.
+
+## P0 security register reconciliation — 25 December 2026
+
+- Updated `docs/GITHUB_PROFESSIONALIZATION_AUDIT.md` SEC-03, SEC-05, SEC-08 and SEC-11 to match the current evidence.
+- EduConnect focused CI: 10/10; team FYP AutiSmart: 13/13; personal AutiSmart: 12/12. All three security PRs remain draft, open and unmerged.
+- The account-wide secret review remains **open**: previous indexed-code searches were targeted, not a full all-branch/history scan. Credential rotation, history review and production security are not claimed complete.
+- No source code, credentials, history, deployments or PR states were changed in this documentation-only pass.
