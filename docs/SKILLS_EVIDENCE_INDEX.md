@@ -2,7 +2,7 @@
 
 > **Purpose:** Translate verified project work into defensible skills for the professional profile, CV, interviews and portfolio. This is an evidence index, not a claim of expert-level proficiency.
 >
-> **Review date:** 24 December 2026  
+> **Review date:** 25 December 2026  
 > **Primary evidence:** Arcade Lab parent audit, 28 child-game source audits, game READMEs, and `TECHNOLOGY_STACK_INDEX.md`.
 
 ## Arcade Lab — skills demonstrated
@@ -62,6 +62,7 @@ When updating the public GitHub profile, CV or portfolio:
 | Date | Change |
 |---|---|
 | 2026-12-24 | Added Arcade Lab-derived skills from the completed 28/28 child-game source audits and parent audit; separated source evidence from proficiency and runtime QA claims. |
+| 2026-12-25 | Clarified that SQLite evidence in SmartAttend AI and BODY ATLAS belongs to student-built/mentored work; removed it from personal implementation wording pending contribution evidence. |
 
 
 ## Cross-project skills evidence — AI agents and interactive 3D (24 December 2026)
