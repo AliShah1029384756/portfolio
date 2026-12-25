@@ -46,4 +46,4 @@ Reviewed the current solver modules and corresponding pytest files. Static revie
 - **Test scope:** the repository contains separate pytest modules for assignment, transportation and Simplex, but their presence is not evidence that they pass in the current environment. Several assertions check broad feasibility/step text rather than compare a range of results against a trusted solver.
 
 ### Assessment
-The application remains a useful educational OR GUI with multiple methods and step-by-step explanations. Avoid describing every solver as independently proven optimal until the matching implementation, unbounded detection and edge cases are strengthened and tested against trusted reference cases. No source files were changed and no tests were executed.
+The application remains a useful educational OR GUI with multiple methods and step-by-step explanations. The README now documents these solver limitations and warns against claiming every assignment result is proven optimal. No source files were changed and no tests were executed.
