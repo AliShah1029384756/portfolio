@@ -196,3 +196,32 @@ For each technology, preserve these distinct fields. Owner-confirmed use is acce
 5. **Public claim level:** implementation, coursework exposure, familiarity only, or exclude.
 
 Do not force every label into a personal project. Do not ask the owner to recover all historical Classroom material. Use the available canonical records and existing owner-confirmed context; mark gaps honestly.
+
+
+## Step 2 progress — Batch 3: Operating Systems & Infrastructure (25 December 2026)
+
+**Classification principle:** Owner-confirmed use is accepted as valid evidence. Technology purpose is classified separately from learning context, attribution and depth. Where the exact setup or task is not recorded, it remains unspecified; that does not negate the owner's confirmation.
+
+| Tools-page label | Technology category / use | Evidence / context | Public-profile treatment |
+|---|---|---|---|
+| Linux | Operating system / command-line environment | Owner-confirmed use; exact distribution, task and duration are not separately mapped. | Record Linux environment use; do not imply system-administration specialization. |
+| Ubuntu | Linux distribution | Owner-confirmed use; exact version and project/course context are not separately mapped. | Record Ubuntu use; avoid implying server administration. |
+| VirtualBox | Desktop virtualization | Owner-confirmed use; exact virtual-machine setup and guest OS are not separately mapped. | Record virtualization-tool use; do not infer production hypervisor operations. |
+| Bash/Shell | Command-line scripting and shell environment | Owner-confirmed use; exact scripts and automation tasks are not separately mapped. | Record shell/terminal use; do not imply advanced scripting depth. |
+| WSL | Windows Linux compatibility environment | Owner-confirmed use; exact distribution and workflow are not separately mapped. | Record WSL development environment use; avoid implying Linux infrastructure administration. |
+| Kali Linux | Linux distribution for security learning/testing | Owner-confirmed use; exact lab exercises and security scope are not separately mapped. | Record security-learning environment exposure; do not imply penetration-testing specialization. |
+| VMware Workstation Pro | Desktop virtualization | Owner-confirmed use; exact VM configuration and project context are not separately mapped. | Record desktop virtualization tool use; do not imply enterprise virtualization operations. |
+| Docker (basic) | Containerization | Owner-confirmed use; retain the existing basic-scope qualifier; exact images/compose/deployment tasks are not separately mapped. | List as basic Docker/containerization familiarity; do not imply orchestration or production operations. |
+| AWS EC2 | Cloud virtual compute | Owner-confirmed use; exact instance setup, deployment and operational scope are not separately mapped. | Record EC2 exposure/use; do not claim production cloud architecture or operations. |
+| Prometheus | Metrics collection and monitoring | Owner-confirmed use; exact exporter, scrape configuration and monitored service are not separately mapped. | Record monitoring-tool exposure; do not imply production observability ownership. |
+| Grafana | Metrics visualization and dashboards | Owner-confirmed use; exact dashboard/data-source configuration is not separately mapped. | Record dashboard/visualization tool use; do not claim a production monitoring platform. |
+| Ceph | Distributed storage platform | Owner-confirmed use; exact lab topology, cluster setup and operational depth are not separately mapped. | Record Ceph exposure; do not imply production distributed-storage administration. |
+| Sensu | Infrastructure monitoring / observability | Owner-confirmed use; exact checks, handlers and deployment context are not separately mapped. | Record monitoring-tool exposure; do not imply production monitoring operations. |
+
+### Batch 3 outcome
+
+- **13/13 labels recorded as owner-confirmed use.**
+- Coverage spans operating systems and command-line environments, virtualization, containerization, cloud compute, monitoring/observability and distributed storage.
+- Docker retains its existing **basic** scope qualifier.
+- No specific VM configuration, EC2 deployment, monitoring dashboard, Ceph cluster or Sensu setup is invented. Those details can be added later if already documented in a project record.
+- These classifications recognize tool use; they do not claim production infrastructure ownership or advanced administration.
