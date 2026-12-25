@@ -122,34 +122,33 @@ No visual redesign of the Skills page was required in this evidence pass.
 
 | Tools-page label | Classification | Evidence / decision | Public-profile treatment |
 |---|---|---|---|
-| Chart.js | **Unverified — hold** | Master Profile v6.0 associates it with the Expense Tracker, but the current canonical Expense Tracker record and inspected app source document no chart or Chart.js integration. | Do not claim implementation or keep it as a verified stack item unless a separate source is identified. |
-| jQuery | **Academic coursework** | Master Profile v6.0 records jQuery/AJAX in Web Programming coursework. No named personal project implementation is established. | Coursework exposure only; not a core practical skill claim. |
-| MongoDB Compass | **Exposure / confirm** | Master Profile v6.0 lists practical tooling but explicitly marks usage depth as Confirm; no named project usage is mapped. | Keep out of verified skills until actual use is confirmed. |
-| MongoDB Atlas | **Exposure / confirm** | Same v6.0 tooling note as Compass; usage depth is not recorded. | Keep out of verified skills until actual use is confirmed. |
-| Groq API | **Project-based integration** | Personal AI Agent and Student Learning Agent records confirm Groq-hosted model configuration; the collaborative AutiSmart FYP also records AI-assisted quiz integration. | Retain as Groq API / LLM integration. Do not imply building the API or claim a separate Groq SDK without evidence. |
-| MediaPipe | **Project/experiment mention — attribution unresolved** | Master Profile v6.0 mentions computer-vision experiments and an older AutiSmart record marked confirm. SmartAttend-AI is student-owned/mentored; current VisionSpeak source confirms OpenCV/YOLO, not MediaPipe. | Do not present as personal implementation until the exact project and personal contribution are verified. |
-| TensorFlow | **Academic coursework** | Master Profile v6.0 records TensorFlow in Deep Learning for Perception and Generative AI practical assignments. | Coursework exposure; no advanced research or production model claim. |
-| Keras | **Academic coursework** | Same deep-learning coursework evidence as TensorFlow. | Coursework exposure; no advanced research or production model claim. |
-| scikit-learn | **Remove from verified list — no evidence located** | Not found in the current Master Profile v6.0 skill-use table or the retrieved canonical project evidence for this batch. | Do not claim until a specific course/project/source is supplied. |
-| TensorBoard | **Remove from verified list — no evidence located** | Not found in the current Master Profile v6.0 skill-use table or the retrieved canonical project evidence for this batch. | Do not claim until a specific course/project/source is supplied. |
-| Hadoop | **Remove from verified list — no evidence located** | Not found in the current Master Profile v6.0 skill-use table or the retrieved canonical project evidence for this batch. | Do not claim until a specific course/project/source is supplied. |
-| NumPy | **Project-based — source association pending** | Master Profile v6.0 associates NumPy with Bus Schedule Optimizer and ML work, but the current Bus Schedule Optimizer canonical record does not yet name NumPy. | Keep as provisional coursework/project exposure; add to the verified technology index only after the project source association is confirmed. |
-| RStudio | **Coursework environment; individual contribution unresolved** | Master Profile v6.0 associates R/RStudio with the Probability semester project. The canonical record identifies a group R/Shiny project but explicitly leaves the user's individual contribution unknown. | Coursework/group-project exposure only; do not imply sole authorship of the application. |
-| Desmos | **Academic / tool exposure** | Master Profile v6.0 records mathematics and engineering coursework use. | Coursework exposure; not a core software engineering skill. |
-| MATLAB | **Academic / tool exposure** | Master Profile v6.0 records mathematics, engineering and circuit-related coursework exposure. | Coursework exposure; not a core software engineering skill. |
-| Excel | **General tool use / BI learning support** | Master Profile v6.0 records general tool use; broader BI coursework covers data cleaning, transformation, modelling and KPI/dashboard learning. | General productivity and introductory BI support; do not imply advanced Excel analytics without specific evidence. |
+| Chart.js | **Owner-confirmed use** | The owner has confirmed using Chart.js. The current Expense Tracker source does not show the integration, so the precise project/context remains unmapped; that source gap does not negate owner confirmation. | Record as charting-library use; do not attach it to Expense Tracker until the project association is clarified. |
+| jQuery | **Owner-confirmed use; coursework context** | Owner-confirmed use; the Master Profile also records jQuery/AJAX in Web Programming coursework. The exact assignment/project is not separately mapped. | Record jQuery/AJAX exposure; do not infer advanced frontend specialization. |
+| MongoDB Compass | **Owner-confirmed use** | The owner has confirmed using MongoDB Compass. Exact project and usage depth are not separately specified in this record. | Record as MongoDB database-management tooling; do not infer administration expertise. |
+| MongoDB Atlas | **Owner-confirmed use** | The owner has confirmed using MongoDB Atlas. Exact project and deployment/hosting scope are not separately specified in this record. | Record as managed MongoDB platform use; do not infer production operations. |
+| Groq API | **Owner-confirmed and project-source-supported integration** | Personal AI Agent and Student Learning Agent records confirm Groq-hosted model configuration; the collaborative AutiSmart FYP also records AI-assisted quiz integration. | Retain as Groq API / LLM integration. Do not imply building the API or claim a separate Groq SDK without evidence. |
+| MediaPipe | **Owner-confirmed use; project attribution not mapped** | The owner has confirmed using MediaPipe. Existing records mention computer-vision experiments, but the exact project and personal contribution are not separately mapped. VisionSpeak source confirms OpenCV/YOLO, not MediaPipe. | Record MediaPipe exposure/use without assigning it to VisionSpeak or a student-owned project. |
+| TensorFlow | **Owner-confirmed use; coursework context** | Owner-confirmed use; Master Profile records TensorFlow in Deep Learning for Perception and Generative AI practical coursework. | Record coursework/practical exposure; do not imply advanced research or production model expertise. |
+| Keras | **Owner-confirmed use; coursework context** | Owner-confirmed use alongside deep-learning coursework; exact assignment-level implementation is not separately mapped. | Record practical/coursework exposure; do not imply advanced model-development expertise. |
+| scikit-learn | **Owner-confirmed use** | The owner has confirmed using scikit-learn. Exact course/project and algorithms are not separately specified in this record. | Record machine-learning library use; do not invent model names, metrics or project attribution. |
+| TensorBoard | **Owner-confirmed use** | The owner has confirmed using TensorBoard. Exact experiment/project and tracking workflow are not separately specified in this record. | Record model-experiment visualization exposure; do not infer a specific training result. |
+| Hadoop | **Owner-confirmed use** | The owner has confirmed using Hadoop. Exact coursework/project and cluster configuration are not separately specified in this record. | Record big-data ecosystem exposure; do not imply production cluster administration. |
+| NumPy | **Owner-confirmed use; project/course context partly mapped** | The Master Profile associates NumPy with Bus Schedule Optimizer and ML work; the canonical project record does not yet name the library. Owner confirmation is accepted independently of that source gap. | Record NumPy use; retain the project association as pending source mapping. |
+| RStudio | **Owner-confirmed use; coursework/group-project context** | The Master Profile associates R/RStudio with the Probability semester project. The canonical record identifies a group R/Shiny project; individual contribution details remain distinct from tool use. | Record RStudio/R coursework and group-project exposure without implying sole authorship. |
+| Desmos | **Owner-confirmed use; academic context** | Owner-confirmed use in mathematics/engineering learning context. | Record as academic mathematics tool use, not a core software engineering specialization. |
+| MATLAB | **Owner-confirmed use; academic context** | Owner-confirmed use in mathematics, engineering and circuit-related coursework context. | Record as academic/numerical engineering tool use; do not imply advanced numerical engineering specialization. |
+| Excel | **Owner-confirmed use; general/BI learning context** | Owner-confirmed general tool use; broader BI learning includes data cleaning, transformation, modelling and KPI/dashboard topics. | Record spreadsheet and BI-support use; do not imply advanced Excel analytics without specific evidence. |
 
 ### Batch 1 outcome
 
-- **16/16 labels classified.**
-- **1** project-based integration retained (Groq API).
-- **5** coursework/tool exposure classifications: jQuery, TensorFlow, Keras, Desmos and MATLAB.
-- **3** exposure/attribution holds: MongoDB Compass, MongoDB Atlas and MediaPipe.
-- **1** project association pending: NumPy.
-- **4** labels withheld from verified personal skills pending evidence: Chart.js, scikit-learn, TensorBoard and Hadoop.
-- Excel retained only as general tool use / BI learning support.
+- **16/16 labels recorded as owner-confirmed use**, with source-backed context retained where available.
+- Groq API has both owner confirmation and project-source support.
+- Coursework/academic context is retained for jQuery, TensorFlow, Keras, RStudio, Desmos and MATLAB where already recorded.
+- MongoDB Compass/Atlas, MediaPipe, scikit-learn, TensorBoard and Hadoop are accepted as owner-confirmed use; exact project/context or depth is left unspecified where not established.
+- NumPy remains owner-confirmed; the exact Bus Schedule Optimizer source association is still a separate documentation-mapping task.
+- Chart.js remains owner-confirmed, but the Expense Tracker attribution is not source-supported by the currently inspected app. Do not attach the tool to that project until the association is clarified.
 
-**Important correction:** the Chart.js association in the master profile conflicts with the current Expense Tracker source record, which documents no chart implementation or Chart.js dependency. The older association is not sufficient to claim current implementation.
+**Project-attribution note:** the current Expense Tracker source record does not document Chart.js integration. Chart.js remains owner-confirmed as a technology used; only its attachment to Expense Tracker is left unmapped. Do not turn a missing project association into a claim that the owner did not use the tool.
 
 ### Next batch
 
