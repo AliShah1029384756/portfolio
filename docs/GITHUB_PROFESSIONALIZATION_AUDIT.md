@@ -351,3 +351,11 @@ This first register combines source-backed repository inspection, existing proje
 - Both AutiSmart backend manifests expose no test/build/lint scripts. Their frontend manifests declare Vite build and ESLint scripts, but those commands have not been executed.
 - Vercel bot comments show Ready previews for the two AutiSmart branches. These do not prove backend/API/security behavior. No EduConnect preview evidence was present in the fetched PR record.
 - **Verification status: NOT TESTED at runtime.** Source read-back and provider preview status must not be described as regression-test success. Keep the PRs in draft until local tests with synthetic data cover authentication, role/ownership boundaries, caregiver/admin flows, expert 403 policy, chat relationships and protected attachment access.
+
+
+### FYP AutiSmart — first automated regression test slice (25 December 2026)
+
+- Extracted the temporary caregiver/child router access policy into `backend/middleware/childAccessPolicy.js`, added `npm test` using Node's built-in test runner, and added four tests for caregiver allow, admin allow, expert HTTP 403, and unknown/missing-role fail-closed behavior.
+- All four unit tests passed in an isolated Node.js run of the committed test logic; GitHub source read-back verified the committed files and route integration.
+- Evidence scope is limited to the pure middleware policy. It is not an Express integration test, JWT test, child ownership/database test, or deployment test. Continue broader synthetic-data API regression before merge.
+- PR #2 remains draft and unmerged.
