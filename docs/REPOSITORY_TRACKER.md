@@ -1059,7 +1059,7 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - Added a fail-closed router-level policy after JWT verification: expert-role requests to the `/api/caregiver` child route group receive HTTP 403 until expert–child assignments and object-level checks exist.
 - Caregiver-owned flows and existing admin workflows remain available in source; the policy intentionally makes Expert Dashboard child features unavailable temporarily.
 - Reviewed `/api/assessments` separately: child quiz/result endpoints already enforce caregiver ownership and do not grant expert bypass (admin only).
-- **Verification:** source read-back only. No runtime/API regression tests, CI result or deployment verification. Draft PR is unmerged.
+- **Verification:** branch compares 2 commits ahead / 0 behind main; changed files were read back. No GitHub Actions workflow run was found. Vercel status check reports success, but that is not an API/runtime authorization test. Draft PR is unmerged.
 - This is the collaborative team FYP. Keep the change reviewable in a separate branch and do not merge until the team-impact/regression review is complete.
 
 ### SchoolIEP — scope decision
