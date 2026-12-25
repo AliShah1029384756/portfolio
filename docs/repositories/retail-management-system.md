@@ -1,6 +1,6 @@
 # Retail Management System — C# WinForms and Oracle Coursework
 
-> **Record status:** README and source inventory inspected; database/runtime and security validation outstanding.  
+> **Record status:** Current source remediation and README correction verified; credential-history/rotation and database/runtime validation remain outstanding.  
 > **Primary category:** University & Coursework  
 > **Source folder:** https://github.com/AliShah1029384756/university-course-projects/tree/main/Retail%20Management%20System  
 > **Browser adaptation:** https://alishah1029384756.github.io/AliShah1029384756/demos/university-retail-management/  
@@ -34,9 +34,10 @@ A C# Windows Forms application using Oracle Managed Data Access for category, pr
 
 ## Important source and security qualifications
 
-- Multiple forms contain hard-coded Oracle connection credentials. They are intentionally not reproduced here; rotate any credentials that may have been used beyond local testing.
-- The inspected Seller login handler checks whether a seller name exists but does not validate the entered password.
-- Admin login uses hard-coded credentials.
+- Current forms read the database connection from the local `ORACLE_CONNECTION_STRING` environment variable; checked-in `App.config` contains placeholder values only.
+- Admin credentials are read from local `COURSEWORK_ADMIN_USERNAME` and `COURSEWORK_ADMIN_PASSWORD` environment variables.
+- Seller login now validates both the entered username and password in its database query.
+- Seller passwords are still stored/compared in plain text; this is not production-grade authentication. Rotate/revoke any Oracle credential that was ever valid and inspect Git history.
 - Some handlers have inconsistent Oracle parameter names and connection cleanup; database behavior requires runtime validation.
 - An HTML/CSS/JavaScript scaffold labelled EduConnect is unrelated legacy material and is not part of this Retail Management System project.
 - Do not present the archived application as production-ready authentication or a secure commercial retail platform.
@@ -61,6 +62,7 @@ The portfolio browser preview uses fictional sample records and localStorage. It
 ## Change log
 
 - 2026-12-23 — Initial record created from README and source inventory.
+- 2026-12-25 — Reconciled the record with current source: environment-based Oracle/Admin configuration and Seller username+password validation are present; plain-text Seller password storage and runtime/history checks remain.
 
 
 ## Security remediation update — 24 December 2026
