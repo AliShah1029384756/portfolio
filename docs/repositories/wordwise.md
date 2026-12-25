@@ -67,3 +67,15 @@ Strong supporting example for mentoring a student through a multilingual fronten
 ## Change log
 
 - 2026-12-23 — Initial record created from the original repository README and source tree.
+
+## Additional static source review — 2026-12-25
+
+Reviewed the current original repository `app.js` and `index.html`.
+
+- Dynamic dictionary words, phonetics and history entries are passed through an HTML-escaping helper before insertion into HTML templates. This is a positive output-encoding control in the inspected paths.
+- Recent searches, favourites, saved meanings and voice preferences use browser localStorage. Initial history/favourite/meaning reads catch malformed JSON, but subsequent writes and voice-setting reads/writes are not consistently guarded against storage exceptions or quota restrictions.
+- Speech synthesis depends on voices supplied by the browser/operating system; voice preference labels are heuristic name matching, not verified speaker gender. Actual voice availability and language coverage vary by device.
+- Dictionary, translation, PDF.js and Tesseract.js capabilities rely on external services/CDN resources. The app cannot guarantee provider uptime, translation quality, OCR accuracy or offline availability for those features.
+- Search history is capped at 25 words in the current source. Saved information remains local to the browser and can be cleared by the user/device; no account synchronization is implemented.
+
+**Attribution boundary remains unchanged:** Student-built external repository; the user's role is guidance/mentorship, not sole authorship. **Verification boundary:** Static source inspection only; no live API, OCR, speech, PDF, browser or cross-device tests were run.
