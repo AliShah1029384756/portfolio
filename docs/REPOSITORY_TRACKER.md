@@ -1091,3 +1091,13 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - The four tests passed in an isolated Node.js test run using the exact committed middleware/test logic. GitHub read-back confirms the middleware, tests, route import/use and package script are present on `security/batch-02-expert-access`.
 - This is **middleware unit-test evidence only**. It does not test Express route mounting, JWT verification, MongoDB, child-record ownership, assessment routes, or full Expert Dashboard behavior. No integrated backend test suite or deployment test has been run.
 - PR #2 remains draft and unmerged; the temporary expert restriction remains intentionally disruptive until an assignment model is implemented and tested.
+
+
+## EduConnect security-policy unit tests — 25 December 2026
+
+- Added a Node built-in test runner script (`npm test`) without introducing a third-party test dependency.
+- Extracted public signup role selection into `utils/authPolicy.js`; public registration remains student-only regardless of any client-supplied role.
+- Extracted optional first-admin environment validation into `utils/adminBootstrap.js`; tests cover no bootstrap requested, normalized email/config success, partial configuration rejection and password minimum length.
+- Five unit tests passed in an isolated Node.js run of the committed helper/test logic. GitHub read-back verified helper modules, controller/store integration, test file and valid package.json script.
+- Evidence scope is limited to pure security-policy/config helpers. No full Express auth route, bcrypt/JWT login, in-memory user lifecycle or admin endpoint integration test has been run.
+- EduConnect PR #1 remains draft and unmerged.
