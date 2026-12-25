@@ -73,6 +73,7 @@ Use the companion [Evidence-Based Skills Index](SKILLS_EVIDENCE_INDEX.md) and [T
 - Responsive and mobile-oriented interface development.
 - Browser storage and browser API integration.
 - Git/GitHub and GitHub Pages-based project delivery.
+- Basic practical Shopify store setup and Horizon theme customization (fictional trial-store learning project; not commercial operations).
 
 ### AI and intelligent applications
 - LangGraph ReAct agent orchestration.
