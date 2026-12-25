@@ -70,3 +70,17 @@ The original README already described the problem, solution, features, stack, se
 - **Related but distinct implementation:** `Computer Networks/CN_proj/` inside the same archive has a separate `app.js`, package manifest and expanded room/spectator/chat implementation. It has its own record: [Computer Networks — Real-Time Multiplayer Chess](computer-networks-multiplayer-chess.md). Do not merge its features or code into this record.
 - **Formal ranking:** Not assigned under the central framework; earlier qualitative portfolio positioning is not a verified score.
 - **Remaining checks:** Build and test the original server, confirm academic attribution, review room/session security and compare behavior with the newer CN_proj implementation.
+## Source review update — 25 December 2026
+
+Reviewed current `server.js`, `public/js/script.js`, README and package manifest. Static review only; no live Socket.IO session or browser exploit test was performed.
+
+### Additional verified findings
+- **Chat HTML injection / XSS risk:** the server relays the client-supplied `message` and `username` without validation or encoding. The browser renders both through `innerHTML` in the chat message element. Untrusted chat content can therefore be interpreted as HTML/script by other clients.
+- **Unauthorised game termination events:** `acceptDraw` broadcasts an accepted draw and ends the game without checking that the sender is a player or that an opponent draw offer exists. `timeOut` similarly accepts a client-supplied color and ends the game without checking player role or server-measured time.
+- **Client-controlled chat identity:** the chat event accepts the username supplied by the sender instead of consistently using the username stored on the socket/session.
+- **State is process-local:** rooms, board state and timers are held in an in-memory object; no persistent game history or multi-instance shared state is present in the inspected implementation.
+
+The server does enforce turn ownership for chess moves through the socket's assigned player role and validates moves through Chess.js. That positive control does not cover the separate draw, timeout or chat handlers above.
+
+### Assessment
+Keep this as a coursework real-time networking demonstration, not a hardened public multiplayer service. Prioritize safe text rendering, server-derived identity, player/offer checks and server-authoritative clocks before public deployment. No source files were changed and no tests were executed.
