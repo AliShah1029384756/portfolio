@@ -110,3 +110,17 @@ Source-level audit completed. README and central record updated. No application 
 
 - Removed partial Groq API key disclosure from startup logs in `backend/services/gemini.service.js`; the key remains environment-configured. Read-back verified after commit.
 - This does not complete the broader sensitive child-data privacy/security review. API authorization, upload validation, storage rules, consent, retention, deletion, logging and synthetic-data end-to-end testing remain outstanding.
+
+## Security follow-up — 25 December 2026
+
+Additional route/service review confirmed these concrete risks in the personal repository's current source:
+
+- The MongoDB connection failure handler logs the full `process.env.MONGO_URI` value. If a real URI is configured, this can expose database credentials in deployment logs. Do not share logs; remove URI-value logging and rotate any credential that may have been exposed.
+- Socket.IO authenticates the connecting user with JWT, but the `send_message` event accepts a client-supplied `receiverId` and saves/delivers without checking that the receiver is an approved caregiver–expert contact. The REST message/history routes similarly accept arbitrary contact IDs without an explicit approved-assignment check in the inspected route/service path.
+- Chat uploads are written under `backend/uploads/chat` and exposed by an Express static mount at `/uploads/chat`; possession of a URL may therefore permit access without the authenticated chat API. Review whether uploaded child-related documents/images should be private, access-controlled and expiring.
+- Chat upload validation trusts the multipart MIME type and extension; file content/signature validation and malware scanning were not found in the inspected middleware.
+- The Flask `/predict` endpoint has no authentication, upload-size limit or rate limit in the inspected source; `/health` and prediction routes are exposed by the Flask app. The model artifact `best_vit_b16.pth` is absent from the repository tree, so inference cannot be reproduced from the checked-in files alone.
+- The child route collection applies JWT authentication globally and ownership middleware to individual child routes, but `GET /all-children` is only authenticated at route level; verify its controller role filtering before treating expert/admin access as safe.
+- Email configuration logs the email account and a suffix of the SMTP password. Although masked, avoid credential-derived debug output in production logs.
+
+No source code was changed in this follow-up. These are static source findings, not penetration-test results. Immediate priorities: stop logging the MongoDB URI; enforce approved-contact authorization for REST and Socket.IO chat; protect uploaded files; and add Flask upload/auth/rate limits. Use synthetic data only until a complete child-data privacy, consent, retention, deletion and access-control review is completed.
