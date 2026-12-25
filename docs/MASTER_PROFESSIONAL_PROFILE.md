@@ -116,6 +116,10 @@ No other formal certification is recorded in this profile baseline.
 
 **Use in public materials:** This is a course-completion/academic exposure list, not a proficiency claim. Mention relevant courses selectively for a role; do not imply advanced practical expertise from course titles alone.
 
+## 4B. Productivity software
+
+Owner-confirmed applications used: Microsoft Word, Microsoft Excel, Microsoft PowerPoint, Microsoft Outlook, Microsoft Access, Microsoft OneNote, Microsoft Visio and Microsoft Teams. Microsoft Publisher is excluded because it has not been used. This records application use, not equal proficiency across every application; related capabilities are documented separately in the Skills index.
+
 ## 5. Skills and technology evidence
 
 Use the companion [Evidence-Based Skills Index](SKILLS_EVIDENCE_INDEX.md) and [Technology Stack Index](TECHNOLOGY_STACK_INDEX.md) as detailed evidence sources. The categories below are not proficiency rankings.
