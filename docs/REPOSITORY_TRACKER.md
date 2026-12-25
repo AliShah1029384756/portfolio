@@ -1034,6 +1034,7 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - **Verification:** branch/file read-back confirms the intended source changes. No runtime/API tests or automated CI runs have been recorded. Do not mark merged or deployed.
 
 ### Personal AutiSmart — working branch
+- Draft PR: https://github.com/AliShah1029384756/AutiSmart-Self-Test-/pull/3.
 - Branch: `security/batch-01-autismart` (19 commits ahead of `main`).
 - Removed raw MongoDB URI/error-object logging and SMTP credential-fragment debug output; removed the TLS certificate-verification bypass.
 - Replaced the hard-coded `admin@autismart.com / Admin@123` bootstrap with explicit environment-configured admin creation.
