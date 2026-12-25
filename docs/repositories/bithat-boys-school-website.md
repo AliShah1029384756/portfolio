@@ -120,3 +120,15 @@ Potential evidence for:
 - The README now lists the owner-confirmed Boys Campus email `info.bithatschool@gmail.com`, phone/WhatsApp and official Facebook page. Earlier professionalization audit recorded the corrected email in source and live deployment.
 - Results remain empty/disabled pending school approval. Admissions, fees, timings, hostel eligibility, staff and other changeable institutional facts must not be treated as verified merely because they appear in drafts or older material.
 - Current deployment workflow success, complete mobile behavior, image permissions and school approval of all public content remain separate checks; this source reconciliation does not close them.
+
+
+## Additional navigation/content-source review — 2026-12-25
+
+Re-inspected the current homepage, mobile-navigation/lightbox JavaScript, notices data and Pages workflow.
+
+- The mobile navigation script toggles the menu's .open state, updates aria-expanded and the button label, closes on navigation-link selection, and supports Escape. This confirms the intended interaction exists in source; it does not establish successful real-device behavior.
+- The photo lightbox includes previous/next controls, Escape close, arrow-key navigation, focus return and a simple Tab focus loop. A complete accessibility review (including dialog semantics, focus behavior under all conditions and screen-reader announcements) is still needed.
+- data/notices.json currently contains lastUpdated: null and an empty notices array. The README says current notices are embedded in index.html; do not imply the JSON file is a functioning live notices feed.
+- The homepage social preview uses an image hosted on the Al-Bi’that Trust website. Its availability and permission for reuse are external dependencies; the file is not locally bundled in this repository.
+
+**Verification boundary:** Static source review only. No school approval, image-permission confirmation, workflow run, live notice check, mobile browser or lightbox accessibility test was performed. No school content/source changed.
