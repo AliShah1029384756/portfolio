@@ -911,3 +911,27 @@ No item is marked complete until its fix is committed and the relevant verificat
 4. Keep security/privacy remediation and live-device/runtime QA as separate workstreams; do not mark them complete from documentation alone.
 
 **No repository source code or Shopify publication settings were changed in this reconciliation batch.**
+
+## Project reconciliation batch 02 — 25 December 2026
+
+### Source records re-fetched and updated
+
+- `ali-3d-profile/README.md` — ALI — Beyond the Screen remains a separate current 3D profile project; release/device/WebGL QA still pending.
+- `syed-muhammad-ali-naqvi/README.md` — older 3D portfolio remains a separate implementation; do not merge or delete; verify deployment/history and public metadata before deciding legacy status.
+- `taco-de-paris-website/README.md` — root is Website 01; `website-02/` remains Website 02. Both canonical records updated independently.
+- `aaa234-design/README.md` — friend-owned Hussain Abbas portfolio; root static vs React/Vite canonical build path and recipient handover remain unknown. Student projects listed as mentored work are not automatically the current user's authorship evidence.
+- `bithat-boys-school-website/README.md` — Boys campus remains primary; Trust separate; corrected Boys Campus email remains in README; results disabled pending approval.
+
+### Reconciliation outcome
+
+- Five existing canonical records received dated source-reconciliation notes; no duplicate records created.
+- Older and newer 3D portfolios remain separate.
+- TACO DE PARIS Websites 01/02 remain separate deliverables in one repository.
+- Friend-owned and student-owned attribution boundaries preserved.
+- No website code, deployments, business settings or school content were changed in this batch.
+
+### Next work
+
+1. Verify deployment/source-of-truth configuration for the two 3D portfolios and friend portfolio.
+2. Verify GitHub Pages workflow state and deployed content for school and TACO DE PARIS; distinguish source readback from live browser QA.
+3. Reconcile remaining university archive child projects and collection relationships against the 46-entry registry.
