@@ -58,3 +58,16 @@ Qualitatively relevant as an educational/community navigation asset; this is not
 - **Formal ranking:** Not assigned under the central ranking framework; earlier qualitative positioning is not a verified score.
 - **Remaining checks:** Verify every path and linked guide, update counts, test mobile navigation and accessibility, and check live deployment.
 
+## Additional static review — 2026-12-25
+
+Reviewed current `index.html`, `guide-viewer.js`, repository tree and README.
+
+- The home page visibly advertises 58+ guides, 30+ sub-guides and four paths, but the actual `guide-viewer.js` search array contains only 12 named guide entries and pads the list to 58 with generic `Guide Topic 13` … `Guide Topic 58` placeholders. The search results therefore do not represent 58 individually mapped guide records.
+- Every viewer entry points to the same `guides/README.md` path, and the click handler does not pass a guide-specific filename. Selecting different chips therefore fetches the same README rather than the corresponding individual guide content.
+- The visible guide cards link to individual HTML pages, but the separate Markdown viewer is not wired to those individual files. The two navigation experiences should not be conflated.
+- Markdown is rendered with `marked.parse()` and assigned to `innerHTML` without an explicit sanitization step. The fetched content currently comes from the project's own public repository; if external or contributor-controlled Markdown is introduced, sanitize rendered HTML before insertion.
+- The footer and README still report April 2026 as last updated; this is a stale documentation timestamp, not proof that the current source was last changed then.
+
+**Documentation correction:** Treat “58+” as a README/homepage-reported collection claim, not a verified count of individually implemented viewer entries. The 12 named homepage guide cards and the actual guide repository contents should be counted separately before advertising a precise total.
+
+**Verification boundary:** Static source/tree review only. No browser navigation, remote Markdown fetch, mobile/accessibility test or content-count reconciliation was executed. No application source was changed.
