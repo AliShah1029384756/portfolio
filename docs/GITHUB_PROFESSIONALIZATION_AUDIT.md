@@ -291,3 +291,11 @@ This first register combines source-backed repository inspection, existing proje
 - The Google-key-prefix search returned three Spanish lesson files, but read-back showed ordinary lesson text only; the match was a substring false positive, not a key.
 - The `api_key` search results were environment-variable references, empty OpenWeatherMap placeholder, and explicit example placeholders; no literal active key was observed in those returned snippets.
 - This is a targeted search of indexed current public code, **not** a full repository/history scan, GitHub Secret Scanning report, branch/deployment-secret audit or credential rotation confirmation. Do not mark the overall secret review complete.
+
+
+### P0 follow-up — Inventory Management synthetic fixtures (25 December 2026)
+
+- Owner confirmed the two tracked Inventory Management sample files were dummy data.
+- Replaced `customer.txt` and `shopkeeper.txt` with clearly synthetic records. The fixtures use fictional role labels, reserved `example.com` email addresses, placeholder contact/address values, non-personal demographic placeholders and demo-only password strings that are not valid credentials.
+- Updated both repository README files to identify the records as synthetic coursework fixtures and prohibit real personal data/production credentials.
+- **Current-tree status:** sanitized. **History status:** not scrubbed; older commits may retain the former dummy rows. Do not rewrite history without explicit approval. This does not resolve the separate coursework limitation that account passwords are stored in plain text by the application.
