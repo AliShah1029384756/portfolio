@@ -47,7 +47,7 @@
 | 27 | `weather-app` | Small frontend OpenWeatherMap API app | **README EXPANDED / SOURCE REVIEWED** | Live API, credential, mobile and accessibility QA pending |
 | 28 | `rest-api` | Node.js + Express CRUD Task Manager API | **README EXPANDED / SOURCE REVIEWED** | Runtime, endpoint, validation and security QA pending |
 | 29 | `AliShah1029384756` | Main GitHub profile repository | **FINAL — LATER** | Update after repository audit is complete |
-| 30 | `syed-muhammad-ali-naqvi` | Premium 3D/Vercel portfolio experiment | **HOLD** | Revisit 3D/interactive redesign later |
+| 30 | `syed-muhammad-ali-naqvi` | Older immersive 3D portfolio experiment | **DOCUMENTED / HOLD** | Repository identity and source scope verified; decide later whether to resume, archive or supersede |
 | 31 | `portfolio` | Long-term documentation archive | **HUB** | Maintain whenever meaningful repository changes occur |
 
 ## Verified GitHub Repository Inventory — 24 December 2026
@@ -945,3 +945,7 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Computer Networks multiplayer chess and Chess Game remain separate until identity/history review. Snake Game remains explicitly attributed third-party source and excluded from personal authorship claims.
 - Individual/team contribution evidence remains unknown in multiple coursework records; the AI DOCX report has not yet been inspected. Runtime/build/database QA is not implied by this reconciliation.
 - Detailed mapping and next steps: `docs/repositories/university-course-projects.md`.
+
+## Repository identity reconciliation — 25 December 2026
+
+The older `syed-muhammad-ali-naqvi` immersive 3D portfolio is now matched to its exact GitHub repository and documented in `docs/repositories/portfolio-3d.md`. It remains distinct from `ali-3d-profile` (ALI — Beyond the Screen) and from the conventional portfolio/profile site. No code or deployment settings were changed; the older experience remains on hold pending a deliberate product decision.
