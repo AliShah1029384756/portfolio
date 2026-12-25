@@ -2,7 +2,7 @@
 
 > **Purpose:** Canonical, evidence-aware professional profile source for CV, GitHub, LinkedIn, portfolio pages, applications and project case studies.
 >
-> **Review date:** 24 December 2026  
+> **Review date:** 25 December 2026  
 > **Visibility:** Internal working document. Public-facing material must use only the public-safe facts and wording below. Private academic records, grades, credentials and personal/student data are intentionally excluded.
 
 ## 1. Professional identity
@@ -102,6 +102,46 @@ Use the companion [Evidence-Based Skills Index](SKILLS_EVIDENCE_INDEX.md) and [T
 ### Academic and coursework technologies
 C, C++, Java/JUnit, C#/.NET/Windows Forms, Oracle data access, R/Shiny and related coursework technologies appear in university project records. Treat these as project/coursework evidence, not as an assertion of equal or advanced proficiency across every language.
 
+## 5A. Capability map for professional positioning
+
+Use this map to tailor the profile to a role. These are evidence-backed areas of implementation exposure, not equal-depth expertise claims.
+
+| Capability group | Current evidence | Positioning priority |
+|---|---|---|
+| Full-stack web engineering | React/Vite frontends, Node/Express APIs, MongoDB/Mongoose integrations, REST workflows and authentication patterns across personal and collaborative prototypes | **Primary** — lead with full-stack software engineering; describe prototypes honestly and state the team role |
+| AI application integration | LangGraph ReAct agents, Groq chat models, tool calling, prompt design and AI feature integration in AutiSmart | **Primary differentiator** — position as AI integration/orchestration, not ML research or model-training specialist |
+| Healthcare and EdTech systems | AutiSmart, ClinicOS, SchoolIEP, EduConnect, Spanish Seekho and Student Learning Agent | **Domain focus** — emphasize workflow-aware software for healthcare and education, with prototype/clinical boundaries |
+| Frontend and interactive products | Responsive websites, PWA/browser features, Canvas 2D games, touch/keyboard interaction and mobile-oriented layouts | **Strong supporting area** — useful for frontend/generalist roles and product demonstrations |
+| Computer vision integration | OpenCV, YOLO and voice-output integration in VisionSpeak; selected experimental ML libraries in personal AutiSmart | **Specialized supporting area** — describe integration experience; do not claim validated model accuracy or research-level ML |
+| Interactive 3D web | Next.js/React/TypeScript with Three.js, React Three Fiber and Drei in ALI — Beyond the Screen | **Emerging differentiator** — source implementation is documented; device/WebGL QA remains pending |
+| Systems, algorithms and coursework | C/C++, Java/JUnit, C#/.NET, Oracle data access, R/Shiny, compiler, networking, OS simulation and algorithmic game logic | **Supporting breadth** — list selectively for a relevant role, not as an equal-proficiency language stack |
+| Analytics and BI learning | Power BI, Power Query, DAX and Microsoft Fabric coursework | **Supporting learning area** — coursework completed; certification not claimed |
+| Teaching and technical mentorship | CS teaching, practical lab learning, Arduino/electronics project guidance, hostel supervision and student support | **Professional strength** — supports communication, explanation, mentoring and responsibility claims |
+
+### Capability wording safeguards
+
+- Prefer **AI integration / AI agent orchestration** over “AI engineer” or “machine learning engineer” unless deeper model-development evidence is added.
+- Prefer **computer-vision application integration** over “computer-vision specialist”; VisionSpeak's local runtime and model behavior still need reproducible validation.
+- Prefer **full-stack prototypes and applications** over “production-grade systems” where security, persistence, authorization or deployment gaps are documented.
+- Arcade Lab demonstrates browser game logic, algorithms, Canvas 2D, animation loops and touch/keyboard input across one 28-game collection. Do not count it as 28 repositories or infer mastery from source coverage.
+- ALI — Beyond the Screen demonstrates implementation of a progressive-enhancement 3D experience; source-level provisions are not a substitute for real-device accessibility and performance QA.
+
+## 5B. Reusable public-safe profile copy
+
+**Short professional summary**
+
+> FAST-NUCES BS Computer Science graduate focused on full-stack software development and practical AI integration. Builds web applications and interactive tools across healthcare, education and browser-based experiences, with additional experience in computer science teaching and student mentorship.
+
+**AI-focused variant**
+
+> Software developer exploring practical AI application engineering through LLM integration, tool-using agents and AI-assisted product workflows. Experience includes LangGraph/Groq prototypes and AI features in collaborative healthcare/education projects.
+
+**Frontend/product-focused variant**
+
+> Frontend and full-stack developer building responsive web experiences, interactive browser applications and mobile-oriented products. Project work includes React/Next.js interfaces, vanilla JavaScript applications, browser APIs, Canvas 2D games and an interactive Three.js profile experience.
+
+These are reusable drafts. Tailor each to the target role and include only technologies directly relevant to the application.
+
 ## 6. Selected project portfolio
 
 The full canonical inventory is in [Project Catalogue](PROJECT_CATALOGUE.md). These examples are useful starting points for role-specific CVs and case studies.
@@ -171,6 +211,8 @@ When a meaningful change occurs:
 ## 11. Current profile status
 
 - **Education and experience baseline:** recorded from owner-confirmed profile context.
-- **Skills/technology baseline:** cross-referenced to source-backed indexes; proficiency is not ranked.
+- **Skills/technology baseline:** cross-referenced to source-backed indexes; 25 December 2026 consolidation includes AI agents, interactive 3D, full-stack prototypes, computer vision, browser games and coursework evidence. Proficiency is not ranked.
+- **Professional positioning:** role-specific capability map and reusable public-safe summaries added; primary direction remains full-stack software engineering with healthcare/EdTech and practical AI integration.
 - **Project catalogue:** 46 original registry entries have record-file coverage; 40 owner repositories have a verified inventory and mapping. Additional external/community work is tracked separately.
 - **Public profile publishing:** later phase; no automatic changes to public profile repositories or external websites are made by this master document.
+- **Next:** reconcile P0 security/privacy findings against current repository source, remediate only confirmed owner-controlled issues, then score projects using the documented ranking framework.
