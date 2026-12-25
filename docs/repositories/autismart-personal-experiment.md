@@ -150,3 +150,12 @@ Working branch: `security/batch-01-autismart` (19 commits ahead of `main` at the
 The final team repository `Fyp-Autismart` was not modified. Keep this personal experimental project separate from the collaborative FYP.
 
 **Verification boundary:** working-branch files were fetched and read back; the branch compares as 19 commits ahead and 0 behind main. This is source-level remediation evidence only, not proof of successful runtime behavior or production readiness.
+
+
+## Chat authorization unit tests — 25 December 2026
+
+- Added `backend/services/chatAccessPolicy.js` as the pure policy for caregiver-approved expert chat relationships.
+- Updated `backend/services/chat.service.js` to fetch the two trusted user records and pass them to this policy.
+- Added `backend/tests/chatAccessPolicy.test.js` and backend `npm test` via Node's built-in test runner (no new test dependency).
+- Five tests passed in an isolated Node.js run: approved caregiver/expert access in both directions; pending/rejected denied; non-approved expert ID denied; same-user, missing-user and unrelated roles denied. Files and service integration were read back from the branch.
+- Remaining: MongoDB query integration, REST/Socket.IO end-to-end authorization, attachment participant-only access, upload validation and broader child-data lifecycle checks. PR #3 remains draft and unmerged.
