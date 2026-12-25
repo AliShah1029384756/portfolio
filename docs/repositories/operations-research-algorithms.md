@@ -50,3 +50,7 @@ The README says the project is intended for learning/coursework and notes that s
 ## Change log
 
 - 2026-12-23 — Initial record created from README and folder structure.
+
+### Archive README cross-check — 25 December 2026
+
+The current archive README describes parallel Python and C++ interactive implementations covering 11 topic groups: graphical linear programming, Simplex, Big M, tableau sensitivity analysis, duality, assignment, transportation (Northwest Corner/Least Cost/VAM), 0/1 branch and bound, stage-wise dynamic programming, knapsack and TSP branch and bound. The README characterizes these as educational implementations and notes limitations versus industrial-strength methods. This confirms the documented topic inventory, not numerical correctness, individual authorship or team contribution; test against known cases and confirm attribution.
