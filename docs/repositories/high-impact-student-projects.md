@@ -6,7 +6,7 @@ Large student-learning/impact knowledge repository focused on guides, templates,
 
 ## Documented Scope
 
-The repository was described as containing 58+ guides/templates and includes areas such as FAST resources, career paths, AI learning, platform resources, selection matrices, FAQs, and 30/60/90-day plans.
+The repository contains a broad student-learning knowledge collection covering FAST resources, career paths, AI learning, platform resources, selection matrices, FAQs, and 30/60/90-day plans. The current inventory distinguishes 63 Markdown files total from 31 numbered core guides; supporting collections and governance/index files account for the remaining Markdown files.
 
 ## Audit Decision
 
@@ -28,7 +28,7 @@ Qualitatively relevant as an educational knowledge collection; this is not a ver
 - **Canonical repository:** https://github.com/AliShah1029384756/high-impact-student-projects
 - **Related presentation layer:** [High-Impact Student Projects Hub](https://alishah1029384756.github.io/high-impact-student-projects-hub/).
 - **Canonical role:** Underlying guide and knowledge-content repository. The separate hub provides path-based navigation and presentation.
-- **README-reported scope:** 58+ Markdown guides/templates; count and current completeness should be rechecked before publishing a precise total.
+- **Current file inventory (25 December 2026):** 63 Markdown files total; 31 numbered core guides under `guides/`, plus supporting FAST/platform collections and documentation. These are file counts, not a claim that every file is a standalone guide.
 - **Formal ranking:** Not assigned under the central ranking framework; previous qualitative impact positioning is not a verified score.
 - **Remaining checks:** Guide freshness, source/link quality, overlapping content, factual review, navigation integrity and contribution governance.
 
@@ -36,9 +36,9 @@ Qualitatively relevant as an educational knowledge collection; this is not a ver
 
 Reviewed the current repository tree, README, `LAST_VERIFIED.md` and complete guide index.
 
-- The repository currently contains **63 Markdown files total**, including README, contribution/governance documents, indexes, trackers and guides. Of these, **31 files are numbered core guides** under `guides/`; additional FAST-specific and platform-specific guides are separate supporting collections. The README's “58+ Markdown guides and templates” is therefore a broad repository content claim, not a count of 58 numbered core guides. Keep these counts distinct in public descriptions.
+- The repository contains **63 Markdown files total**, including README, contribution/governance documents, indexes, trackers and guides. Of these, **31 files are numbered core guides** under `guides/`; additional FAST-specific and platform-specific guides are separate supporting collections. README badges now distinguish the total Markdown inventory from the numbered core-guide count.
 - `LAST_VERIFIED.md` still records the resource/index review as 30 March 2026 with next review dates in April 2026. These dates are now stale and do not establish that external course, platform, scholarship or job links remain active or accurate.
-- The main guide index and README also retain 30 March 2026 review/update badges. A repository file count does not prove factual freshness, link validity, or editorial quality.
+- README and main index now show the 25 December 2026 inventory review, not a claim that external resources were revalidated. The link tracker retains the historic 30 March 2026 verification dates and marks them overdue.
 - The guide content includes external resources and time-sensitive career/scholarship/platform references. Those need periodic source-level revalidation before being presented as current recommendations.
 
-**Verification boundary:** Static repository tree and selected index/tracker review only. No external links were crawled, and no individual guide was fully fact-checked in this pass. No content files changed.
+**Verification boundary:** Static repository tree and selected index/tracker review only. No external links were crawled, and no individual guide was fully fact-checked in this pass. README, `LAST_VERIFIED.md` and `guides/COMPLETE_CS_GUIDE_INDEX.md` were updated to clarify the inventory and mark historic link checks overdue. No individual guide content was fact-checked or rewritten.
