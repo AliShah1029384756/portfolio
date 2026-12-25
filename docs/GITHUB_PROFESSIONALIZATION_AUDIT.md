@@ -374,3 +374,10 @@ This first register combines source-backed repository inspection, existing proje
 - Added `backend/services/chatAccessPolicy.js` and five Node built-in tests; `chat.service.js` now delegates its approved caregiver–expert relationship decision to this pure helper after database user lookup.
 - Five tests passed in an isolated Node.js run: approved relationship in both directions, pending/rejected denied, wrong expert ID denied, and same/missing/unrelated-role pairs denied. Branch source read-back confirmed the wiring.
 - These are policy unit tests, not MongoDB/Express/Socket.IO integration tests. Protected attachment access and the remaining chat event/upload cases still need integration coverage. PR #3 remains draft.
+
+
+### Personal AutiSmart — protected attachment policy test slice (25 December 2026)
+
+- Extracted filename safety checks and the participant-scoped MongoDB filter into `backend/services/attachmentAccessPolicy.js`; the chat file route now uses the helper.
+- Added three tests for path traversal rejection, current/legacy URL matching plus participant requirement, and requesting-user scoping. All three passed in an isolated Node.js run; branch read-back confirms the route integration.
+- Alongside the five chat relationship policy tests, eight focused policy unit tests now exist. These are not database/HTTP/file-system integration tests; upload content validation and full protected download behavior remain unverified.
