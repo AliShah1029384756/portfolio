@@ -247,3 +247,37 @@ Do not force every label into a personal project. Do not ask the owner to recove
 - Wireshark, Cisco Packet Tracer and Cisco tools are categorized under networking; Proteus under circuit simulation; ADXL345, nRF24L01 and Arduino under embedded/electronics hardware.
 - The existing hand-gesture controller evidence remains **student-guided/mentorship context**. The user's exposure and guidance are recognized without changing student authorship into personal ownership.
 - No specific network topology, packet-capture result, circuit design or hardware performance result is invented.
+
+
+## Step 2 progress — Batch 5: Developer Environments & Learning Platforms (25 December 2026)
+
+**Classification principle:** All entries below are owner-confirmed. The list separates development environments and technical frameworks from learning/practice resources. Unspecified project details remain unspecified; they are not treated as evidence against the user's confirmation.
+
+| Tools-page label | Technology category / use | Evidence / context | Public-profile treatment |
+|---|---|---|---|
+| Visual Studio Code (VS Code) | Code editor / development environment | Owner-confirmed use; exact repositories and extensions are not fully mapped in this batch. | Record development-environment use; do not infer specific extensions or advanced IDE workflows. |
+| Anaconda | Python distribution and environment management | Owner-confirmed use; exact environment configuration and project mapping are unspecified. | Record Python environment/tooling exposure. |
+| Code::Blocks | C/C++ IDE | Owner-confirmed use; exact coursework or project mapping is unspecified. | Record C/C++ development-environment use. |
+| Electron | Desktop application framework | Owner-confirmed use; exact app/project attribution is unspecified. | Record framework exposure without claiming a published desktop application. |
+| Pygame | Python game-development library | Owner-confirmed use; exact game/project mapping is unspecified. | Record game-development library exposure; do not invent a shipped game. |
+| Lex & Yacc | Compiler construction / lexical and parser-generation tools | Owner-confirmed use; exact compiler coursework or grammar implementation is unspecified. | Record compiler-tool exposure without claiming a production compiler. |
+| Dev-C++ | C/C++ IDE | Owner-confirmed use; exact coursework or project mapping is unspecified. | Record C/C++ development-environment use. |
+| Visual Studio | Integrated development environment | Owner-confirmed use; exact language, workload and project mapping are unspecified. | Record IDE use without inferring a particular .NET/C++ specialization. |
+| Jupyter Notebook | Interactive notebook environment | Owner-confirmed use; exact notebooks and project mapping are unspecified. | Record notebook-based development/learning exposure. |
+| GNU Octave | Numerical computing environment | Owner-confirmed use; exact scripts or assignments are unspecified. | Record numerical-computing tool exposure. |
+| EMU8086 | 8086 assembly language emulator / learning environment | Owner-confirmed use; exact assembly exercises are unspecified. | Record low-level programming learning exposure. |
+| NASM | Netwide Assembler | Owner-confirmed use; exact assembly programs and target architecture details are unspecified. | Record assembler exposure; do not imply professional systems programming. |
+| Google Colab | Hosted Python notebook environment | Owner-confirmed use; exact notebooks and project mapping are unspecified. | Record cloud notebook use; no claim of a particular deployed model. |
+| GeeksforGeeks | Programming and computer-science learning resource | Owner-confirmed use; exact articles or practice topics are unspecified. | Classify as a learning resource, not a development tool. |
+| Programiz | Programming tutorials and learning resource | Owner-confirmed use; exact courses or exercises are unspecified. | Classify as a learning resource, not a development tool. |
+| W3Schools | Web-development learning resource | Owner-confirmed use; exact tutorials or exercises are unspecified. | Classify as a learning resource, not a development tool. |
+| LeetCode | Programming practice / problem-solving platform | Owner-confirmed limited use; preserve the limited-use qualifier. Exact problem count, topics and activity are unspecified. | Record limited practice exposure only; do not imply competitive-programming proficiency. |
+| Replit | Online IDE / cloud coding environment | Owner-confirmed use; exact projects and collaboration workflows are unspecified. | Record online development-environment use. |
+| OnlineGDB | Online compiler and debugger | Owner-confirmed use; exact languages and exercises are unspecified. | Record online compilation/debugging exposure. |
+
+### Batch 5 outcome
+
+- **19/19 entries recorded as owner-confirmed use.**
+- Development environments/frameworks, programming/compilation tools, notebook platforms and learning resources are categorized separately.
+- LeetCode remains explicitly **limited use**.
+- No unsupported project attribution, proficiency level, problem count, shipped application or deployment claim has been added.
