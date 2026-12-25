@@ -935,3 +935,13 @@ No item is marked complete until its fix is committed and the relevant verificat
 1. Verify deployment/source-of-truth configuration for the two 3D portfolios and friend portfolio.
 2. Verify GitHub Pages workflow state and deployed content for school and TACO DE PARIS; distinguish source readback from live browser QA.
 3. Reconcile remaining university archive child projects and collection relationships against the 46-entry registry.
+
+## University archive reconciliation batch 03 — 25 December 2026
+
+- Source checked: `university-course-projects/README.md` and recursive default-branch Git tree.
+- README project index: **16 entries**; current project folders: **16**; all 16 map to existing canonical record files.
+- No standalone repository count change and no duplicate child records created.
+- Four clearly related archive copies map to standalone repositories: ECommerce Website, P2P Communication System, Compiler Project and Bus Schedule Optimizer.
+- Computer Networks multiplayer chess and Chess Game remain separate until identity/history review. Snake Game remains explicitly attributed third-party source and excluded from personal authorship claims.
+- Individual/team contribution evidence remains unknown in multiple coursework records; the AI DOCX report has not yet been inspected. Runtime/build/database QA is not implied by this reconciliation.
+- Detailed mapping and next steps: `docs/repositories/university-course-projects.md`.
