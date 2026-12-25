@@ -845,3 +845,10 @@ No item is marked complete until its fix is committed and the relevant verificat
 
 - The public Inventory Management coursework repository contains two tracked sample-record files with names, contact details, location and a health-related field. Their synthetic/real status is unknown. No values are copied into this archive.
 - Do not claim the repository is privacy-clean until the owner confirms whether the records are synthetic. If real or uncertain, replace them with clearly synthetic fixtures and separately consider history cleanup.
+
+
+### P0 follow-up — AutiSmart key-log mitigation and Inventory data blocker (25 December 2026)
+
+- Personal AutiSmart: removed logging of the first six and last four characters of the Groq API key from `backend/services/gemini.service.js`; environment-based secret loading remains. Read-back verified. Team FYP copy was inspected but not changed.
+- Inventory Management System: read-only review found person-like contact/location/health fields and password-like values in two tracked data files. Synthetic-vs-real status is unknown; files remain untouched pending owner confirmation. Treat any active/reused password-like values as compromised and rotate them.
+- SEC-05 remains partially mitigated, not closed. SEC-10 remains P0 and blocks a privacy-clean claim for the coursework repository.
