@@ -291,7 +291,9 @@ Do not force every label into a personal project. Do not ask the owner to recove
 |---|---|---|---|
 | Adobe Photoshop | Image editing and raster-graphics software | Owner-confirmed use; exact design files and project attribution are not mapped in this record. | Record image-editing exposure; do not infer professional graphic-design specialization. |
 | Adobe Illustrator | Vector-graphics and illustration software | Owner-confirmed use; exact vector assets and project attribution are not mapped in this record. | Record vector-design exposure; do not infer a professional brand-identity portfolio. |
-| Microsoft Office | Productivity software suite | Owner-confirmed use; specific applications and task depth are not exhaustively mapped here. | Retain as general productivity-suite familiarity; list individual applications only where separately established. |
+| Microsoft Word | Word processing and document creation | Owner-confirmed use; previously identified as part of the user's Microsoft Office use. Exact document types and project mapping are not exhaustively recorded. | List Word individually as an owner-confirmed application. |
+| Microsoft Excel | Spreadsheet and data handling | Owner-confirmed use; also separately recorded for Excel/CSV analysis. Exact formulas, datasets and analysis depth are not exhaustively mapped here. | List Excel individually; distinguish general spreadsheet use from advanced BI claims. |
+| Microsoft PowerPoint | Presentation authoring | Owner-confirmed use; previously identified as part of the user's Microsoft Office use. Exact presentations and project mapping are not exhaustively recorded. | List PowerPoint individually as an owner-confirmed application. |
 | Repository navigation | Software-development workflow capability | Owner-confirmed practice; supported by ongoing work across GitHub repositories and the central documentation system. | Record practical repository-navigation workflow; not a standalone software product. |
 | File inspection & editing | Development and documentation workflow | Owner-confirmed practice; exact file types and tasks vary across repository and documentation work. | Record practical file-handling workflow; do not infer specialist tooling beyond separately confirmed tools. |
 | Code review | Software engineering workflow | Owner-confirmed practice; project-specific review scope and formal review process are not quantified here. | Record code-review exposure; avoid claiming formal enterprise review ownership. |
@@ -314,3 +316,8 @@ Do not force every label into a personal project. Do not ask the owner to recove
 - Adobe Photoshop and Illustrator are classified as design software; Microsoft Office as productivity software; the remaining entries as development, analysis, AI or project workflows/capabilities.
 - No unsupported client deliverable, design portfolio, KPI result, dashboard deployment, research publication, certification or proficiency rating is claimed.
 - The original 87-label triage queue is now classified across Batches 1–6. This completes the owner-confirmation classification pass; it does not automatically promote every item to an advanced public skill or project-specific technology association.
+
+
+### Microsoft Office application-level clarification
+
+The broad Microsoft Office suite label has been expanded into its three previously identified, owner-confirmed applications: **Word, Excel and PowerPoint**. Other Microsoft 365/Office products (such as Outlook, Access, OneNote, Publisher, Visio and Teams) are not automatically included merely because they belong to the suite; add them individually only when the owner confirms their use. Keep the Tools page focused on software/platforms, while capabilities such as document writing, spreadsheet analysis and presentation design belong on the Skills page.
