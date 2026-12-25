@@ -246,3 +246,14 @@ Inspected complete recursive tree, README, root/backend/frontend manifests and l
 
 ## Verification boundary
 Source-level audit completed; repository README and central record reviewed. No source code changed. No runtime, database, API, build, lint, AI-provider, email/SMS, security penetration, browser/mobile or accessibility tests were executed.
+
+## Security follow-up — 25 December 2026
+
+Reviewed the current FYP server, child routes/controller/service, auth/role middleware and assessment routes. Additional source-backed findings:
+
+- **Expert access is broader than the stated assignment model:** `GET /api/caregiver/all-children` allows any authenticated expert/admin and calls `getAllChildren()`, which returns all child records. For individual child reads, stats, activities and reports, the controller passes `caregiverId = null` for every expert/admin; `getChildById()` then fetches by ID without checking an approved expert-caregiver assignment. This exposes cross-caregiver child data to any expert account unless another uninspected control intervenes.
+- Child routes rely on controller/service checks rather than a route-level ownership middleware. Each route and associated result/report path needs object-level authorization tests, especially expert access and assessment result submission/history.
+- The FYP server's current MongoDB failure logging reports only whether the URI is set and explicitly avoids printing the URI value. This is safer than the personal experimental repository's current source; do not conflate their findings.
+- The FYP child profile model contains DOB, diagnosis, special needs, notes and image reference. This remains sensitive child data; use synthetic data until authorization, consent, retention/deletion and deployment controls are verified.
+
+No source code was changed. Static review only; no exploit attempt, database test or runtime authorization test was performed. Priority: enforce approved expert assignment checks consistently for child lists, individual reads, stats, activities, reports, assessments and result history; then verify with caregiver/expert/admin test accounts and synthetic child records.
