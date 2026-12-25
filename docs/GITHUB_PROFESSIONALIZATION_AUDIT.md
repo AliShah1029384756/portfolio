@@ -359,3 +359,11 @@ This first register combines source-backed repository inspection, existing proje
 - All four unit tests passed in an isolated Node.js run of the committed test logic; GitHub source read-back verified the committed files and route integration.
 - Evidence scope is limited to the pure middleware policy. It is not an Express integration test, JWT test, child ownership/database test, or deployment test. Continue broader synthetic-data API regression before merge.
 - PR #2 remains draft and unmerged.
+
+
+### EduConnect — first automated security-policy test slice (25 December 2026)
+
+- Added `npm test` with Node's built-in test runner; no third-party test dependency.
+- Extracted and tested the public signup role policy (student-only) and optional first-admin environment configuration validation.
+- Five unit tests passed in an isolated Node.js run: student-only public role; bootstrap omitted; valid normalized bootstrap config; partial config rejection; short password rejection. GitHub read-back confirms the branch files and wiring.
+- This does not test the Express signup/signin routes, JWT issuance/verification, bcrypt password verification, admin-only endpoints or process startup. Keep PR #1 draft pending integrated tests.
