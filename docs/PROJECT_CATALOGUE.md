@@ -419,3 +419,11 @@ This is an initial coverage map of the 40 live owner repositories against the ar
 - Updated Inventory Management's catalogue status to include the owner-confirmed synthetic fixtures and current-tree remediation, while retaining compile/runtime, plain-text password and Git-history limitations.
 - Removed Personal AI Agent, Student Result Calculator and the personal AutiSmart experiment from the "not represented in the original 46-entry snapshot" additions list because each already has an original catalogue row. Student Learning Agent remains as a genuinely additional entry.
 - Cross-checked all 46 numbered master-catalogue rows against the current `docs/repositories/` directory. Every referenced record filename exists. This verifies file presence only—not record completeness, project source correctness, attribution or runtime behavior.
+
+## New independent learning deliverable — 25 December 2026
+
+| Project | Source / delivery | Canonical record | Status / evidence boundary |
+|---|---|---|---|
+| NEXORA — Shopify Storefront Learning Project | Shopify trial store; public portfolio case study: [NEXORA](https://github.com/AliShah1029384756/AliShah1029384756/blob/main/projects/nexora.html) | [nexora-shopify-storefront.md](repositories/nexora-shopify-storefront.md) | **Documented:** fictional, unpublished storefront; 15 sample products, two collections, five-item main menu and customized Horizon theme. Visual QA and user-operated product/menu practice remain pending. Not a commercial store. |
+
+NEXORA has no separate owner GitHub repository and therefore does not change the 40-repository account inventory. It is a distinct hosted-platform learning deliverable and is added to the project catalogue without inflating the repository count.
