@@ -39,7 +39,8 @@ A file-based C++ console application with Administrator, Shopkeeper and Customer
 - Both current repository README files document this local-only setup and no default credential.
 - File-based storage and local coursework workflows are not a production inventory backend.
 - The tracked `customer.txt` and `shopkeeper.txt` files were confirmed by the owner as dummy data. The current tree now contains clearly synthetic fixtures with reserved `example.com` email addresses and non-personal placeholder contact/address values. Older commits may retain the former dummy rows; history cleanup is separate and has not been performed.
-- Environment-based credential comparison is still basic coursework authentication, not production security.
+- Customer and shopkeeper passwords are currently stored in plain text in the local text files and compared directly during sign-in. This is confirmed in `IMS.cpp`; do not use real accounts or real/reused passwords.
+- Administrator credentials are environment-configured, but customer/shopkeeper authentication is not production-secure. Password hashing and a compatible storage-format migration have not been implemented.
 - Build/runtime correctness and data-file recovery behavior remain unverified.
 
 ## Browser preview boundary
@@ -84,3 +85,10 @@ The portfolio demo uses fictional data and local in-memory state. It does not ex
 
 
 - 2026-12-25 — Source-level fixture compatibility check: both deserializers expect 11 pipe-delimited fields; the new synthetic rows preserve that shape. Runtime validation remains outstanding.
+
+
+## Password-storage source review — 25 December 2026
+
+- `Person::toStorageRow()` serializes the password field directly into each customer/shopkeeper record; `fromStorageRow()` reads it back, and sign-in compares the entered password directly with the stored value.
+- The checked-in records are synthetic, but this storage design would expose real user passwords if real accounts were used. Treat this as a coursework-only implementation and never populate it with real credentials.
+- A future fix needs a deliberate password-hashing approach and migration plan for existing text records, followed by compile/runtime tests. No untested authentication rewrite was made in this pass.
