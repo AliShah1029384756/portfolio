@@ -47,3 +47,15 @@ Include only under a clearly labelled student-built / guided-work section. It de
 ## Relationships
 - Part of the wider student-project and mentorship showcase.
 - Portfolio case study and demo are presentation assets, not separate projects.
+
+## Additional static source review — 2026-12-25
+
+Reviewed the current student-owned `index.html` implementation.
+
+- The calculation path checks that at least one subject exists and validates finite positive maximum marks plus obtained marks within the subject maximum. Individual subject pass/fail is calculated separately from the overall grade.
+- Saved student records are persisted in browser localStorage. The save/list/report paths parse stored JSON without a protective try/catch or schema migration, so malformed or manually edited storage can prevent records from rendering or being saved.
+- Storage writes are not consistently guarded against quota/security exceptions. Record IDs use `Date.now()`, so rapid saves can theoretically collide.
+- Student names and other saved record values are inserted into DOM table cells using `textContent` in the inspected records list, while subject names are HTML-escaped in the result breakdown. This is a positive output-encoding choice in those paths.
+- The calculator's grade thresholds and 40% per-subject pass policy are implementation choices, not a verified school/board policy. Institutions must configure or confirm their own grading rules before using it for official decisions.
+
+**Attribution boundary remains unchanged:** External student-owned project; exact user contribution is unknown and must not be described as sole authorship. **Verification boundary:** Static source review only; no browser, numeric regression, print/PDF or storage-corruption tests were run.
