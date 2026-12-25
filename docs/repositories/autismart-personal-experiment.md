@@ -124,3 +124,29 @@ Additional route/service review confirmed these concrete risks in the personal r
 - Email configuration logs the email account and a suffix of the SMTP password. Although masked, avoid credential-derived debug output in production logs.
 
 No source code was changed in this follow-up. These are static source findings, not penetration-test results. Immediate priorities: stop logging the MongoDB URI; enforce approved-contact authorization for REST and Socket.IO chat; protect uploaded files; and add Flask upload/auth/rate limits. Use synthetic data only until a complete child-data privacy, consent, retention, deletion and access-control review is completed.
+
+
+## Security remediation — Fast-track Batch 1 (25 December 2026)
+
+Working branch: `security/batch-01-autismart` (19 commits ahead of `main` at the time of review).
+
+### Changes implemented on the working branch
+- Backend startup requires a unique `JWT_SECRET` of at least 32 characters.
+- MongoDB connection failure logs no longer print the raw URI, raw error object or stack trace.
+- Email configuration no longer logs the email account or SMTP password suffix; TLS certificate verification is no longer disabled.
+- The hard-coded `admin@autismart.com / Admin@123` bootstrap was replaced with `AUTISMART_ADMIN_EMAIL` and `AUTISMART_ADMIN_PASSWORD` configuration. The script refuses a weak/missing password and avoids silently treating a non-admin email account as an administrator.
+- Added a shared `canCommunicate` check requiring an approved caregiver–expert relationship. It is enforced for REST message history, sending, read receipts, and Socket.IO message/typing events.
+- Removed the public static chat-upload mount. A private attachment endpoint now checks that the authenticated user is a sender or receiver in the message record before serving the file. The frontend retrieves attachments using its authenticated API client; old `/uploads/chat/...` records are resolved through the protected endpoint.
+- Added `backend/.env.example` and updated backend setup and security documentation.
+
+### Remaining risks / not included in this fix batch
+- Flask `/predict` still requires authentication, upload-size/content validation and rate limiting before public exposure.
+- Production CORS allowlist, database connection-failure startup behavior, and full role/object authorization across all child-related routes still need review.
+- Chat upload middleware still trusts client-supplied MIME metadata; file-signature validation and malware scanning remain separate work.
+- Consent, data retention/deletion, Firebase storage rules, exported reports and complete child-data privacy review remain open.
+- No runtime, build, automated regression, browser, mobile or penetration tests have been run. The Vercel check was pending at the last status check; no deployment success is claimed.
+- Git history was not rewritten. If the previous default admin credentials were ever used in a live database, rotate/remove that existing account separately. The code change does not modify existing database records.
+
+The final team repository `Fyp-Autismart` was not modified. Keep this personal experimental project separate from the collaborative FYP.
+
+**Verification boundary:** working-branch files were fetched and read back; the branch compares as 19 commits ahead and 0 behind main. This is source-level remediation evidence only, not proof of successful runtime behavior or production readiness.
