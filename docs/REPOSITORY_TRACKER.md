@@ -826,3 +826,10 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Added reusable public-safe short, AI-focused and frontend/product-focused summaries for later CV/LinkedIn/portfolio tailoring.
 - Preserved public safeguards: BSCS graduate status; no public grades/CGPA; PL-300 coursework is not a certification; team/student/friend attribution remains explicit.
 - No public profile, CV, LinkedIn or live website content was changed in this phase. Publishing remains a separately verified later step.
+
+
+### P0 scan update — 25 December 2026
+
+- Targeted current-source review of the two AutiSmart repositories' LLM, server, email/SMS and authentication configuration found environment-based secret references and no high-confidence hard-coded token/credential pattern in the selected files.
+- Scope is deliberately limited; full current-file and history scanning, child-data privacy controls and endpoint authorization remain open. Do not mark SEC-05 or SEC-08 complete.
+- Public tracker current branch no longer contains private academic result values; older immutable commit history remains and history rewrite has not been authorized or performed.
