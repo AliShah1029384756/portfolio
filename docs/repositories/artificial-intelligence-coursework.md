@@ -36,3 +36,7 @@ The README states that this folder currently contains a document-based course su
 ## Change log
 
 - 2026-12-23 — Initial evidence-limited record created from the folder README and directory listing.
+
+### Source recheck — 25 December 2026
+
+The archive README still describes this as a document-only AI subject submission containing `AI Complete project.docx`; no runnable implementation is listed. The DOCX binary was retrieved, but its contents could not be reliably extracted in this review. Therefore its topic, methods, algorithms, dataset, findings, references, academic term and team members remain unverified. Do not infer an AI model/product or personal implementation from the folder title. Next step is a readable report export or page-by-page inspection, followed by attribution verification.
