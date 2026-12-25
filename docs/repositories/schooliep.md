@@ -84,3 +84,19 @@ All domain routes require JWT Bearer token through authenticate.
 
 ## Verification status
 Source inspection completed. README, API reference and phase report corrected; central audit, tracker, catalogue and stack index updated. Application source unchanged. No runtime, database, API, security, browser, mobile or accessibility tests performed.
+
+
+## Security scope decision — 25 December 2026
+
+No application source changes were made during the remediation pass. The current backend has JWT verification middleware but no user model, login/token-issuing route, role system, school-tenancy model or record-ownership rules. All domain routes accept any token signed with the configured secret, and their handlers do not scope records to a school or user. The frontend remains a disconnected visual shell with no authentication flow or API integration.
+
+**Decision:** do not invent roles, token claims or school-ownership rules as a quick patch. SchoolIEP remains an academic prototype and must use fictional/synthetic records only. Do not enter real student, disability, IEP, parent or progress data.
+
+A real access-control implementation needs an explicit product decision covering:
+1. Who creates users and issues JWTs.
+2. Which roles exist (for example school administrator, teacher, specialist, parent) and what each role may do.
+3. How users are scoped to a school.
+4. Which records each role can read/create/update/delete, including parent-to-student relationships.
+5. How existing records are migrated to normalized Student–IEP relationships.
+
+This is a requirements/design gate, not a reason to turn a small academic prototype into a production system prematurely. No runtime/security tests were run.
