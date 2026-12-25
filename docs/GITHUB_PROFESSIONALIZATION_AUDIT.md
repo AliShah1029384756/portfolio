@@ -367,3 +367,10 @@ This first register combines source-backed repository inspection, existing proje
 - Extracted and tested the public signup role policy (student-only) and optional first-admin environment configuration validation.
 - Five unit tests passed in an isolated Node.js run: student-only public role; bootstrap omitted; valid normalized bootstrap config; partial config rejection; short password rejection. GitHub read-back confirms the branch files and wiring.
 - This does not test the Express signup/signin routes, JWT issuance/verification, bcrypt password verification, admin-only endpoints or process startup. Keep PR #1 draft pending integrated tests.
+
+
+### Personal AutiSmart — chat relationship unit test slice (25 December 2026)
+
+- Added `backend/services/chatAccessPolicy.js` and five Node built-in tests; `chat.service.js` now delegates its approved caregiver–expert relationship decision to this pure helper after database user lookup.
+- Five tests passed in an isolated Node.js run: approved relationship in both directions, pending/rejected denied, wrong expert ID denied, and same/missing/unrelated-role pairs denied. Branch source read-back confirmed the wiring.
+- These are policy unit tests, not MongoDB/Express/Socket.IO integration tests. Protected attachment access and the remaining chat event/upload cases still need integration coverage. PR #3 remains draft.
