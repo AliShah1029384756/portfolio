@@ -66,3 +66,14 @@ Useful as a mentored introduction to Python web apps, computer vision libraries,
 ## Change log
 
 - 2026-12-23 — Initial record created from the original repository README and source tree.
+## Focused source re-audit — 25 December 2026
+
+Re-read `app.py`, `static/script.js`, `templates/index.html` and the requirements file. Additional confirmed findings:
+- Flask's upload limit is set to 10 MB, and the upload route checks filename extension and verifies that OpenCV can decode the bytes. This is stronger than trusting the extension alone, but there is no authentication or rate limiting on either analysis endpoint.
+- The camera-frame endpoint accepts base64 image data from JSON and performs image decoding and DeepFace inference on every accepted request. The same 10 MB request cap applies at Flask level, but repeated requests can still impose significant CPU/GPU workload.
+- Both endpoints return the raw exception string in JSON responses, which can expose implementation or environment details. Prefer a generic client message and keep diagnostic detail in server logs.
+- The application starts with `debug=True` and binds to `127.0.0.1`; this is a local development configuration, not a production deployment setup.
+- The frontend sends camera frames every 1.5 seconds while a request is in progress, using a `busy` guard to prevent overlapping camera-frame requests. The camera stream is stopped on explicit stop and `beforeunload`.
+- The model output is an estimate of visual expression patterns, not reliable evidence of a person's internal emotional state. Do not use it for consequential decisions about people.
+
+No source files were changed. Static review only; DeepFace inference, upload limits, camera behavior, privacy retention and model accuracy were not tested.
