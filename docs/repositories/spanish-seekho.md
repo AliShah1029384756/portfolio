@@ -203,3 +203,14 @@ Inspected on 23 December 2026:
 - A1 practice and Spain Life route inventory, Word Explorer route.
 
 This was a repository/source/documentation audit, not a live browser, Android, accessibility, pedagogical, privacy or offline certification. No Spanish Seekho application source was changed during this portfolio documentation pass.
+
+
+## Service-worker precache inventory spot-check — 2026-12-25
+
+Reconciled the current sw.js precache list against the recursive Git tree.
+
+- The service worker currently declares 195 precache paths; all 195 corresponding paths exist in the current repository tree. No missing precache target was found in this static comparison.
+- The install handler uses cache.addAll(FILES). This is an all-or-nothing installation step: if any listed resource fails to fetch during installation, the new service worker may fail to install rather than caching only the available subset.
+- This source check establishes path existence in Git, not successful HTTP responses from GitHub Pages, successful service-worker installation, cache quota sufficiency, offline navigation or update recovery on Android.
+
+**Verification boundary:** Static path reconciliation only; no live fetch, browser install, offline test or update simulation was run. No application source changed.
