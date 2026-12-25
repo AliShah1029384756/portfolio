@@ -876,3 +876,11 @@ No item is marked complete until its fix is committed and the relevant verificat
 
 
 - Inventory Management System follow-up: inspected the C++ customer/shopkeeper deserializers and confirmed the new synthetic fixtures preserve the required 11-field pipe-delimited row shape. This is source-level compatibility review only; build/runtime QA and Git-history review remain open.
+
+
+### 25 December 2026 — Project catalogue reconciliation
+
+- Corrected the Personal AI Agent catalogue status to reflect its existing dedicated record; source/runtime verification remains pending.
+- Updated Inventory Management's catalogue state after the owner-confirmed synthetic fixture replacement.
+- Removed three duplicate additions-list mentions (Personal AI Agent, Student Result Calculator, personal AutiSmart experiment); retained Student Learning Agent as additional work beyond the original 46.
+- Checked all 46 numbered catalogue record references against the current `docs/repositories/` directory: all referenced files exist. This is a file-presence check, not a full project audit.
