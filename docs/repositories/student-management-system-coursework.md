@@ -46,3 +46,7 @@ The portfolio preview uses fictional sample records and browser-local storage. I
 ## Change log
 
 - 2026-12-23 — Initial record created from README and folder inventory.
+
+### Archive README cross-check — 25 December 2026
+
+The current archive README describes a C++ console application for student-record viewing, insertion and update, with a project report PDF. The separate browser preview is a sample-data adaptation, not the original executable. This source check does not establish individual/team authorship, course term, or successful runtime behavior; verify these before using it as personal achievement evidence.
