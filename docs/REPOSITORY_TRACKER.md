@@ -839,3 +839,9 @@ No item is marked complete until its fix is committed and the relevant verificat
 
 - Replaced the stale nested profile README at `01_Profile_and_Hubs/AliShah1029384756/README.md` with an explicit archive notice and links to the current GitHub profile, portfolio, CV and canonical master profile.
 - This removes old student-status wording, unsupported proficiency badges and unverified student/project metrics from the README presentation. Other historical HTML/assets in that folder remain untouched pending a separate page-by-page decision.
+
+
+### New P0 privacy finding — 25 December 2026
+
+- The public Inventory Management coursework repository contains two tracked sample-record files with names, contact details, location and a health-related field. Their synthetic/real status is unknown. No values are copied into this archive.
+- Do not claim the repository is privacy-clean until the owner confirms whether the records are synthetic. If real or uncertain, replace them with clearly synthetic fixtures and separately consider history cleanup.
