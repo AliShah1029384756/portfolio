@@ -280,3 +280,12 @@ Draft PR: https://github.com/AliShah1029384756/Fyp-Autismart/pull/2
 - Test cases cover caregiver pass-through, admin pass-through, expert HTTP 403, and missing/unknown role denial.
 - Four tests passed in an isolated Node.js run using the committed middleware/test logic. The changed files were read back from the GitHub branch.
 - Scope limitation: these are unit tests of the role gate, not full Express/JWT/database/ownership/assessment integration tests. No deployment or full regression pass is claimed.
+
+
+## Child access policy HTTP tests — 25 December 2026
+
+- Added `backend/tests/childAccessPolicy.integration.test.js` and root-level GitHub Actions CI.
+- GitHub Actions: **8/8 tests passed** — four policy unit tests and four Express HTTP middleware-harness tests.
+- The HTTP harness supplies a simulated authenticated role, then executes the real child access policy: expert denied with 403; caregiver/admin pass through; missing/unknown role denied.
+- This does not exercise production JWT verification, MongoDB, child ownership controllers, assessment endpoints or frontend dashboard behavior.
+- Temporary expert denial remains pending team review and a future explicit expert–child assignment model. Draft PR #2 remains open and unmerged.
