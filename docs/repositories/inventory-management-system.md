@@ -38,6 +38,7 @@ A file-based C++ console application with Administrator, Shopkeeper and Customer
 - The current source no longer contains a fixed default administrator login. It reads `IMS_ADMIN_USERNAME` and `IMS_ADMIN_PASSWORD` from local environment variables and denies administrator access when they are not configured.
 - Both current repository README files document this local-only setup and no default credential.
 - File-based storage and local coursework workflows are not a production inventory backend.
+- The tracked `customer.txt` and `shopkeeper.txt` files contain personal-looking sample fields (including contact and health-related information). Their authenticity is **Unknown — owner confirmation required**; do not assume they are synthetic. If they are real or uncertain, replace them with clearly fabricated fixtures and assess Git-history cleanup.
 - Environment-based credential comparison is still basic coursework authentication, not production security.
 - Build/runtime correctness and data-file recovery behavior remain unverified.
 
