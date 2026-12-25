@@ -18,11 +18,11 @@
 
 | # | Repository | Role | Current status | Next action |
 |---:|---|---|---|---|
-| 1 | `Fyp-Autismart` | Collaborative FAST-NUCES final-year flagship | **README + SOURCE AUDIT COMPLETE** | Runtime/build/lint, role/ownership, mobile and deployment QA pending |
-| 2 | `AutiSmart-Self-Test-` | Personal/experimental full-stack AI project | **SECURITY REMEDIATION BRANCH OPEN** | Review/merge after regression tests; Flask API auth/upload limits, CORS, DB startup behavior, ML artifact/provenance and child-data lifecycle QA remain |
+| 1 | `Fyp-Autismart` | Collaborative FAST-NUCES final-year flagship | **SECURITY MITIGATION + CI TESTS PASS; DRAFT PR OPEN** | Team review; real JWT/MongoDB/child-ownership and assessment integration tests pending |
+| 2 | `AutiSmart-Self-Test-` | Personal/experimental full-stack AI project | **SECURITY UNIT TESTS + CI PASS; DRAFT PR OPEN** | MongoDB/REST/Socket.IO/file-serving integration tests; Flask API auth/upload limits, CORS, ML artifact/provenance and child-data lifecycle QA remain |
 | 3 | `ClinicOS` | Therapy operations full-stack project | **README / API DOCS RECONCILED; SOURCE REVIEWED** | Auth integration, frontend workflows, authorization and runtime QA pending |
 | 4 | `SchoolIEP` | Education/IEP workflow full-stack prototype | **README / API / PHASE REPORT + CENTRAL AUDIT RECONCILED; VERIFIED** | Auth issuer, RBAC, frontend integration, data relationships, tests and runtime QA pending |
-| 5 | `EduConnect` | Student-support full-stack prototype | **SECURITY REMEDIATION BRANCH OPEN** | Review/merge after regression checks; persistence, email/reset, upload validation, CORS, authorization coverage and runtime QA remain |
+| 5 | `EduConnect` | Student-support full-stack prototype | **AUTH API TESTS + CI PASS; DRAFT PR OPEN** | Maintainer review; persistence, email/reset, upload validation, CORS, broader authorization and deployment QA remain |
 | 6 | `educore-open-learning-hub` | Public open-learning platform | **DOCUMENTED** | Freeze |
 | 7 | `fast-nuces-resources` | FAST-specific resource hub | **DOCUMENTED** | UI polish later; otherwise freeze |
 | 8 | `high-impact-student-projects` | Learning/impact content repository | **FROZEN** | Freeze |
@@ -1117,3 +1117,16 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - Added three Node built-in tests for simple/path-traversal filenames, current+legacy URL matching combined with sender/receiver participation, and scoping to the requesting user.
 - All three tests passed in an isolated Node.js run of the committed helper/test logic; GitHub read-back verified helper, test and route wiring.
 - Combined with the five chat relationship tests, the personal AutiSmart branch now has eight focused policy unit tests. They do not execute MongoDB, Express HTTP, Socket.IO, file serving or upload middleware. PR #3 remains draft and unmerged.
+
+
+## Security remediation regression-test progress — 25 December 2026
+
+Three security PRs remain open, draft and unmerged:
+
+- **EduConnect PR #1:** GitHub Actions passed **10/10 tests** — five real Express auth-route HTTP tests plus five security-policy unit tests. Covers student-only signup despite caller role injection, required fields, duplicate email, wrong-password signin, JWT verification and token-check endpoint.
+- **Fyp-Autismart PR #2:** GitHub Actions passed **8/8 tests** — four policy unit tests plus four Express HTTP middleware-harness tests. The harness simulates an already-authenticated role; it does not test production JWT verification, MongoDB, child ownership or assessment endpoints. Expert access remains temporarily blocked.
+- **Personal AutiSmart PR #3:** GitHub Actions passed **8/8 focused policy unit tests** — five approved chat relationship cases and three attachment filename/query policy cases. No MongoDB, REST/Socket.IO, file-system or upload end-to-end integration test has run.
+
+Each repository now has GitHub Actions CI running its backend `npm test` suite on pushes and pull requests. The local container lacked project dependencies, so the verified executions above are GitHub-hosted Actions runs, not local runs.
+
+**Next:** add safe synthetic-data integration coverage for personal AutiSmart chat authorization and protected downloads; test the FYP production JWT + database/ownership boundary; then expand EduConnect beyond auth endpoints. Do not merge these draft PRs without review.
