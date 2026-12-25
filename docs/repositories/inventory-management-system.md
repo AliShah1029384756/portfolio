@@ -71,3 +71,10 @@ The portfolio demo uses fictional data and local in-memory state. It does not ex
 - Administrator credentials are now read from local `IMS_ADMIN_USERNAME` and `IMS_ADMIN_PASSWORD` environment variables; access fails when they are not configured.
 - Removed the default credential disclosure from both repository README files and documented the local coursework-only configuration.
 - **Pending:** compile and test the updated C++ application, verify Windows/Visual Studio environment setup and confirm no default credential remains in any current tracked file. This is basic coursework authentication, not production security.
+
+
+## P0 data-file review — 25 December 2026
+
+- Read-only inspection of tracked `customer.txt` and `shopkeeper.txt` found person-like names, contact/location fields, a health-related field and password-like values. Exact values are not reproduced here.
+- Their synthetic/real status is unknown. Do not treat these as safe demo fixtures until confirmed. If real or uncertain, replace with clearly fabricated fixtures, remove contact/health values, assess Git-history cleanup, and rotate any password-like values that were ever used.
+- **Owner confirmation required before changing these files.** No data-file contents were modified in this pass.
