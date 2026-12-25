@@ -38,7 +38,7 @@ A file-based C++ console application with Administrator, Shopkeeper and Customer
 - The current source no longer contains a fixed default administrator login. It reads `IMS_ADMIN_USERNAME` and `IMS_ADMIN_PASSWORD` from local environment variables and denies administrator access when they are not configured.
 - Both current repository README files document this local-only setup and no default credential.
 - File-based storage and local coursework workflows are not a production inventory backend.
-- The tracked `customer.txt` and `shopkeeper.txt` files contain personal-looking sample fields (including contact and health-related information). Their authenticity is **Unknown — owner confirmation required**; do not assume they are synthetic. If they are real or uncertain, replace them with clearly fabricated fixtures and assess Git-history cleanup.
+- The tracked `customer.txt` and `shopkeeper.txt` files were confirmed by the owner as dummy data. The current tree now contains clearly synthetic fixtures with reserved `example.com` email addresses and non-personal placeholder contact/address values. Older commits may retain the former dummy rows; history cleanup is separate and has not been performed.
 - Environment-based credential comparison is still basic coursework authentication, not production security.
 - Build/runtime correctness and data-file recovery behavior remain unverified.
 
@@ -75,6 +75,9 @@ The portfolio demo uses fictional data and local in-memory state. It does not ex
 
 ## P0 data-file review — 25 December 2026
 
-- Read-only inspection of tracked `customer.txt` and `shopkeeper.txt` found person-like names, contact/location fields, a health-related field and password-like values. Exact values are not reproduced here.
-- Their synthetic/real status is unknown. Do not treat these as safe demo fixtures until confirmed. If real or uncertain, replace with clearly fabricated fixtures, remove contact/health values, assess Git-history cleanup, and rotate any password-like values that were ever used.
-- **Owner confirmation required before changing these files.** No data-file contents were modified in this pass.
+- Read-only inspection found person-like sample fields in `customer.txt` and `shopkeeper.txt`; exact values were not copied into this archive.
+- The owner confirmed the records were dummy data. Both files have since been replaced in the current tree with clearly synthetic demo fixtures, and both repository README files now state the demo-only boundary.
+- **Current-tree privacy concern: remediated.** Older Git commits may still contain the former dummy rows; history cleanup remains a separate, approval-gated decision.
+
+
+- 2026-12-25 — Owner-confirmed dummy records replaced with clearly synthetic fixtures; README boundaries and archive status updated. Plain-text password storage and Git-history review remain separate limitations.
