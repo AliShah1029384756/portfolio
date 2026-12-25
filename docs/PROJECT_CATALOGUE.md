@@ -28,7 +28,7 @@
 | 10 | CareBridge | carebridge | carebridge.md | **Initial source-backed record created; QA pending** | Review PHP security, admin protection and clinical/privacy boundaries |
 | 11 | BODY ATLAS | body-atlas | body-atlas.md | **Initial source-backed record created; QA pending** | Verify Flask/SQLite runtime and biology content accuracy |
 | 12 | AI Facial Expression Recognition | facial-expression | facial-expression.md | **Initial source-backed record created; QA pending** | Verify DeepFace/OpenCV runtime, privacy and model limitations |
-| 13 | Personal AI Agent | personal-ai-agent | personal-ai-agent.md | Missing detailed record | Inspect exact implementation; do not infer capabilities from name |
+| 13 | Personal AI Agent | personal-ai-agent | personal-ai-agent.md | **Separate canonical record exists; LangGraph/Groq implementation documented** | Verify current source, tool behavior, setup and runtime; do not infer capabilities beyond inspected implementation |
 | 14 | WordWise | wordwise | wordwise.md | **Initial source-backed record created; QA pending** | Verify API coverage, browser speech, PDF/OCR and mobile accessibility |
 | 15 | AI Smart IQ Analyzer | iq-test | ai-smart-iq-analyzer.md | **Initial source-backed record created; QA pending** | Review quiz logic; retain explicit non-psychometric limitation |
 | 16 | VisionSpeak — Student Project | visionspeak-student | visionspeak-student.md | **Evidence-limited record created; original source missing** | Recover student repository and verify implementation; keep separate from personal VisionSpeak |
@@ -41,7 +41,7 @@
 | 23 | University Banking System | banking | banking-system-os-simulation.md | Record exists / reconcile | Confirm individual contribution and build/runtime evidence |
 | 24 | E-commerce Website | ecommerce-web | ecommerce-website.md | Record exists / reconcile | Verify code, features and project scope |
 | 25 | E-commerce Database | ecommerce-db | ecommerce-database-desktop.md | Current-tree credential remediation applied | Credential history/rotation, compile/runtime and plain-text password limitations remain |
-| 26 | Inventory Management | inventory | inventory-management-system.md | Default credential removed from current source/docs | Compile/runtime and local environment setup verification pending |
+| 26 | Inventory Management | inventory | inventory-management-system.md | **Current-tree admin default removed; synthetic fixtures verified; source record updated** | Compile/runtime and local environment setup remain pending; customer/shopkeeper passwords are still stored in plain text; older Git history not scrubbed |
 | 27 | Operations Research | operations-research | operations-research-algorithms.md | Record exists / reconcile | Numerical/algorithmic correctness validation pending |
 | 28 | Probability & Statistics | probability | probability-valorant-analysis.md | Record exists / reconcile | Confirm dataset provenance, group attribution and reproducibility |
 | 29 | Retail Management | retail | retail-management-system.md | Current-tree credential remediation applied | Credential history/rotation, compile/runtime and plain-text password limitations remain |
@@ -70,9 +70,7 @@ Add these as separate records only after confirming their canonical repository, 
 - TACO DE PARIS Website 02 — separate website design within the existing restaurant website repository.
 - Arcade Lab and its individual games — document the arcade as a product/hub, and each substantial standalone game separately where it has its own meaningful scope.
 - ALI — Beyond the Screen 3D profile website — documented separately in `repositories/ali-beyond-the-screen-3d-profile.md`; distinct from the older 3D portfolio.
-- Personal AI Agent and Student Learning Agent — now documented as separate LangGraph/Groq projects with different audiences/interfaces.
-- Student Result Calculator — student-owned external project; portfolio preview/case study are presentation assets, not original ownership.
-- Personal AutiSmart experimental repository — documented separately from the team FYP in `repositories/autismart-personal-experiment.md`.
+- Student Learning Agent — separately documented from the Personal AI Agent; the two LangGraph/Groq projects have different audiences/interfaces.
 - Any other newly created websites, games, applications, APIs, or experiments.
 
 ## Completion checklist
@@ -91,7 +89,7 @@ Add these as separate records only after confirming their canonical repository, 
 
 ## Additional known work beyond the original 46-entry registry
 
-These items were identified from active repositories, live URLs and recent project work. Add them to the canonical catalogue and create individual records where they represent distinct deliverables. A shared repository does not mean a shared project record.
+These items were identified from active repositories, live URLs and recent project work. Register each distinct deliverable once; items already present in the original 46-entry catalogue are not repeated here. A shared repository does not mean a shared project record.
 
 ### Client, friend and community deliverables
 
