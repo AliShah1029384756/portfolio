@@ -104,3 +104,9 @@ Dependency declarations do not prove every Firebase/Twilio/PDF/email feature is 
 
 ## 11. Verification boundary
 Source-level audit completed. README and central record updated. No application source code changed. No runtime, model inference, database, email, SMS, Groq, Firebase, mobile, accessibility or penetration tests performed.
+
+
+## Security follow-up — 25 December 2026
+
+- Removed partial Groq API key disclosure from startup logs in `backend/services/gemini.service.js`; the key remains environment-configured. Read-back verified after commit.
+- This does not complete the broader sensitive child-data privacy/security review. API authorization, upload validation, storage rules, consent, retention, deletion, logging and synthetic-data end-to-end testing remain outstanding.
