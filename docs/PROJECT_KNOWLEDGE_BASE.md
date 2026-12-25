@@ -29,7 +29,7 @@ Use this knowledge base to select projects for CVs, tailored resumes, the person
 - Keep distinct website variants in separate records when their purpose/scope differs, even if they share one repository.
 - Demos and case studies are linked presentation assets by default, not duplicate projects.
 
-## Documentation structure
+## Archive navigation
 
 - README.md — archive purpose and operating rules.
 - REPOSITORY_TRACKER.md — repository-level status and next action.
@@ -66,9 +66,9 @@ Each record should cover, where applicable:
 
 Use **Not applicable** only when a field genuinely does not apply. Use **Unknown — verify** when it may apply but evidence is missing. Distinguish tools used to build/test/deploy the project from technologies shipped in the product. Distinguish direct dependencies from transitive dependencies, installed packages from actually used packages, and confirmed stack items from inferred possibilities. Never add a tool simply because it is popular or expected for that project type. Maintain `TECHNOLOGY_STACK_INDEX.md` as a searchable cross-project index of verified technologies and tools.
 
-## Initial catalogue inventory
+## Historical catalogue discovery baseline
 
-The original portfolio's projects-data.js currently lists 46 entries. This is an inventory baseline, **not a claim that all 46 are separate, complete, independently authored, or equally portfolio-worthy projects**. Each must be reconciled against source repositories and the archive.
+The original portfolio's projects-data.js listed 46 entries. The table below preserves the **initial discovery-state notes from 23 December 2026** for historical context only; they are no longer current status. As of 25 December 2026, all 46 original catalogue rows have a resolvable detailed or relationship/disposition record file. This is record-file coverage, **not** proof that all 46 are separate, complete, independently authored, runtime-tested or equally portfolio-worthy projects. Use [PROJECT_CATALOGUE.md](PROJECT_CATALOGUE.md) and [REPOSITORY_TRACKER.md](REPOSITORY_TRACKER.md) for current status.
 
 | # | Project | Initial documentation status |
 |---:|---|---|
@@ -147,3 +147,12 @@ Whenever a new project or meaningful project update appears:
 The connected GitHub account inventory has been rechecked and contains **40 repositories (39 public, 1 private)**. The dated, repository-by-repository list is maintained in [REPOSITORY_TRACKER.md](REPOSITORY_TRACKER.md#verified-github-repository-inventory--24-december-2026). The older 31-repository tracker table is a historical status snapshot, not the current complete inventory. The 46-entry catalogue is a separate project-discovery worklist; repository count and distinct deliverable count must never be conflated.
 
 Arcade Lab documentation/source-audit coverage is closed at **28/28 game folders**, with parent audit and QA Master Register complete. Earlier intermediate batch counts are historical only. User-confirmed basic playability is separate from extended accessibility, edge-case and device QA.
+
+
+## Current reconciliation snapshot — 25 December 2026
+
+- **Owner repository inventory:** 40 repositories (39 public, 1 private) in the verified 24 December snapshot; see the dated table in `REPOSITORY_TRACKER.md`.
+- **Original catalogue:** 46/46 original rows now resolve to a detailed record or an explicit relationship/disposition record. Some entries represent collections, duplicate storage locations, external/student-owned work or third-party material rather than a distinct personal product.
+- **Skills and technologies:** `SKILLS_EVIDENCE_INDEX.md` and `TECHNOLOGY_STACK_INDEX.md` now include the source-backed Arcade Lab, AI agent, 3D profile, full-stack, computer-vision, coursework and external-attribution boundaries.
+- **Master profile:** `MASTER_PROFESSIONAL_PROFILE.md` is the canonical public-safe identity/experience/skills source; public CV, README and LinkedIn content must be reconciled against it before publishing.
+- **Outstanding priority:** P0 security/privacy history review and P1 live-device/runtime checks remain open. A documentation record does not certify a repository as secure or production-ready.
