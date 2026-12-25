@@ -175,3 +175,11 @@ The final team repository `Fyp-Autismart` was not modified. Keep this personal e
 - GitHub Actions: **8/8 focused unit tests passed** — five caregiver–expert relationship policy tests and three attachment filename/query policy tests.
 - These tests do not execute MongoDB queries, Express chat routes, Socket.IO, attachment file serving, upload middleware or Flask inference.
 - Synthetic-data database/API integration, upload validation and the wider child-data lifecycle review remain open. Draft PR #3 remains open and unmerged.
+
+
+## Chat upload policy coverage — 25 December 2026
+
+- Added `backend/services/chatUploadPolicy.js` for a shared allowlist of declared MIME types and the existing 20 MB maximum; `uploadChat.middleware.js` now uses it.
+- Added four tests for allowlisted types, disallowed types, file-size boundaries and missing/empty/oversized metadata.
+- GitHub Actions passed **12/12 tests** across all chat relationship, attachment policy and upload metadata tests.
+- MIME type is client-declared; this is not file signature/content validation. Actual multipart upload, database-backed download, malware scanning, REST/Socket.IO and Flask inference remain untested.
