@@ -62,3 +62,10 @@ A distinctive personal identity/portfolio experience that combines semantic prof
 ## Relationships
 - Older portfolio repository: [syed-muhammad-ali-naqvi](https://github.com/AliShah1029384756/syed-muhammad-ali-naqvi), documented separately in [portfolio-3d.md](portfolio-3d.md).
 - Central professional identity and portfolio source content should remain consistent with the master profile records.
+
+## Reconciliation update — 25 December 2026
+
+- Re-fetched the current repository README from `ali-3d-profile`; it still describes ALI — Beyond the Screen as an immersive, mobile-first 3D personal digital identity, with Next.js App Router, TypeScript, React Three Fiber/Three.js, responsive content-first layout, WebGL fallback and a six-stage roadmap.
+- The README's run/build instructions are `npm install`, `npm run dev`, `npm run typecheck` and `npm run build`; these instructions were read, not executed in this reconciliation.
+- Canonical identity remains separate from the older `syed-muhammad-ali-naqvi` portfolio. No repository merge or deletion is appropriate.
+- Deployment, mobile touch, low-end WebGL, accessibility, social preview and final content checks remain pending; no new release-readiness claim is made.
