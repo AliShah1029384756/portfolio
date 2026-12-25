@@ -103,3 +103,10 @@ Potential evidence for responsive restaurant websites, bilingual UI, menu data p
 | Build/package manager | No build step/package manager established | Root static files are served directly; package manifest not established by current record | — |
 
 **Tooling boundary:** This is a static front-end ordering experience with a WhatsApp handoff, not an online payment gateway or restaurant backend. Do not claim React, Node.js, a database or a specific IDE without separate evidence.
+
+## Reconciliation update — 25 December 2026
+
+- Re-fetched the current root README from the canonical repository. It still identifies the root website as Website 01 and describes static HTML/CSS/JavaScript, bilingual Spanish/English UI, cart/subtotal, pickup/delivery rules, WhatsApp handoff, SEO/social metadata and GitHub Actions syntax/hook checks.
+- README currently records the restaurant address, operating schedule, service rules and WhatsApp contact. These remain repository-documented values, not independently re-confirmed business operations.
+- Website 02 remains isolated in `website-02/`; Website 01 is not to be overwritten or merged.
+- No current browser/device journey, restaurant approval or workflow execution was performed in this source reconciliation. Existing runtime and stakeholder checks remain pending.
