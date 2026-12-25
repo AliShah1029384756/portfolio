@@ -38,8 +38,10 @@ The README identifies:
 
 - The archive was missing `Product_Form.cs` despite a project reference. A reconstructed code-behind was added and explicitly labelled as a compatibility repair, not recovered original author code.
 - The reconstructed form has not been validated against a live Oracle schema.
-- Other archived forms contain hard-coded database connection details. Credentials are intentionally not repeated here; rotate any credentials that may have been used outside local testing.
-- The inspected Seller login handler does not verify the entered password.
+- Current forms read the Oracle connection from local `ORACLE_CONNECTION_STRING`; checked-in `App.config` contains placeholder values only.
+- Admin login reads `COURSEWORK_ADMIN_USERNAME` and `COURSEWORK_ADMIN_PASSWORD` from the local process environment.
+- Seller login now checks both username and password. Seller passwords are still stored/compared in plain text; this is coursework-only, not production authentication.
+- Rotate/revoke any Oracle credential that was ever valid and inspect Git history; current-tree cleanup does not erase prior commits.
 - Do not present the application as secure production authentication or a production e-commerce platform.
 
 ## Browser preview boundary
@@ -48,10 +50,10 @@ The browser preview uses fictional data and local browser storage. It does not e
 
 ## Remaining verification
 
-1. Review and remove/rotate all exposed connection details before any execution.
+1. Confirm rotation/revocation of any previously valid Oracle credentials and inspect Git history.
 2. Configure a disposable Oracle database with the expected schema.
 3. Validate the reconstructed Product form and all CRUD handlers.
-4. Repair authentication and database parameter/connection handling.
+4. Validate the environment-based Admin/Seller authentication, parameter binding and connection lifecycle.
 5. Build with a compatible Windows/.NET/Oracle environment.
 6. Confirm group attribution and original coursework scope.
 
@@ -63,6 +65,7 @@ The browser preview uses fictional data and local browser storage. It does not e
 ## Change log
 
 - 2026-12-23 — Initial record created from README and source-repair notes.
+- 2026-12-25 — Reconciled original security cautions with current source remediation; credential history/rotation and runtime checks remain pending.
 
 
 ## Security remediation update — 24 December 2026
