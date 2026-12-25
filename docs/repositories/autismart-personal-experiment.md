@@ -128,7 +128,7 @@ No source code was changed in this follow-up. These are static source findings, 
 
 ## Security remediation — Fast-track Batch 1 (25 December 2026)
 
-Working branch: `security/batch-01-autismart` (19 commits ahead of `main` at the time of review).
+Working branch: `security/batch-01-autismart` (19 commits ahead of `main` at the time of review); draft PR: https://github.com/AliShah1029384756/AutiSmart-Self-Test-/pull/3.
 
 ### Changes implemented on the working branch
 - Backend startup requires a unique `JWT_SECRET` of at least 32 characters.
