@@ -250,3 +250,10 @@ This first register combines source-backed repository inspection, existing proje
 - Rechecked the current coursework sources for SEC-01 to SEC-03: Oracle connection strings are placeholders in checked-in config and are read from local environment variables; Admin credentials are environment-configured; Seller login compares username and password; Inventory Management reads local admin environment variables and has no fixed default login.
 - Corrected stale public documentation discovered during this pass: Retail Management README and central E-Commerce/Retail/Inventory project records now describe the current code rather than the earlier insecure implementation. Retail Seller passwords remain plain text and all three coursework apps still require build/runtime validation; previously valid Oracle credentials still require rotation/revocation and history review.
 - Removed private academic result values from the public `REPOSITORY_TRACKER.md`; the tracker now records only that private academic results are intentionally excluded.
+
+
+### Historical-content boundary — 25 December 2026
+
+- The current default-branch `REPOSITORY_TRACKER.md` was read back after removal of private academic result values and contains no such values.
+- GitHub search still returned an older immutable commit snapshot of the former tracker content. This is consistent with the earlier note that history was not rewritten; removing historical content would require a coordinated history rewrite/force-push and is **not authorized or performed** in this pass.
+- Treat the current branch as corrected, but do not claim the information is erased from public Git history. Decide separately whether a history scrub is necessary, with backup and collaborator/deployment impact review first.
