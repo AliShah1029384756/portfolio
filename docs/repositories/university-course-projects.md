@@ -52,3 +52,44 @@ Useful as an academic breadth archive; not intended to replace individual featur
 - **Formal ranking:** Not assigned under the central ranking framework; previous qualitative archive positioning is not a verified score.
 - **Remaining checks:** Reconcile folder inventory, project ownership/teamwork, course/semester metadata, individual standalone repositories and demo limitations.
 
+## Source reconciliation — University academic archive (25 December 2026)
+
+### Repository structure verified
+
+Re-fetched `university-course-projects/README.md` and the recursive default-branch tree. The archive index declares 16 coursework/archive entries; the current tree contains 16 corresponding top-level project folders. The README's “16 course projects” badge and folder inventory align.
+
+| Archive folder | Canonical record | Relationship / attribution boundary |
+|---|---|---|
+| Banking System | [banking-system-os-simulation.md](banking-system-os-simulation.md) | Academic OS/OOP project; standalone primary showcase is not confirmed in this mapping. Individual contribution still unknown. |
+| Inventory Management System | [inventory-management-system.md](inventory-management-system.md) | C++ OOP coursework; separate record includes synthetic sample-data remediation and plain-text password limitation. |
+| Student Management System | [student-management-system-coursework.md](student-management-system-coursework.md) | C++ coursework; browser demo is an adaptation, not the original executable. |
+| Discrete Project | [discrete-mathematics-project.md](discrete-mathematics-project.md) | Four C++ exercises; group label is in README, individual role unknown. |
+| ECommerce Database | [ecommerce-database-desktop.md](ecommerce-database-desktop.md) | C# WinForms/Oracle desktop coursework. |
+| Retail Management System | [retail-management-system.md](retail-management-system.md) | C# WinForms/Oracle coursework; source remediation recorded separately. |
+| ECommerce Website | [ecommerce-website.md](ecommerce-website.md) | Archive copy related to standalone `ecommerce-website` repository; standalone repository is primary technical showcase. |
+| P2P Communication System | [p2p-communication-system.md](p2p-communication-system.md) | Archive copy related to standalone `p2p-communication-system` repository; standalone is primary showcase. |
+| Computer Networks | [computer-networks-multiplayer-chess.md](computer-networks-multiplayer-chess.md) | Networked multiplayer chess coursework; separate from the other Chess Game folder. |
+| Chess Game | [chess-game.md](chess-game.md) | Separate multiplayer chess coursework record; do not merge with Computer Networks project without source/identity evidence. |
+| Compiler Project | [compiler-project.md](compiler-project.md) | Compiler-design coursework; standalone `compiler-project` repository is primary technical showcase. |
+| Operations Research | [operations-research-algorithms.md](operations-research-algorithms.md) | Algorithm collection; distinct from Bus Schedule Optimizer. |
+| Bus Schedule Optimizer | [bus-schedule-optimizer.md](bus-schedule-optimizer.md) | Archive copy related to standalone `bus-schedule-optimizer` repository. |
+| Probability Semester Project | [probability-valorant-analysis.md](probability-valorant-analysis.md) | Group R/Shiny analysis; exact individual contribution unknown. |
+| Artificial Intelligence Project | [artificial-intelligence-coursework.md](artificial-intelligence-coursework.md) | DOCX/report-only coursework artifact; report contents and authorship not yet verified. |
+| Snake Game | [snake-game-external-source.md](snake-game-external-source.md) | Third-party x86 Assembly source credited in its own header; not personal authorship or portfolio achievement. |
+
+### Reconciliation findings
+
+- The README's 16-entry project index matches the 16 project folders in the current tree.
+- All 16 folders now have a corresponding canonical archive record file. This is record coverage, not proof of 16 independently authored products or completed quality audits.
+- At least four folders have clearly related standalone repositories (ECommerce Website, P2P Communication System, Compiler Project, Bus Schedule Optimizer); their archive copies are not additional projects.
+- Computer Networks and Chess Game remain separate records; verify their distinct course scope/source history before any merge.
+- Snake Game is explicitly third-party credited source and excluded from personal project achievement claims.
+- Banking, Inventory, Student Management, Discrete, ECommerce Database, Retail Management, Operations Research, Probability and AI coursework still require individual contribution/assessment evidence where their records say “Unknown — verify”.
+- The current README says “Last verified: April 3, 2026”; the 25 December reconciliation verifies the README/tree relationship, not the accuracy of every historical course fact.
+
+### Next actions
+
+1. Inspect the Artificial Intelligence DOCX report before describing its subject, methods or outcome.
+2. Resolve the user's individual/team role for group-labelled coursework from available source/report evidence; do not guess.
+3. Keep runtime/build/database validation separate from archive mapping and record coverage.
+4. Review whether the separate Chess Game and Computer Networks multiplayer chess folders are distinct deliverables or historical copies before portfolio ranking.
