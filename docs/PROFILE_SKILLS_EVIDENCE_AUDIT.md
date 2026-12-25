@@ -1,0 +1,116 @@
+# Profile & Skills Evidence Audit
+
+> **Review date:** 25 December 2026  
+> **Scope:** public GitHub profile README, portfolio CV, Skills page, Tools & Technologies page, and their links to the canonical professional profile, skills evidence index, technology stack index, and source-backed project records.  
+> **Method:** compare public claims with current project records and documented implementation boundaries. A dependency declaration, student-owned project, or illustrative preview is not automatically personal implementation evidence.
+
+## Executive result
+
+The core professional positioning is supported: **full-stack software development, practical AI integration, healthcare/EdTech prototypes, computer-vision application integration, interactive frontend work, and CS teaching/mentorship**.
+
+The audit found several public claims that needed correction and a larger evidence-mapping gap in the Tools page.
+
+| Area | Result |
+|---|---|
+| Core positioning | Supported by multiple personal, collaborative and coursework records, with project boundaries |
+| GitHub profile README | Removed MySQL, SQLite and Firebase from the personal stack summary; retained supported core technologies |
+| CV | Removed unsupported RBAC/MySQL claims and clarified incomplete prototype authentication |
+| Tools page | Removed MySQL, SQLite and Firebase from the personal tool inventory; clarified student-guided hardware context |
+| Skills page | Broad capability categories align with evidence; hardware/mentorship boundary should remain visible |
+| Tools page evidence coverage | 144 visible technology/tool/method/capability labels; 57 have direct normalized text matches in the three central evidence indexes, while 87 still need a named project association or an explicit learning/mentorship classification |
+
+The 57/87 result is a **text-match triage**, not proof that all 87 labels are false. Some may be aliases, course tools, learning resources, or project evidence not yet indexed. Do not automatically delete them; map or reclassify them.
+
+## 1. Core professional capability crosswalk
+
+| Public capability | Canonical evidence | Safe wording / boundary |
+|---|---|---|
+| Full-stack web development | Fyp-Autismart, personal AutiSmart experiment, ClinicOS, SchoolIEP, EduConnect, REST API | Full-stack application development and prototypes; distinguish team role and incomplete integrations |
+| Frontend engineering | Spanish Seekho, TACO DE PARIS Websites 01/02, Bi’that website, small apps, ALI — Beyond the Screen | Responsive frontend development; HTML/CSS/JavaScript and selected React/Next.js projects |
+| Backend/API development | Node/Express routes, controllers and middleware in AutiSmart, ClinicOS, SchoolIEP, EduConnect and REST API | Node.js/Express API development; persistence, authentication and deployment differ by project |
+| Database/data modelling | MongoDB/Mongoose models in AutiSmart, ClinicOS and SchoolIEP; browser localStorage in Spanish Seekho and static apps | MongoDB/Mongoose and browser-storage integration; do not imply every prototype has complete persistence |
+| Authentication integration | JWT/bcrypt patterns in FYP, EduConnect, ClinicOS and SchoolIEP; Auth App signup/login + bcrypt tests | Authentication patterns in web prototypes; not production identity/security engineering or complete RBAC |
+| AI agent orchestration | Personal AI Agent and Student Learning Agent: LangGraph ReAct, Groq model configuration, tools and prompts | AI agent orchestration and LLM/tool integration; runtime, hosting and code-execution security remain unverified |
+| Computer-vision integration | VisionSpeak: Python, Streamlit, OpenCV, Ultralytics YOLO, local speech output | Computer-vision application integration (OpenCV/YOLO); do not claim validated accuracy or research-level model training |
+| Interactive browser development | Arcade Lab: 28 child-game source audits and READMEs, Canvas 2D, DOM, game loops, input and algorithms | Browser game development, Canvas 2D, JavaScript game logic and algorithmic problem solving; one collection/repository |
+| Interactive 3D frontend | ALI — Beyond the Screen: Next.js, React, TypeScript, Three.js, React Three Fiber and Drei | Interactive 3D web development; real-device/WebGL QA remains pending |
+| Analytics / BI learning | Owner-confirmed PL-300 coursework, Power BI, Power Query, DAX and Microsoft Fabric learning | Power BI coursework / BI learning; no PL-300 certification claim |
+| Shopify | NEXORA Admin readbacks: 15 sample products, two collections and five menu destinations; Horizon theme changes | Basic practical Shopify store setup and theme customization; fictional, unpublished trial store, not commercial operations |
+| Teaching / mentorship | Owner-confirmed CS teaching and hostel responsibilities; student project guidance | CS education, practical lab guidance and mentorship; keep student authorship separate |
+
+## 2. Ownership and evidence boundaries
+
+- **Collaborative FYP:** Fyp-Autismart is a team project. The documented personal role is Full-Stack Development & AI Integration; do not claim sole authorship of the whole system.
+- **Personal AutiSmart experiment:** separate repository and code lineage from the team FYP. Do not merge the two evidence sets.
+- **Student-owned / mentored projects:** SmartAttend AI, CareBridge, BODY ATLAS, Facial Expression Recognition, WordWise, AI Smart IQ Analyzer, Student Result Calculator, VisionSpeak Student and the hand-gesture hardware projects remain student work. The user's teaching/guidance role is not equivalent to personal implementation ownership.
+- **Hardware mentorship:** Hand Gesture Control Car / “NRF24L01 + ADXL345 Controller” is a student-guided STEM project. The known build context includes Arduino UNO, ADXL345, NRF24L01 wireless modules, L298N motor driver, motors, chassis and batteries. Do not present it as a personal product or as independent advanced embedded-systems expertise.
+- **Friend/client/community work:** Hussain Abbas portfolio, TACO DE PARIS and Bi’that school website must retain recipient/context and ownership boundaries.
+- **Third-party source:** Snake Game keeps its original credited authorship.
+
+## 3. Public claims corrected in this pass
+
+### GitHub profile README
+
+- Removed MySQL, SQLite and Firebase from the visual technology-icon list and the personal data/storage summary.
+- The current evidence associates MySQL with student-owned CareBridge, SQLite with student-built/mentored SmartAttend AI and BODY ATLAS, and Firebase only with declared AutiSmart dependencies whose active use is not confirmed.
+- Kept MongoDB/Mongoose and browser localStorage, which have personal/team project evidence.
+
+### CV
+
+- Removed **RBAC** and **MySQL** from the general technical skills list.
+- Replaced the ClinicOS “RBAC / multi-role access” claim with a source-accurate description: therapist profiles, sessions, treatment plans and progress workflows; backend login and ownership authorization remain incomplete.
+- Described the team FYP in terms of registration/login workflows and role-aware admin features rather than implying fully validated role-based authorization.
+- Replaced “end-to-end applications” with “full-stack applications and prototypes” to reflect documented integration and runtime gaps.
+- Removed the unverified “400+” EduCore resource count; the archive records a source discrepancy between 387 unique destinations and a 400+ repository description.
+
+### Tools & Technologies page
+
+- Removed MySQL, SQLite and Firebase from the personal tool inventory pending independent user-owned implementation evidence.
+- Clarified that Arduino, ADXL345 and nRF24L01 examples relate to student-built STEM projects the user guided, not sole authorship.
+- Other unmapped tool labels remain a verification queue; they have not been silently treated as false or removed.
+
+## 4. Claims requiring further evidence mapping
+
+The Tools page contains 144 visible labels spanning technologies, developer tools, coursework software, learning resources, workflow methods and capabilities. A normalized direct-text comparison found 57 matches in the central evidence indexes and 87 without a direct match.
+
+The following high-priority labels require explicit project/role mapping or a learning-only classification before being promoted as personal skills:
+
+- **Data / AI:** Chart.js, jQuery, MongoDB Compass, MongoDB Atlas, Groq API (alias candidate for Groq SDK), MediaPipe, TensorFlow, Keras, scikit-learn, TensorBoard, Hadoop, NumPy, RStudio, Desmos, MATLAB, Excel.
+- **Testing / engineering tools:** Postman, Draw.io, Lucidchart, JUnit 5, Jest, Vitest, Maven, JaCoCo, Jenkins CI, Apache POI, OpenCSV, RIP Mutation Testing, Selenium, PlantUML, Figma, JMeter.
+- **Operating systems / infrastructure:** Linux, Ubuntu, VirtualBox, Bash/Shell, WSL, Kali Linux, VMware Workstation Pro, Docker (basic), AWS EC2, Prometheus, Grafana, Ceph, Sensu.
+- **Networking / hardware:** Wireshark, Cisco Packet Tracer, Cisco tools, Proteus, ADXL345, nRF24L01. Arduino/ADXL345/nRF24L01 are already known to be student-mentorship context.
+- **Developer environments / learning platforms:** VS Code, Anaconda, Code::Blocks, Electron, Pygame, Lex & Yacc, Dev-C++, Visual Studio, Jupyter Notebook, GNU Octave, EMU8086, NASM, Google Colab, GeeksforGeeks, Programiz, W3Schools, LeetCode (limited use), Replit, OnlineGDB.
+- **Design / productivity / workflow:** Adobe Photoshop, Adobe Illustrator, Microsoft Office, Repository navigation, File inspection & editing, Code review, Commit workflows, Excel/CSV analysis, KPI & metrics, Dashboards, Data visualisation, Prompt engineering, AI orchestration, Code generation, Debugging, Independent cross-review, Research & synthesis, Project planning.
+
+This queue is not a removal list. For each label, record one of: **Personal implementation**, **Team/coursework contribution**, **Student-mentorship exposure**, **Learning/familiarity only**, **Alias/duplicate**, or **Remove — no evidence**.
+
+## 5. Skills page review
+
+The Skills page presents broad capability groups rather than a long list of named technologies. They map to the evidence above:
+
+- Web & App Development → personal/team web projects and static sites.
+- Programming & Problem Solving → coursework, source-backed algorithms and Arcade Lab.
+- AI & Computer Vision → AutiSmart and VisionSpeak with prototype/model limits.
+- Data & Analytics → Power BI coursework and learning.
+- Databases & Backend Systems → prototype APIs and data models; avoid production claims.
+- Embedded & Hardware Projects → keep clearly framed as student-guided STEM work.
+- Teaching & Technical Guidance → owner-confirmed CS teaching, lab guidance and student support.
+
+No visual redesign of the Skills page was required in this evidence pass.
+
+## 6. Remaining work
+
+1. Map the 87 labels without direct central-index matches to named records, owner-confirmed learning, student mentorship, or removal.
+2. Reconcile every CV project stack and project description against its canonical record, especially team contribution and prototype limitations.
+3. Add missing confirmed project-to-technology associations to `TECHNOLOGY_STACK_INDEX.md`; do not add technologies based only on a dependency declaration.
+4. Add only defensible capability statements to `SKILLS_EVIDENCE_INDEX.md`; do not assign proficiency levels without an explicit rubric.
+5. Recheck LinkedIn separately when that public surface is in scope; no LinkedIn content was changed in this pass.
+
+## 7. Verification log
+
+| Date | Surface | Result |
+|---|---|---|
+| 2026-12-25 | GitHub profile README | Removed MySQL, SQLite and Firebase from personal stack summary |
+| 2026-12-25 | Portfolio CV | Removed RBAC/MySQL, corrected ClinicOS and AutiSmart authentication wording, softened full-stack scope, removed unverified EduCore count |
+| 2026-12-25 | Tools page | Removed MySQL, SQLite and Firebase; clarified student-guided hardware attribution |
+| 2026-12-25 | Skills page | Broad capability groups cross-referenced; no page rewrite needed |
