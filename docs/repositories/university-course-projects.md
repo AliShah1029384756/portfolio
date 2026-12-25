@@ -102,3 +102,17 @@ A follow-up comparison of the canonical Chess Game record and the current archiv
 - `university-course-projects/Computer Networks/CN_proj/` is a separate implementation with its own `app.js`, package manifest, EJS views, validation helper and tests. Its documented scope expands to named rooms, player/spectator seats, room chat and server-authoritative board updates.
 - Both are chess/networking coursework, but the source structure and feature scope support keeping separate technical records. This does not establish the user's individual contribution or prove both were separate graded submissions; attribution/coursework context still requires evidence.
 - Portfolio counting rule: one canonical Chess Game project plus one separate CN multiplayer chess implementation; archive duplicates are not additional projects.
+
+### Coursework evidence cross-check — 25 December 2026
+
+README-level scope was rechecked for Banking System, Inventory Management, Student Management, ECommerce Database, Retail Management, Operations Research and AI coursework. The canonical records now distinguish documented feature inventories from verified personal contribution, team attribution, compilation and runtime behavior.
+
+- Banking: documented C++ OS simulation combining account operations, Round Robin scheduling, memory/FAT and I/O/IPC demonstrations.
+- Inventory: documented role-based C++ file-backed coursework app; README requests group roll numbers, but actual membership/contribution remains unverified. Plaintext password storage remains a coursework-only security limitation.
+- Student Management: documented C++ record viewing/insertion/update plus report; attribution and runtime remain unverified.
+- ECommerce Database: documented C# WinForms/Oracle workflows; reconstructed Product_Form code-behind is a labelled repair, not recovered original author code, and live-schema validation remains outstanding.
+- Retail Management: documented C# WinForms/Oracle workflows. The folder's EduConnect HTML/CSS/JS scaffold is explicitly unrelated legacy material and is excluded from this project's scope.
+- Operations Research: README lists Python and C++ versions covering 11 educational algorithm topic groups; numerical correctness and individual/team contribution remain unverified.
+- AI coursework: report binary was retrieved but not reliably text-extracted; its actual subject, methods, results and attribution remain unknown. No AI product/model claim is justified.
+
+This is a source-documentation pass, not a build, database, or runtime test. See each linked canonical record for limitations and next verification steps.
