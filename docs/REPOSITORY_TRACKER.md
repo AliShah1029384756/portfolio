@@ -873,3 +873,6 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Follow-up source review of `Inventory Management System/InventoryManagementSystem/IMS.cpp` confirms customer/shopkeeper passwords are serialized directly into `customer.txt` / `shopkeeper.txt` and compared directly during sign-in.
 - This is a real implementation limitation even though the checked-in sample rows are synthetic. Do not use real account credentials. Password hashing and any data-format migration are not implemented; defer code changes until a safe design and build/runtime test are available.
 - The fixed default administrator login remains removed and admin credentials are environment-configured. This does not make the customer/shopkeeper login production-secure.
+
+
+- Inventory Management System follow-up: inspected the C++ customer/shopkeeper deserializers and confirmed the new synthetic fixtures preserve the required 11-field pipe-delimited row shape. This is source-level compatibility review only; build/runtime QA and Git-history review remain open.
