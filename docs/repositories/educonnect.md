@@ -15,7 +15,7 @@ Prototype combining forum discussion, counseling requests, learning resources/bo
 app.js, package.json/package-lock.json, .env.example, .gitignore, config/multer.js, all eight controllers, auth/error middleware, all eight route modules, utils/store.js, utils/errorResponse.js, public HTML pages and JavaScript feature modules.
 
 ## Critical architecture correction
-app.js conditionally calls mongoose.connect(MONGODB_URI), but controllers import db from utils/store.js, which exports in-memory arrays/maps. No Mongoose models or feature-level database queries were found. Feature data is therefore **not persisted in MongoDB**; users, posts, sessions, bookmarks and tracker entries reset on process restart. Multiple instances do not share state. Store seeds one admin and one forum post; hard-coded admin credentials exist in source.
+app.js conditionally calls mongoose.connect(MONGODB_URI), but controllers import db from utils/store.js, which exports in-memory arrays/maps. No Mongoose models or feature-level database queries were found. Feature data is therefore **not persisted in MongoDB**; users, posts, sessions, bookmarks and tracker entries reset on process restart. Multiple instances do not share state. The original default-branch audit found a seeded admin and forum post with hard-coded credentials. The `security/batch-01-educonnect` working branch removes the fixed credentials and seeds the administrator only from explicit environment configuration.
 
 ## Technology inventory
 | Layer | Evidence |
@@ -42,9 +42,9 @@ app.js conditionally calls mongoose.connect(MONGODB_URI), but controllers import
 Auth: signup/signin/forgot-password/reset-password/check-token. Forum: list/create/delete. Counseling: list/book/update/delete. Profile: read/update/upload. Resources: search/bookmarks. Tracker: read/add/summary. Admin: dashboard/users/role changes/delete/sessions. Mail: confirmation/reset placeholders. Health: /health.
 
 ## Security and implementation findings
-- JWT expires after 8 hours; controller and middleware fall back to literal dev-secret if JWT_SECRET is absent.
-- Public signup permits self-selection of counselor role without approval.
-- Seed admin credentials are hard-coded in utils/store.js.
+- JWT tokens expire after 8 hours. The original main-branch source used a literal `dev-secret` fallback; the working security branch removes it and blocks startup without a 32+ character `JWT_SECRET`.
+- Original signup allowed public counselor self-selection; the working security branch now assigns student role only and removes the role selector.
+- Original hard-coded seeded admin credentials were removed in the working branch; optional admin bootstrap now requires environment configuration.
 - Frontend stores JWT in localStorage.
 - cors() has no explicit origin allowlist.
 - Admin UI offers role value user; backend only accepts student/counselor/admin.
@@ -69,7 +69,7 @@ Nodemailer is declared but no transporter/send operation exists. Mail controller
 
 ## Improvement priority
 1. Replace utils/store.js with Mongoose schemas and persistent queries.
-2. Remove hard-coded admin credentials and JWT fallback; provision admin securely.
+2. Review/merge the current security branch after tests; configure JWT_SECRET and optional admin bootstrap safely.
 3. Add counselor approval and audited role management.
 4. Complete secure password reset and real email delivery.
 5. Harden uploads, CORS, validation, authorization and output encoding.
@@ -77,4 +77,18 @@ Nodemailer is declared but no transporter/send operation exists. Mail controller
 7. Run API, restart-persistence, security, accessibility and mobile checks.
 
 ## Verification
-Source inspection completed for app bootstrap, manifest, controllers, routes, middleware, store, upload config and key frontend scripts/pages. README expanded. Application source unchanged. Runtime/tests/security/mobile QA not performed. Backend deployment not established.
+Source inspection completed for app bootstrap, manifest, controllers, routes, middleware, store, upload config and key frontend scripts/pages. README and source remediation committed on the separate `security/batch-01-educonnect` branch; 7 commits ahead of main at the time of review. File read-back confirms the JWT fallback, hard-coded admin and public counselor self-selection are removed in that branch. Runtime/API/security/mobile tests have not been run, the branch is not merged, and backend deployment is not established.
+
+
+## Security remediation — 25 December 2026
+
+Working branch: `security/batch-01-educonnect`.
+
+- Removed the seeded `admin@educonnect.com / Admin@123` credentials. An initial administrator is created only when both `EDUCONNECT_ADMIN_EMAIL` and `EDUCONNECT_ADMIN_PASSWORD` are explicitly configured; the password must be at least 12 characters.
+- Removed the JWT `dev-secret` fallback from signing and verification. Server startup now requires a configured `JWT_SECRET` of at least 32 characters.
+- Public signup ignores client-supplied roles and always creates a student account. Counselor access is assigned through the admin workflow; the registration UI no longer offers a counselor role.
+- Added an environment template and corrected setup/security documentation.
+
+**Scope boundary:** EduConnect remains a learning/prototype codebase with in-memory feature data. This batch did not add MongoDB persistence, email delivery or production architecture. Those are separate decisions, not prerequisites for the targeted security fixes.
+
+**Verification:** GitHub branch comparison shows 7 commits ahead of main and 0 behind. Changed files were fetched/read back and the targeted insecure patterns were absent. No automated tests, runtime/API tests, deployment checks or CI runs were available. Merge/deployment remains pending regression verification.
