@@ -125,8 +125,7 @@ A project appearing inside `university-course-projects` does not mean it should 
 ## Fyp-Autismart Documentation Record
 
 - Final Year Project developed and presented collaboratively at FAST-NUCES, Chiniot-Faisalabad Campus.
-- FYP-I (Semester 7): **A+**.
-- FYP-II (Semester 8): **A-**.
+- Private academic results are intentionally excluded from this public project record.
 - The team deployed and ran the project for the FYP demonstration/presentation.
 - Live deployment is documented in the README: `https://auti-smart.vercel.app/`.
 - The README now explains that external deployment services/credentials may expire and that original secrets are intentionally not included.
