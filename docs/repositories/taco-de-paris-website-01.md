@@ -110,3 +110,12 @@ Potential evidence for responsive restaurant websites, bilingual UI, menu data p
 - README currently records the restaurant address, operating schedule, service rules and WhatsApp contact. These remain repository-documented values, not independently re-confirmed business operations.
 - Website 02 remains isolated in `website-02/`; Website 01 is not to be overwritten or merged.
 - No current browser/device journey, restaurant approval or workflow execution was performed in this source reconciliation. Existing runtime and stakeholder checks remain pending.
+
+
+## Shared CI scope review — 2026-12-25
+
+The repository's current .github/workflows/validate.yml checks JavaScript syntax and required menu/order/SEO/accessibility markers only in the root Website 01 files (app.js, index.html, styles.css, robots.txt, sitemap.xml). It does not inspect the separate website-02/ implementation. A green run of this workflow therefore provides evidence only for the root Website 01 checks, not Website 02 quality or functionality.
+
+The cart implementation escapes dynamic item names and identifiers before inserting cart rows into innerHTML, which is a useful output-encoding control in the inspected path. This does not replace full validation of menu data, order handoff or browser behavior.
+
+**Verification boundary:** Workflow/source inspection only; no Actions run or browser order journey was executed. Website 01 remains separate and unchanged.
