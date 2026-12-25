@@ -105,3 +105,12 @@ No numerical score or final rank is assigned. Complexity, completion, quality an
 **Documentation status:** README expanded and verified.  
 **Audit status:** Static source review complete; runtime/mobile QA pending.  
 **Classification:** Supporting project.
+## Focused source re-audit — 25 December 2026
+
+Re-read the current `app.js` and confirmed the following source-level issues:
+- Transaction description is interpolated into `li.innerHTML`, so user-entered text can be interpreted as markup. Replace this with DOM nodes and `textContent`.
+- The amount check uses `isNaN(amount)` and `amount <= 0`; it does not explicitly require `Number.isFinite(amount)`. A robust numeric boundary should reject non-finite values and use integer minor units for currency.
+- The transaction ID and `createdAt` are obtained from separate `Date.now()` calls. This can produce slightly different timestamps; ID collision is also theoretically possible when multiple entries are created in one millisecond.
+- Stored localStorage JSON is parsed at startup without a recovery path for malformed or manually edited data. A corrupt value can prevent the app from initializing.
+
+No source files were changed. Static review only; browser/XSS tests were not run.
