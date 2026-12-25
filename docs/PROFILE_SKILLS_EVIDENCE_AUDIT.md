@@ -8,7 +8,7 @@
 
 The core professional positioning is supported: **full-stack software development, practical AI integration, healthcare/EdTech prototypes, computer-vision application integration, interactive frontend work, and CS teaching/mentorship**.
 
-The audit found several public claims that needed correction and a larger evidence-mapping gap in the Tools page.
+The audit found several public claims that needed correction and a larger evidence-mapping gap in the Tools page. The six-batch owner-confirmation queue is now fully classified; remaining work is documentation reconciliation and public-page alignment, not asking the owner to re-confirm the same tools.
 
 | Area | Result |
 |---|---|
@@ -17,9 +17,9 @@ The audit found several public claims that needed correction and a larger eviden
 | CV | Removed unsupported RBAC/MySQL claims and clarified incomplete prototype authentication |
 | Tools page | Removed MySQL, SQLite and Firebase from the personal tool inventory; clarified student-guided hardware context |
 | Skills page | Broad capability categories align with evidence; hardware/mentorship boundary should remain visible |
-| Tools page evidence coverage | 144 visible technology/tool/method/capability labels; 57 have direct normalized text matches in the three central evidence indexes, while 87 still need a named project association or an explicit learning/mentorship classification |
+| Tools page evidence coverage | The original 87-label classification queue has been completed across six owner-confirmed batches. Owner confirmation is recorded separately from project-source association; unmatched project attribution is not treated as non-use. |
 
-The 57/87 result is a **text-match triage**, not proof that all 87 labels are false. Some may be aliases, course tools, learning resources, or project evidence not yet indexed. Do not automatically delete them; map or reclassify them.
+The original 57/87 figure is historical text-match triage only; it is superseded by the completed six-batch owner-confirmation classification. Continue to distinguish owner-confirmed use from source-backed project association and proficiency depth.
 
 ## 1. Core professional capability crosswalk
 
@@ -75,12 +75,12 @@ The Tools page contains 144 visible labels spanning technologies, developer tool
 
 The following high-priority labels require explicit project/role mapping or a learning-only classification before being promoted as personal skills:
 
-- **Data / AI:** Chart.js, jQuery, MongoDB Compass, MongoDB Atlas, Groq API (alias candidate for Groq SDK), MediaPipe, TensorFlow, Keras, scikit-learn, TensorBoard, Hadoop, NumPy, RStudio, Desmos, MATLAB, Excel.
+- **Data / AI:** Chart.js, jQuery, MongoDB Compass, MongoDB Atlas, Groq API (alias candidate for Groq SDK), MediaPipe, TensorFlow, Keras, scikit-learn, TensorBoard, Hadoop, NumPy, RStudio, Desmos, MATLAB, Microsoft Excel.
 - **Testing / engineering tools:** Postman, Draw.io, Lucidchart, JUnit 5, Jest, Vitest, Maven, JaCoCo, Jenkins CI, Apache POI, OpenCSV, RIP Mutation Testing, Selenium, PlantUML, Figma, JMeter.
 - **Operating systems / infrastructure:** Linux, Ubuntu, VirtualBox, Bash/Shell, WSL, Kali Linux, VMware Workstation Pro, Docker (basic), AWS EC2, Prometheus, Grafana, Ceph, Sensu.
 - **Networking / hardware:** Wireshark, Cisco Packet Tracer, Cisco tools, Proteus, ADXL345, nRF24L01. Arduino/ADXL345/nRF24L01 are already known to be student-mentorship context.
 - **Developer environments / learning platforms:** VS Code, Anaconda, Code::Blocks, Electron, Pygame, Lex & Yacc, Dev-C++, Visual Studio, Jupyter Notebook, GNU Octave, EMU8086, NASM, Google Colab, GeeksforGeeks, Programiz, W3Schools, LeetCode (limited use), Replit, OnlineGDB.
-- **Design / productivity / workflow:** Adobe Photoshop, Adobe Illustrator, Microsoft Office, Repository navigation, File inspection & editing, Code review, Commit workflows, Excel/CSV analysis, KPI & metrics, Dashboards, Data visualisation, Prompt engineering, AI orchestration, Code generation, Debugging, Independent cross-review, Research & synthesis, Project planning.
+- **Design / productivity / workflow:** Adobe Photoshop, Adobe Illustrator, Microsoft Word, Microsoft Excel, Microsoft PowerPoint, Microsoft Outlook, Microsoft Access, Microsoft OneNote, Microsoft Visio, Microsoft Teams, Repository navigation, File inspection & editing, Code review, Commit workflows, Excel/CSV analysis, KPI & metrics, Dashboards, Data visualisation, Prompt engineering, AI orchestration, Code generation, Debugging, Independent cross-review, Research & synthesis, Project planning.
 
 This queue is not a removal list. For each label, record one of: **Personal implementation**, **Team/coursework contribution**, **Student-mentorship exposure**, **Learning/familiarity only**, **Alias/duplicate**, or **Remove — no evidence**.
 
@@ -320,4 +320,4 @@ Do not force every label into a personal project. Do not ask the owner to recove
 
 ### Microsoft Office application-level clarification
 
-The broad Microsoft Office suite label has been expanded into its three previously identified, owner-confirmed applications: **Word, Excel and PowerPoint**. Other Microsoft 365/Office products (such as Outlook, Access, OneNote, Publisher, Visio and Teams) are not automatically included merely because they belong to the suite; add them individually only when the owner confirms their use. Keep the Tools page focused on software/platforms, while capabilities such as document writing, spreadsheet analysis and presentation design belong on the Skills page.
+The Microsoft Office suite label is expanded into eight individually owner-confirmed applications: **Word, Excel, PowerPoint, Outlook, Access, OneNote, Visio and Teams**. **Publisher is explicitly excluded** because the owner has not used it. Keep the Tools page focused on software/platforms, while capabilities such as document writing, spreadsheet analysis and presentation design belong on the Skills page.
