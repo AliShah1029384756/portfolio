@@ -281,3 +281,36 @@ Do not force every label into a personal project. Do not ask the owner to recove
 - Development environments/frameworks, programming/compilation tools, notebook platforms and learning resources are categorized separately.
 - LeetCode remains explicitly **limited use**.
 - No unsupported project attribution, proficiency level, problem count, shipped application or deployment claim has been added.
+
+
+## Step 2 progress — Batch 6: Design, Productivity & Workflow Capabilities (25 December 2026)
+
+**Classification principle:** This final queue group mixes named software with repeatable working methods and broad capabilities. They are separated accordingly; owner-confirmed practice is accepted without inventing project-specific metrics, credentials or proficiency levels.
+
+| Tools-page label | Category | Owner-confirmed context | Public-profile treatment |
+|---|---|---|---|
+| Adobe Photoshop | Image editing and raster-graphics software | Owner-confirmed use; exact design files and project attribution are not mapped in this record. | Record image-editing exposure; do not infer professional graphic-design specialization. |
+| Adobe Illustrator | Vector-graphics and illustration software | Owner-confirmed use; exact vector assets and project attribution are not mapped in this record. | Record vector-design exposure; do not infer a professional brand-identity portfolio. |
+| Microsoft Office | Productivity software suite | Owner-confirmed use; specific applications and task depth are not exhaustively mapped here. | Retain as general productivity-suite familiarity; list individual applications only where separately established. |
+| Repository navigation | Software-development workflow capability | Owner-confirmed practice; supported by ongoing work across GitHub repositories and the central documentation system. | Record practical repository-navigation workflow; not a standalone software product. |
+| File inspection & editing | Development and documentation workflow | Owner-confirmed practice; exact file types and tasks vary across repository and documentation work. | Record practical file-handling workflow; do not infer specialist tooling beyond separately confirmed tools. |
+| Code review | Software engineering workflow | Owner-confirmed practice; project-specific review scope and formal review process are not quantified here. | Record code-review exposure; avoid claiming formal enterprise review ownership. |
+| Commit workflows | Version-control workflow | Owner-confirmed practice; exact branching/review conventions vary by repository. | Record Git commit workflow use; do not imply advanced release engineering. |
+| Excel/CSV analysis | Spreadsheet and tabular-data workflow | Owner-confirmed use; specific datasets, formulas and analysis depth are not fully mapped here. | Record spreadsheet/CSV handling; avoid unsupported advanced analytics claims. |
+| KPI & metrics | Measurement and performance-analysis concept | Owner-confirmed familiarity; no specific KPI framework or quantified business outcome is attached in this batch. | Record KPI/metrics familiarity; do not claim measurable business impact. |
+| Dashboards | Data presentation and monitoring concept | Owner-confirmed exposure; specific dashboard ownership and production deployment are not mapped here. | Record dashboard exposure; Power BI coursework remains separately qualified as coursework. |
+| Data visualisation | Data communication and visual-analysis capability | Owner-confirmed practice/exposure; specific chart sets and analytical outcomes are not quantified here. | Record data-visualisation capability without claiming specialist BI proficiency. |
+| Prompt engineering | LLM interaction and instruction-design workflow | Owner-confirmed use; connected to practical AI-agent and AI-assisted development work, with no formal proficiency score assigned. | Record practical prompt-design use; avoid inflated expert-level claims. |
+| AI orchestration | Coordinating AI models, tools and workflows | Owner-confirmed use; personal AI Agent and Student Learning Agent records provide relevant project context; runtime/security limits remain separate. | Retain as practical AI orchestration exposure, with prototype boundaries. |
+| Code generation | AI-assisted software-development workflow | Owner-confirmed use; used as part of AI-assisted development workflows; generated code still requires review and testing. | Record AI-assisted code-generation use, not autonomous software delivery. |
+| Debugging | Software troubleshooting workflow | Owner-confirmed practice across development work; exact issue counts and resolution metrics are not tracked. | Record practical debugging experience; do not invent performance metrics. |
+| Independent cross-review | Quality and reasoning workflow | Owner-confirmed practice; exact review protocol and measured defect-detection rate are not defined. | Record independent cross-review as a working method, not a certification. |
+| Research & synthesis | Technical research and information synthesis | Owner-confirmed practice across learning and project planning; no publication or formal research credential implied. | Record technical research/synthesis capability; do not imply academic research publication. |
+| Project planning | Project scoping and coordination workflow | Owner-confirmed practice across personal, educational and website/software work; formal PM certification is not implied. | Record practical project planning; do not claim certified project-management status. |
+
+### Batch 6 outcome
+
+- **18/18 remaining labels recorded as owner-confirmed use/practice.**
+- Adobe Photoshop and Illustrator are classified as design software; Microsoft Office as productivity software; the remaining entries as development, analysis, AI or project workflows/capabilities.
+- No unsupported client deliverable, design portfolio, KPI result, dashboard deployment, research publication, certification or proficiency rating is claimed.
+- The original 87-label triage queue is now classified across Batches 1–6. This completes the owner-confirmation classification pass; it does not automatically promote every item to an advanced public skill or project-specific technology association.
