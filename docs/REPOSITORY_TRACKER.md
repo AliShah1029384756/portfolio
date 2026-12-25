@@ -859,3 +859,10 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Searched indexed public code across owner repositories for common MongoDB/GitHub/Stripe/private-key/default-admin credential patterns; no matches were returned for those exact tested patterns.
 - Reviewed false-positive Google-key-prefix hits in three Spanish lessons; all were ordinary lesson text. Reviewed `api_key` hits: environment variables, empty API-key slot and documented placeholders, not active literal credentials in the returned snippets.
 - Scope is limited to indexed current public code and tested patterns. No full history, all branches, GitHub Secret Scanning alerts, deployment variables or third-party services were audited. Overall credential review remains open.
+
+
+### 25 December 2026 — Inventory Management sample-data confirmation
+
+- Owner confirmed `customer.txt` and `shopkeeper.txt` contain dummy data.
+- Both current-tree files were replaced with clearly synthetic fixtures; both repository README files now explain the demo-only boundary.
+- Current-tree privacy issue is remediated. Older Git commits may retain the former sample rows; history cleanup is a separate, approval-gated task. Plain-text password storage remains a coursework security limitation.
