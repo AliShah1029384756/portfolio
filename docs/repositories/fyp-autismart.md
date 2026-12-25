@@ -271,3 +271,12 @@ Draft PR: https://github.com/AliShah1029384756/Fyp-Autismart/pull/2
 - This is a temporary mitigation, not a completed assignment workflow.
 
 **Verification boundary:** branch source was fetched/read back and the guard's placement was confirmed. No automated tests, runtime API tests, build/lint or GitHub Actions workflow run has been recorded. The Vercel status check reports success, but it is not an API/runtime authorization test. Draft PR remains unmerged. Before merge, test caregiver owner access, expert denial, admin behavior and assessment result ownership using synthetic records; review the intentional Expert Dashboard impact with the FYP team.
+
+
+## Automated test addition — 25 December 2026
+
+- Added `npm test` to the backend package using Node's built-in `node --test` runner; no third-party test dependency was introduced.
+- Extracted the temporary child-route access policy to `backend/middleware/childAccessPolicy.js` and added `backend/tests/childAccessPolicy.test.js`.
+- Test cases cover caregiver pass-through, admin pass-through, expert HTTP 403, and missing/unknown role denial.
+- Four tests passed in an isolated Node.js run using the committed middleware/test logic. The changed files were read back from the GitHub branch.
+- Scope limitation: these are unit tests of the role gate, not full Express/JWT/database/ownership/assessment integration tests. No deployment or full regression pass is claimed.
