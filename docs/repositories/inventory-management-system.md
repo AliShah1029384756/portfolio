@@ -35,9 +35,10 @@ A file-based C++ console application with Administrator, Shopkeeper and Customer
 
 ## Security and limitations
 
-- The README documents a fixed default administrator credential; it is not reproduced here.
-- This credential pattern is not secure authentication and must not be reused in a real service.
+- The current source no longer contains a fixed default administrator login. It reads `IMS_ADMIN_USERNAME` and `IMS_ADMIN_PASSWORD` from local environment variables and denies administrator access when they are not configured.
+- Both current repository README files document this local-only setup and no default credential.
 - File-based storage and local coursework workflows are not a production inventory backend.
+- Environment-based credential comparison is still basic coursework authentication, not production security.
 - Build/runtime correctness and data-file recovery behavior remain unverified.
 
 ## Browser preview boundary
@@ -60,6 +61,7 @@ The portfolio demo uses fictional data and local in-memory state. It does not ex
 ## Change log
 
 - 2026-12-23 — Initial record created from README and folder inventory.
+- 2026-12-25 — Reconciled the security section with current `IMS.cpp` and README files; no default admin credential is present in the current source.
 
 
 ## Security remediation update — 24 December 2026
