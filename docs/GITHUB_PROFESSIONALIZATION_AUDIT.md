@@ -401,3 +401,11 @@ This first register combines source-backed repository inspection, existing proje
 - Not yet tested against MongoDB, actual Express chat HTTP routes, Socket.IO, on-disk attachment serving, upload middleware or Flask inference API.
 
 All three security pull requests remain **draft, open and unmerged**. GitHub Actions results are the verified execution evidence; local dependency installation was unavailable in the working container. CI success is not a production-readiness or full-security certification.
+
+
+## Additional security policy coverage — 25 December 2026
+
+- Personal AutiSmart: added a centralized chat upload metadata policy, wired it into Multer, and added four tests. GitHub Actions passed **12/12**. The tests check declared MIME and size only; they do not inspect file content/signatures or exercise multipart uploads and authenticated file downloads. Do not describe this as malware/file-content validation.
+- Final team FYP AutiSmart: extracted the existing caregiver/admin ownership check for personalized quiz and results into a shared policy and wired all three assessment routes to it. Five tests cover caregiver owner, other caregiver, admin, expert and missing ownership. GitHub Actions passed **13/13** total, including the earlier temporary child-route role gate and HTTP harness tests. No real MongoDB/JWT route test is claimed.
+- EduConnect: **10/10** GitHub Actions tests remain passing.
+- Total: **35/35 tests** across three branches. CI validates these committed test suites only; it does not certify production security or deployment readiness.
