@@ -239,6 +239,6 @@ This first register combines source-backed repository inspection, existing proje
 ## Phase 1 reconciliation notes — 24 December 2026
 
 - The former `PUB-10` overlap is now clarified at the repository/documentation level: `syed-muhammad-ali-naqvi` is the older interactive 3D portfolio; `ali-3d-profile` is the separate ALI — Beyond the Screen project with its own source-backed record. Confirm current deployments/history before final legacy/archive metadata changes.
-- The current `syed-muhammad-ali-naqvi` README visibly includes FYP-I/FYP-II grades, so `SEC-06` remains a confirmed public-correctness/privacy action until those grade references are removed and read-back verified. Do not assume an earlier profile cleanup covered this separate repository.
+- Rechecked the current `syed-muhammad-ali-naqvi` default-branch README: it contains no FYP grade values or grade references. `SEC-06` is resolved in the current tree; historical commits may still retain prior material and were not rewritten.
 - `TEST-PR1` contains only a placeholder README in its current default-branch tree. Keep the disposition decision pending history review and owner approval; no deletion or archival has been performed.
 - The Personal AI Agent and Student Learning Agent now have source-backed central records. Runtime, dependency, tool behavior and code-execution security validation remain separate follow-up work.
