@@ -833,3 +833,9 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Targeted current-source review of the two AutiSmart repositories' LLM, server, email/SMS and authentication configuration found environment-based secret references and no high-confidence hard-coded token/credential pattern in the selected files.
 - Scope is deliberately limited; full current-file and history scanning, child-data privacy controls and endpoint authorization remain open. Do not mark SEC-05 or SEC-08 complete.
 - Public tracker current branch no longer contains private academic result values; older immutable commit history remains and history rewrite has not been authorized or performed.
+
+
+### P1 public-profile archive cleanup — 25 December 2026
+
+- Replaced the stale nested profile README at `01_Profile_and_Hubs/AliShah1029384756/README.md` with an explicit archive notice and links to the current GitHub profile, portfolio, CV and canonical master profile.
+- This removes old student-status wording, unsupported proficiency badges and unverified student/project metrics from the README presentation. Other historical HTML/assets in that folder remain untouched pending a separate page-by-page decision.
