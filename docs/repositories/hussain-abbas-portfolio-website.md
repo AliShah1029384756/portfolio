@@ -98,3 +98,17 @@ Potential evidence for friend/client website delivery, personal-brand informatio
 - The README attributes the portfolio subject's education, work and contact content to Hussain Abbas and separately labels a list of student projects as projects he guided/mentored. These are the recipient's own profile statements; they are not evidence that the current user authored those student projects.
 - The root-versus-React source of truth, Pages build/deployment path, recipient approval, handover and maintenance owner remain unresolved.
 - Preserve friend ownership and do not import the friend's personal details or student-project list into the current user's skills evidence.
+
+
+## Deployment-path reconciliation — 2026-12-25
+
+Re-inspected the current deployment workflow, root static assets, React/Vite manifest and repository README.
+
+- The current GitHub Pages workflow uploads the repository root (path: .) directly as a static Pages artifact. It does not install Node dependencies, run vite build, or deploy a Vite dist/ directory.
+- The README describes the published website as the root HTML/CSS/JavaScript implementation. The repository also contains a React/Vite application and Vite configuration, but the current workflow does not build or publish that application as part of deployment.
+- Therefore, the existence of React/Vite source and a package manifest is not evidence that the live GitHub Pages website is the React/Vite build. The root static site is the evidenced deployment path; the React/Vite source is a separate, currently unconnected implementation unless deployment configuration changes.
+- The static deployment workflow has Pages permissions and a concurrency group; no build/test gate is configured before publishing.
+
+**Action before future changes:** Decide whether the root static implementation remains canonical or whether the workflow should be changed to build and deploy Vite. Avoid editing one implementation while expecting the other to appear live.
+
+**Verification boundary:** Workflow and source inspection only; the workflow was not run and no live deployment artifact was fetched. Recipient approval and handover remain unverified. No external friend-owned source changed.
