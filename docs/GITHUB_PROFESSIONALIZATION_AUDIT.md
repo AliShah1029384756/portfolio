@@ -270,3 +270,16 @@ This first register combines source-backed repository inspection, existing proje
 
 
 | SEC-10 | `university-course-projects/Inventory Management System` | Current tracked `customer.txt` and `shopkeeper.txt` sample records contain names, contact details, location and a health-related field. Whether these are synthetic examples or real individuals is not established. | **Do not reproduce the values.** Obtain owner confirmation. If real or uncertain, remove/replace the records with clearly synthetic fixtures and assess Git-history cleanup; if synthetic, label them explicitly as fabricated demo data and remove any realistic contact details. Preserve the application schema and verify parsing after changes. | Potential personal data — owner confirmation required / P0 |
+
+
+### SEC-05 targeted source check — 25 December 2026
+
+- Personal AutiSmart `backend/services/gemini.service.js` read-back confirms the Groq API key is sourced from `process.env.GROQ_API_KEY`; removed the prior log statement that printed a partially masked key. New log states only that environment-configured credentials are being used. Commit: `1e2dda64ceb439e7293ba8d8f17c9be5df5a0203`.
+- Personal and team FYP Gemini service source both read the Groq key from environment variables. Team FYP source was not modified because it is collaborative work.
+- This is a narrow logging mitigation only. It does not complete SEC-05: secrets/history, role and object authorization, child-data lifecycle, storage rules, upload validation, logs, consent, retention and synthetic-data end-to-end testing remain open.
+
+### SEC-10 — Inventory coursework sample-record privacy blocker
+
+- Read-only inspection of the two tracked text records confirms that they contain person-like names, contact/location fields, a health-related field and password-like values. Exact values are intentionally not reproduced.
+- Synthetic-vs-real status is unknown. Do not publish, quote, copy or use these records as portfolio evidence. Owner confirmation is required before modifying or removing them; if real or uncertain, replace current-tree records with clearly synthetic fixtures and assess history cleanup. Treat any exposed password-like values as compromised and rotate them if they were ever used.
+- Status remains **P0 — owner confirmation required**; no record values or source files were changed.
