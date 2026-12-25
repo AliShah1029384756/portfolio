@@ -1039,7 +1039,7 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - Added approved caregiver–expert relationship checks to REST chat history, messaging, read receipts and Socket.IO messaging/typing.
 - Removed public static serving of chat attachments; added authenticated participant-only attachment retrieval and updated the frontend to fetch protected files through the authenticated API. Legacy attachment URL records are mapped by filename for compatibility.
 - Added JWT-secret startup validation, backend `.env.example`, and README remediation/setup notes.
-- **Verification:** source changes and branch read-back completed. No runtime, browser, build or regression tests have been run. Vercel check was pending at last check; no deployment success is claimed.
+- **Verification:** source changes and branch read-back completed. No runtime, browser, build or regression tests have been run. Vercel status check now reports success; this is not an end-to-end health/runtime test, so no production-readiness claim is made.
 - The final team repository `Fyp-Autismart` was not changed. Keep personal and team project identities separate.
 - If the old AutiSmart default admin account was ever created in a live database, rotate/remove that existing database account separately; source changes do not modify existing database records. Git history has not been rewritten.
 
