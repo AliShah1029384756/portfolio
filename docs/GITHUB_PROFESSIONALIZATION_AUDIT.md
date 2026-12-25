@@ -257,3 +257,10 @@ This first register combines source-backed repository inspection, existing proje
 - The current default-branch `REPOSITORY_TRACKER.md` was read back after removal of private academic result values and contains no such values.
 - GitHub search still returned an older immutable commit snapshot of the former tracker content. This is consistent with the earlier note that history was not rewritten; removing historical content would require a coordinated history rewrite/force-push and is **not authorized or performed** in this pass.
 - Treat the current branch as corrected, but do not claim the information is erased from public Git history. Decide separately whether a history scrub is necessary, with backup and collaborator/deployment impact review first.
+
+
+### Targeted AutiSmart current-source scan — 25 December 2026
+
+- Rechecked the current default-branch trees for `Fyp-Autismart` and private `AutiSmart-Self-Test-` and inspected their LLM integration, server configuration, email/SMS configuration, authentication service and auth middleware files.
+- In those selected files, no high-confidence hard-coded Gemini/OpenAI token pattern, credential-bearing MongoDB URI or literal JWT-secret fallback was detected. LLM, database, email and JWT configuration is referenced through environment variables in the inspected code.
+- This is a **targeted current-file scan only**. It does not establish that every file, branch, historical commit, deployment variable or connected service is clean. The broader SEC-05/SEC-08 authorization, consent, retention, upload, logging, data-storage and Git-history review remains open.
