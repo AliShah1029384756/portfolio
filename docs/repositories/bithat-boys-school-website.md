@@ -113,3 +113,10 @@ Potential evidence for:
 | IDE/editor, design tools, automated tests | Unknown — verify | No specific local authoring or test tool established by current record | — |
 
 **Tooling boundary:** A web manifest does not by itself prove a fully tested installable/offline PWA. No framework, CMS, database or specific IDE is confirmed in this record.
+
+## Reconciliation update — 25 December 2026
+
+- Re-fetched the current repository README. It continues to define the Boys campus as the primary institution, with Trust/other institutions kept separate; static GitHub Pages deployment; a mobile quick-contact bar; accessible photo lightbox; reserved notices/results data; and explicit school-approval/privacy safeguards.
+- The README now lists the owner-confirmed Boys Campus email `info.bithatschool@gmail.com`, phone/WhatsApp and official Facebook page. Earlier professionalization audit recorded the corrected email in source and live deployment.
+- Results remain empty/disabled pending school approval. Admissions, fees, timings, hostel eligibility, staff and other changeable institutional facts must not be treated as verified merely because they appear in drafts or older material.
+- Current deployment workflow success, complete mobile behavior, image permissions and school approval of all public content remain separate checks; this source reconciliation does not close them.
