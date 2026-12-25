@@ -114,3 +114,43 @@ No visual redesign of the Skills page was required in this evidence pass.
 | 2026-12-25 | Portfolio CV | Removed RBAC/MySQL, corrected ClinicOS and AutiSmart authentication wording, softened full-stack scope, removed unverified EduCore count |
 | 2026-12-25 | Tools page | Removed MySQL, SQLite and Firebase; clarified student-guided hardware attribution |
 | 2026-12-25 | Skills page | Broad capability groups cross-referenced; no page rewrite needed |
+
+
+## Step 2 progress — Batch 1: Data, AI and numerical tools (25 December 2026)
+
+**Batch scope:** 16 labels from the 87-item unmatched queue. Classification uses the current Master Profile v6.0, canonical project records and source-level boundaries. This is an evidence classification, not a proficiency rating.
+
+| Tools-page label | Classification | Evidence / decision | Public-profile treatment |
+|---|---|---|---|
+| Chart.js | **Unverified — hold** | Master Profile v6.0 associates it with the Expense Tracker, but the current canonical Expense Tracker record and inspected app source document no chart or Chart.js integration. | Do not claim implementation or keep it as a verified stack item unless a separate source is identified. |
+| jQuery | **Academic coursework** | Master Profile v6.0 records jQuery/AJAX in Web Programming coursework. No named personal project implementation is established. | Coursework exposure only; not a core practical skill claim. |
+| MongoDB Compass | **Exposure / confirm** | Master Profile v6.0 lists practical tooling but explicitly marks usage depth as Confirm; no named project usage is mapped. | Keep out of verified skills until actual use is confirmed. |
+| MongoDB Atlas | **Exposure / confirm** | Same v6.0 tooling note as Compass; usage depth is not recorded. | Keep out of verified skills until actual use is confirmed. |
+| Groq API | **Project-based integration** | Personal AI Agent and Student Learning Agent records confirm Groq-hosted model configuration; the collaborative AutiSmart FYP also records AI-assisted quiz integration. | Retain as Groq API / LLM integration. Do not imply building the API or claim a separate Groq SDK without evidence. |
+| MediaPipe | **Project/experiment mention — attribution unresolved** | Master Profile v6.0 mentions computer-vision experiments and an older AutiSmart record marked confirm. SmartAttend-AI is student-owned/mentored; current VisionSpeak source confirms OpenCV/YOLO, not MediaPipe. | Do not present as personal implementation until the exact project and personal contribution are verified. |
+| TensorFlow | **Academic coursework** | Master Profile v6.0 records TensorFlow in Deep Learning for Perception and Generative AI practical assignments. | Coursework exposure; no advanced research or production model claim. |
+| Keras | **Academic coursework** | Same deep-learning coursework evidence as TensorFlow. | Coursework exposure; no advanced research or production model claim. |
+| scikit-learn | **Remove from verified list — no evidence located** | Not found in the current Master Profile v6.0 skill-use table or the retrieved canonical project evidence for this batch. | Do not claim until a specific course/project/source is supplied. |
+| TensorBoard | **Remove from verified list — no evidence located** | Not found in the current Master Profile v6.0 skill-use table or the retrieved canonical project evidence for this batch. | Do not claim until a specific course/project/source is supplied. |
+| Hadoop | **Remove from verified list — no evidence located** | Not found in the current Master Profile v6.0 skill-use table or the retrieved canonical project evidence for this batch. | Do not claim until a specific course/project/source is supplied. |
+| NumPy | **Project-based — source association pending** | Master Profile v6.0 associates NumPy with Bus Schedule Optimizer and ML work, but the current Bus Schedule Optimizer canonical record does not yet name NumPy. | Keep as provisional coursework/project exposure; add to the verified technology index only after the project source association is confirmed. |
+| RStudio | **Coursework environment; individual contribution unresolved** | Master Profile v6.0 associates R/RStudio with the Probability semester project. The canonical record identifies a group R/Shiny project but explicitly leaves the user's individual contribution unknown. | Coursework/group-project exposure only; do not imply sole authorship of the application. |
+| Desmos | **Academic / tool exposure** | Master Profile v6.0 records mathematics and engineering coursework use. | Coursework exposure; not a core software engineering skill. |
+| MATLAB | **Academic / tool exposure** | Master Profile v6.0 records mathematics, engineering and circuit-related coursework exposure. | Coursework exposure; not a core software engineering skill. |
+| Excel | **General tool use / BI learning support** | Master Profile v6.0 records general tool use; broader BI coursework covers data cleaning, transformation, modelling and KPI/dashboard learning. | General productivity and introductory BI support; do not imply advanced Excel analytics without specific evidence. |
+
+### Batch 1 outcome
+
+- **16/16 labels classified.**
+- **1** project-based integration retained (Groq API).
+- **5** coursework/tool exposure classifications: jQuery, TensorFlow, Keras, Desmos and MATLAB.
+- **2** exposure/attribution holds: MongoDB Compass and MongoDB Atlas; MediaPipe also remains attribution-unresolved.
+- **1** project association pending: NumPy.
+- **4** labels withheld from verified personal skills pending evidence: Chart.js, scikit-learn, TensorBoard and Hadoop.
+- Excel retained only as general tool use / BI learning support.
+
+**Important correction:** the Chart.js association in the master profile conflicts with the current Expense Tracker source record, which documents no chart implementation or Chart.js dependency. The older association is not sufficient to claim current implementation.
+
+### Next batch
+
+Continue with **Testing & Engineering Tools** from the unmatched queue: Postman, Draw.io, Lucidchart, JUnit 5, Jest, Vitest, Maven, JaCoCo, Jenkins CI, Apache POI, OpenCSV, RIP Mutation Testing, Selenium, PlantUML, Figma and JMeter. Preserve existing source-backed records and distinguish coursework, learning and actual implementation.
