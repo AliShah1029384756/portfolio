@@ -109,3 +109,13 @@ No numerical score or final ranking is assigned. Complexity, completion, quality
 **Documentation status:** README expanded and verified.  
 **Audit status:** Static source review complete; runtime/mobile QA pending.  
 **Classification:** Supporting project.
+## Focused source re-audit — 25 December 2026
+
+Re-read the current `app.js` and confirmed:
+- Answer options are generated as `li` elements with click listeners, not semantic buttons. Keyboard activation and assistive-technology behavior are not established.
+- `selectAnswer()` does not guard against repeated calls after the first selection. The timer is cleared, but an already queued or repeated click can invoke `revealAnswer()` again before the 1.2-second transition completes, potentially incrementing score more than once.
+- The transition timeout handle is not stored or cancelled. The restart control is only on the result screen in the inspected flow, but transition lifecycle remains unguarded.
+- Shuffle uses `sort(() => Math.random() - 0.5)`, which is biased compared with Fisher–Yates.
+- The question bank and answers are entirely client-side; this is a casual practice quiz, not a secure exam.
+
+No source files were changed. Static review only; timer, scoring, accessibility and browser tests were not run.
