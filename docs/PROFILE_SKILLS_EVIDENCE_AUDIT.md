@@ -144,7 +144,7 @@ No visual redesign of the Skills page was required in this evidence pass.
 - **16/16 labels classified.**
 - **1** project-based integration retained (Groq API).
 - **5** coursework/tool exposure classifications: jQuery, TensorFlow, Keras, Desmos and MATLAB.
-- **2** exposure/attribution holds: MongoDB Compass and MongoDB Atlas; MediaPipe also remains attribution-unresolved.
+- **3** exposure/attribution holds: MongoDB Compass, MongoDB Atlas and MediaPipe.
 - **1** project association pending: NumPy.
 - **4** labels withheld from verified personal skills pending evidence: Chart.js, scikit-learn, TensorBoard and Hadoop.
 - Excel retained only as general tool use / BI learning support.
