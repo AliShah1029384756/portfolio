@@ -411,3 +411,11 @@ This is an initial coverage map of the 40 live owner repositories against the ar
 - Added a separate record for `ali-3d-profile` (ALI — Beyond the Screen), based on its README, architecture, project plan, package manifest, main page and 3D scene source. It is distinct from the older `syed-muhammad-ali-naqvi` portfolio repository documented in `portfolio-3d.md`.
 - Added a disposition record for `TEST-PR1`: current default branch contains only a short placeholder README. History and owner decision are still required before archiving/deleting.
 - Both AI-agent records explicitly distinguish source-confirmed implementation from unverified runtime/deployment. Their restricted-builtins Python execution helpers are not represented as hardened secure sandboxes.
+
+
+## Catalogue reconciliation — 25 December 2026
+
+- Corrected the Personal AI Agent row: its dedicated canonical record exists and documents the LangGraph/Groq implementation; source/runtime verification remains the next step.
+- Updated Inventory Management's catalogue status to include the owner-confirmed synthetic fixtures and current-tree remediation, while retaining compile/runtime, plain-text password and Git-history limitations.
+- Removed Personal AI Agent, Student Result Calculator and the personal AutiSmart experiment from the "not represented in the original 46-entry snapshot" additions list because each already has an original catalogue row. Student Learning Agent remains as a genuinely additional entry.
+- Cross-checked all 46 numbered master-catalogue rows against the current `docs/repositories/` directory. Every referenced record filename exists. This verifies file presence only—not record completeness, project source correctness, attribution or runtime behavior.
