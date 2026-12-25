@@ -120,3 +120,13 @@ This section focuses on the owner's own repositories and collaborative/team work
 - Some documented backends are prototypes with missing frontend integration, persistence or authorization. “Full-stack development” is supported as implementation exposure, not a blanket claim that each app is production-ready.
 - Student-owned projects (SmartAttend AI, CareBridge, BODY ATLAS, Facial Expression, WordWise, AI Smart IQ Analyzer, Student Result Calculator) and friend-owned websites are not used as personal skill evidence without verified contribution boundaries.
 - Do not claim clinical diagnosis, production healthcare deployment, secure sandbox execution, formal accessibility compliance or measured model accuracy without separate evidence.
+
+## E-commerce platform setup — NEXORA (25 December 2026)
+
+| Skill area | Evidence-backed capability | Representative evidence | Safe profile wording |
+|---|---|---|---|
+| Shopify store setup | Configuring a trial storefront, sample product catalogue, variants, collections and main navigation | NEXORA Shopify Admin readbacks: 15 active sample products, Desk/Travel collections with eight products each, five-item main menu | Shopify store setup (basic practical experience) |
+| Storefront theme customization | Customizing a Horizon theme homepage and responsive presentation; documenting design decisions | NEXORA theme readback, saved pending theme changes and DESIGN.md contract | Shopify theme customization (basic practical exposure) |
+| E-commerce catalogue organization | Structuring sample products into collections and linking collection destinations through navigation | NEXORA product/collection/menu readbacks | Product catalogue and collection setup |
+
+**Limits:** NEXORA is a fictional, unpublished trial-store learning project. No sales, payment, shipping, tax, fulfilment, customer operations or advanced Shopify development are claimed. Real-device visual QA and user-operated product/menu exercises remain pending.
