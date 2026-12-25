@@ -69,3 +69,15 @@ A distinctive personal identity/portfolio experience that combines semantic prof
 - The README's run/build instructions are `npm install`, `npm run dev`, `npm run typecheck` and `npm run build`; these instructions were read, not executed in this reconciliation.
 - Canonical identity remains separate from the older `syed-muhammad-ali-naqvi` portfolio. No repository merge or deletion is appropriate.
 - Deployment, mobile touch, low-end WebGL, accessibility, social preview and final content checks remain pending; no new release-readiness claim is made.
+
+
+## Additional metadata/source review — 2026-12-25
+
+Re-inspected the current App Router page, root metadata and Three.js scene.
+
+- The page uses native <details>/<summary> mobile navigation alongside semantic section anchors; this is a lightweight browser-native disclosure pattern rather than a custom menu state machine.
+- The current Next.js metadata defines Open Graph title, description and type, and a Twitter summary_large_image card, but neither metadata object supplies a social preview image. A large-image card declaration alone does not provide an image asset; social sharing imagery remains an outstanding release task.
+- The scene's reduced-motion hook subscribes to prefers-reduced-motion changes and the animation loop skips rotation when reduced motion is active. This is source-level support, not a tested accessibility result.
+- Journey and project summaries are hard-coded in the page. Keep education/employment dates and the attribution of student-guided projects synchronized with the canonical profile records before release.
+
+**Verification boundary:** Static source review only; no Next.js build, Vercel deployment, social-card fetch, Android/browser, WebGL or assistive-technology test was executed. No application source changed.
