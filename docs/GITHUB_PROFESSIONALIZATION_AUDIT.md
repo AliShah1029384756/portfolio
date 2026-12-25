@@ -334,3 +334,10 @@ This first register combines source-backed repository inspection, existing proje
 - Git history was not rewritten. If a previous default admin account was ever created in a live database, rotate/remove that database account separately.
 - **Next:** run focused regression/build checks, review branch diffs, then merge only after tests. Continue with the next confirmed P0 repository only after checking current source and preserving already-completed fixes.
 
+
+
+### Security remediation — Batch 2 (25 December 2026)
+
+- **Team FYP AutiSmart:** draft PR https://github.com/AliShah1029384756/Fyp-Autismart/pull/2 on branch `security/batch-02-expert-access`. A temporary fail-closed route guard denies expert-role access to the `/api/caregiver` child route group until expert–child assignments exist. Caregiver and admin flows remain in place. Assessment child quiz/result endpoints were separately inspected and already enforce caregiver ownership with admin-only bypass. Source read-back only; no runtime regression tests or deployment verification. PR remains unmerged.
+- **SchoolIEP:** no source changes. The prototype has a JWT verifier but no account/token issuer, role model, school tenancy or record ownership. Adding arbitrary roles would invent product requirements. Keep it synthetic-data-only; define identity, school tenancy and record-level permissions before implementing real authorization.
+- The temporary FYP restriction is intentionally disruptive to Expert Dashboard child features; team review and regression tests are required before merge.
