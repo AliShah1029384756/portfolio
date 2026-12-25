@@ -24,6 +24,7 @@ This repository is the working source of truth for project audits, repository st
    - [Student Result Calculator](repositories/student-result-calculator.md) — external/student-owned work
    - [Frontend Application Collection](repositories/frontend-application-collection.md) — grouping record
    - [TEST-PR1](repositories/test-pr1.md) — placeholder disposition record
+   - [NEXORA — Shopify Storefront Learning Project](repositories/nexora-shopify-storefront.md) — fictional, unpublished practical e-commerce learning project
 9. [Arcade Lab QA Master Register](ARCADE_LAB_QA_MASTER_REGISTER.md) — 28/28 child-game README and source-audit links, user-confirmed basic operation, and existing QA follow-ups.
 
 ## Why this archive exists
