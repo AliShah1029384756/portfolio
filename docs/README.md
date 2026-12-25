@@ -8,6 +8,8 @@ This repository is the working source of truth for project audits, repository st
 
 0B. [Master Inventory Reconciliation](MASTER_INVENTORY_RECONCILIATION.md) — reconciles all 91 detailed Markdown files, the original 46-entry portfolio catalogue, 13 supplemental records, 28 Arcade Lab child games, duplicate pointers, 16 university archive folders and all 40 GitHub repositories.
 
+0C. [Profile & Skills Evidence Audit](PROFILE_SKILLS_EVIDENCE_AUDIT.md) — crosswalks public CV/GitHub/portfolio claims to project evidence, records safe wording and tracks unmapped tool labels.
+
 0. [Project Taxonomy & Documentation Architecture](PROJECT_TAXONOMY.md) — how university work, learning hubs, client/friend websites, games, demos, case studies and all other deliverables are categorized without duplication.
 
 1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
@@ -52,4 +54,4 @@ A project being documented does not automatically make it a flagship project. Se
 
 The master inventory reconciliation is complete at the inventory/identity level as of 25 December 2026: 91 detailed Markdown files are classified; all 47 file references used by the original 46-entry catalogue exist; 13 supplemental records are identified; the 28 Arcade Lab child-game audits remain complete; two legacy duplicate pointers are mapped to canonical records; the university archive is reconciled at 16/16 folders; and the current connected-account list matches all 40 tracker repository names. These counts describe different things and must not be added together as a project count.
 
-This does not mean every project has complete individual-contribution evidence, runtime/device QA, security review, deployment verification, or final portfolio ranking. The next phase is the Profile & Skills Evidence Audit. The older 31-row status map remains a historical status snapshot, not a complete current inventory.
+This does not mean every project has complete individual-contribution evidence, runtime/device QA, security review, deployment verification, or final portfolio ranking. The Profile & Skills Evidence Audit is underway: core CV/GitHub corrections are applied, while 87 Tools-page labels still need project/evidence mapping or explicit learning/mentorship classification. Complete that mapping before the Documentation Quality Pass. The older 31-row status map remains a historical status snapshot, not a complete current inventory.
