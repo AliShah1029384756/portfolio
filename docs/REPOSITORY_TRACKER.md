@@ -1101,3 +1101,11 @@ The 40/40 README/documentation quality pass is complete. Remediation is now bein
 - Five unit tests passed in an isolated Node.js run of the committed helper/test logic. GitHub read-back verified helper modules, controller/store integration, test file and valid package.json script.
 - Evidence scope is limited to pure security-policy/config helpers. No full Express auth route, bcrypt/JWT login, in-memory user lifecycle or admin endpoint integration test has been run.
 - EduConnect PR #1 remains draft and unmerged.
+
+
+## Personal AutiSmart chat authorization unit tests — 25 December 2026
+
+- Extracted the pure caregiver–expert relationship policy into `backend/services/chatAccessPolicy.js`; `chat.service.js` now applies it after loading both user records from MongoDB.
+- Added backend `npm test` using Node's built-in test runner and five tests covering approved caregiver→expert access, approved expert→caregiver access, pending/rejected requests, unapproved expert IDs, and same-user/missing-user/unrelated-role denial.
+- All five tests passed in an isolated Node.js run of the committed policy/test logic; GitHub read-back verified the helper, test, service wiring and package script.
+- This tests only the pure relationship policy. It does not exercise MongoDB query behavior, REST route middleware, Socket.IO events, attachment download authorization, uploads or end-to-end chat. PR #3 remains draft and unmerged.
