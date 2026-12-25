@@ -144,7 +144,7 @@ Working branch: `security/batch-01-autismart` (19 commits ahead of `main` at the
 - Production CORS allowlist, database connection-failure startup behavior, and full role/object authorization across all child-related routes still need review.
 - Chat upload middleware still trusts client-supplied MIME metadata; file-signature validation and malware scanning remain separate work.
 - Consent, data retention/deletion, Firebase storage rules, exported reports and complete child-data privacy review remain open.
-- No runtime, build, automated regression, browser, mobile or penetration tests have been run. The Vercel check was pending at the last status check; no deployment success is claimed.
+- No runtime, build, automated regression, browser, mobile or penetration tests have been run. The Vercel status check now reports success; this is not an end-to-end health/runtime test, so no production-readiness claim is made.
 - Git history was not rewritten. If the previous default admin credentials were ever used in a live database, rotate/remove that existing account separately. The code change does not modify existing database records.
 
 The final team repository `Fyp-Autismart` was not modified. Keep this personal experimental project separate from the collaborative FYP.
