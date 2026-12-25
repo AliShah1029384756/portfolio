@@ -341,3 +341,13 @@ This first register combines source-backed repository inspection, existing proje
 - **Team FYP AutiSmart:** draft PR https://github.com/AliShah1029384756/Fyp-Autismart/pull/2 on branch `security/batch-02-expert-access`. A temporary fail-closed route guard denies expert-role access to the `/api/caregiver` child route group until expert–child assignments exist. Caregiver and admin flows remain in place. Assessment child quiz/result endpoints were separately inspected and already enforce caregiver ownership with admin-only bypass. Source read-back only; no runtime regression tests or deployment verification. PR remains unmerged.
 - **SchoolIEP:** no source changes. The prototype has a JWT verifier but no account/token issuer, role model, school tenancy or record ownership. Adding arbitrary roles would invent product requirements. Keep it synthetic-data-only; define identity, school tenancy and record-level permissions before implementing real authorization.
 - The temporary FYP restriction is intentionally disruptive to Expert Dashboard child features; team review and regression tests are required before merge.
+
+
+### Regression verification — 25 December 2026
+
+- Re-fetched draft PR #1 (EduConnect), #3 (personal AutiSmart) and #2 (team FYP AutiSmart). All remain open, draft and unmerged.
+- Queried GitHub Actions runs for each exact PR head commit; no `pull_request` workflow runs were returned.
+- EduConnect's `npm test` is a placeholder that exits with an error; no build/lint scripts are declared.
+- Both AutiSmart backend manifests expose no test/build/lint scripts. Their frontend manifests declare Vite build and ESLint scripts, but those commands have not been executed.
+- Vercel bot comments show Ready previews for the two AutiSmart branches. These do not prove backend/API/security behavior. No EduConnect preview evidence was present in the fetched PR record.
+- **Verification status: NOT TESTED at runtime.** Source read-back and provider preview status must not be described as regression-test success. Keep the PRs in draft until local tests with synthetic data cover authentication, role/ownership boundaries, caregiver/admin flows, expert 403 policy, chat relationships and protected attachment access.
