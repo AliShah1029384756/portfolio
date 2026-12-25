@@ -440,3 +440,12 @@ NEXORA has no separate owner GitHub repository and therefore does not change the
 | Bi’that Boys School Website | Current README re-fetched; Boys campus remains primary, Trust context separate, email corrected, results disabled pending approval. | School/community delivery; not a Trust-wide site. | School content approval, workflow/live QA, image permissions and mobile checks. |
 
 **Scope:** This batch reconciles repository README/source claims against existing canonical records. It does not constitute browser testing, stakeholder approval, deployment verification or a project-quality ranking.
+
+## University archive reconciliation — 25 December 2026
+
+- Re-fetched the current `university-course-projects` README and recursive repository tree.
+- README index contains **16 entries** and the current default-branch tree contains **16 matching project folders**.
+- All 16 folders map to existing canonical archive records; no new duplicate project records were created.
+- Relationship rules retained: ECommerce Website, P2P Communication System, Compiler Project and Bus Schedule Optimizer have standalone repositories as primary technical showcases; academic archive copies are references. Computer Networks multiplayer chess and the separate Chess Game remain distinct pending identity review. Snake Game is credited third-party x86 Assembly source and is not personal authorship evidence.
+- Nine coursework records still explicitly need individual contribution or assessment evidence. AI report content remains unverified until its DOCX is inspected. Build/runtime/database QA is separate from this inventory reconciliation.
+- Full mapping: [University Course Projects record](repositories/university-course-projects.md).
