@@ -167,3 +167,11 @@ The final team repository `Fyp-Autismart` was not modified. Keep this personal e
 - Updated `backend/routes/chatRoutes.js` to reject unsafe filenames and query only messages where the requesting user is sender or receiver, preserving compatibility with current and legacy attachment URLs.
 - Added three Node built-in tests: safe filename/path traversal, URL+participant filter structure, and requester identity scoping. All three passed in an isolated Node.js run; GitHub read-back confirmed route wiring.
 - Combined with the five chat relationship policy tests, eight focused unit tests now cover chat authorization helpers. They do not prove MongoDB query execution, HTTP response behavior, file existence/serving, Socket.IO delivery or upload content safety.
+
+
+## Backend security CI verification — 25 December 2026
+
+- Added root-level GitHub Actions CI to install backend dependencies and run `npm test` on pushes and pull requests.
+- GitHub Actions: **8/8 focused unit tests passed** — five caregiver–expert relationship policy tests and three attachment filename/query policy tests.
+- These tests do not execute MongoDB queries, Express chat routes, Socket.IO, attachment file serving, upload middleware or Flask inference.
+- Synthetic-data database/API integration, upload validation and the wider child-data lifecycle review remain open. Draft PR #3 remains open and unmerged.
