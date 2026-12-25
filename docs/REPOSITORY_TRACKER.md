@@ -866,3 +866,10 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Owner confirmed `customer.txt` and `shopkeeper.txt` contain dummy data.
 - Both current-tree files were replaced with clearly synthetic fixtures; both repository README files now explain the demo-only boundary.
 - Current-tree privacy issue is remediated. Older Git commits may retain the former sample rows; history cleanup is a separate, approval-gated task. Plain-text password storage remains a coursework security limitation.
+
+
+### 25 December 2026 — Inventory password-storage source finding
+
+- Follow-up source review of `Inventory Management System/InventoryManagementSystem/IMS.cpp` confirms customer/shopkeeper passwords are serialized directly into `customer.txt` / `shopkeeper.txt` and compared directly during sign-in.
+- This is a real implementation limitation even though the checked-in sample rows are synthetic. Do not use real account credentials. Password hashing and any data-format migration are not implemented; defer code changes until a safe design and build/runtime test are available.
+- The fixed default administrator login remains removed and admin credentials are environment-configured. This does not make the customer/shopkeeper login production-secure.
