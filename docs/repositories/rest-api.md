@@ -125,3 +125,14 @@ No numerical score or final ranking is assigned. Complexity, completion, quality
 **Documentation status:** README expanded; central audit updated.  
 **Audit status:** Static source review complete; runtime/API QA pending.  
 **Classification:** Supporting backend technical proof.
+## Focused source re-audit — 25 December 2026
+
+Re-read the current `server.js` and confirmed:
+- `parseInt(req.params.id)` accepts numeric prefixes such as `2abc` as ID 2. Validate the complete route parameter as a positive integer.
+- The `completed` filter maps every value other than exact `true` to false, so invalid query values are silently treated as `false` rather than rejected.
+- The update route accepts an empty object and returns success without changing a field. Decide whether no-op updates should be rejected.
+- There is no explicit request-body size limit, schema layer, authentication or rate limiting in the inspected server.
+- JSON parsing middleware is present, but there is no custom error middleware for malformed JSON or unexpected route errors.
+- Data and the next-ID counter remain process-local and reset on restart.
+
+No source files were changed. Static review only; no HTTP integration tests were run.
