@@ -63,3 +63,15 @@ A distinct EdTech-oriented AI assistant prototype. It demonstrates agent orchest
 ## Relationships
 - Related but distinct: [Personal AI Agent](personal-ai-agent.md).
 - Intended to connect with educational hubs through a live URL, but no verified live service URL is recorded.
+
+## Additional static security and reliability review — 2026-12-25
+
+Inspected current `agent/tools.py`, `agent/graph.py`, `app.py` and `requirements.txt`.
+
+- The calculator AST evaluator has no expression-length, node-count, recursion-depth, exponent-size or numeric-result bounds. It accepts boolean constants because `bool` is an `int` subclass, and accepts arbitrary constant values before arithmetic dispatch. Treat it as a convenience calculator, not a hardened parser for hostile input.
+- The Python execution tool redirects process-global `sys.stdout` and restores it only on the success path. An exception leaves stdout redirected; concurrent Gradio requests can also interfere with this process-global stream. Restricted builtins are not a secure sandbox, and execution has no CPU, memory, output-size or wall-clock limits.
+- `MemorySaver` is created in `create_agent()` and stores conversation checkpoints in process memory; the UI's Clear button rotates the thread ID but does not explicitly delete old checkpoints. Restarting the process loses them.
+- Tool wrappers return raw exception strings to the model/UI, which can expose implementation or provider details. The Gradio app has no demonstrated authentication, request throttling or multi-user isolation policy.
+- Dependency declarations are open-ended lower bounds; no lockfile or reproducible resolved dependency set is present.
+
+**Verification boundary:** Static source review only. No dependencies installed, Python execution attempted, Groq API call, concurrent session test, sandbox test or deployment test was run. These are source-confirmed risks, not proof of a successful exploit.
