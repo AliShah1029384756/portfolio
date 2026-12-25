@@ -278,11 +278,13 @@ This first register combines source-backed repository inspection, existing proje
 - Personal and team FYP Gemini service source both read the Groq key from environment variables. Team FYP source was not modified because it is collaborative work.
 - This is a narrow logging mitigation only. It does not complete SEC-05: secrets/history, role and object authorization, child-data lifecycle, storage rules, upload validation, logs, consent, retention and synthetic-data end-to-end testing remain open.
 
-### SEC-10 — Inventory coursework sample-record privacy blocker
+### SEC-10 — Inventory coursework sample-record privacy
 
-- Read-only inspection of the two tracked text records confirms that they contain person-like names, contact/location fields, a health-related field and password-like values. Exact values are intentionally not reproduced.
-- Synthetic-vs-real status is unknown. Do not publish, quote, copy or use these records as portfolio evidence. Owner confirmation is required before modifying or removing them; if real or uncertain, replace current-tree records with clearly synthetic fixtures and assess history cleanup. Treat any exposed password-like values as compromised and rotate them if they were ever used.
-- Status remains **P0 — owner confirmation required**; no record values or source files were changed.
+- The owner confirmed that the two tracked sample files were dummy data.
+- Replaced `customer.txt` and `shopkeeper.txt` in the current tree with clearly synthetic fixtures using reserved `example.com` email addresses, non-personal contact/address placeholders and demo-only password strings. Updated both repository README files with the synthetic-data boundary.
+- Inspected the C++ storage serializers/deserializers: the new rows preserve the expected 11-field pipe-delimited format. This is source-schema compatibility review, not a compile or runtime test.
+- **Current-tree privacy concern: remediated.** Older commits may retain the former dummy rows; history cleanup remains pending and requires explicit approval before any history rewrite.
+- Separate limitation: customer/shopkeeper passwords are still stored and compared in plain text. Do not use real account credentials; see SEC-03.
 
 
 ### Owner-repository credential-pattern search — 25 December 2026
