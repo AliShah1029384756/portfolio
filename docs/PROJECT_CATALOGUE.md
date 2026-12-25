@@ -427,3 +427,16 @@ This is an initial coverage map of the 40 live owner repositories against the ar
 | NEXORA — Shopify Storefront Learning Project | Shopify trial store; public portfolio case study: [NEXORA](https://github.com/AliShah1029384756/AliShah1029384756/blob/main/projects/nexora.html) | [nexora-shopify-storefront.md](repositories/nexora-shopify-storefront.md) | **Documented:** fictional, unpublished storefront; 15 sample products, two collections, five-item main menu and customized Horizon theme. Visual QA and user-operated product/menu practice remain pending. Not a commercial store. |
 
 NEXORA has no separate owner GitHub repository and therefore does not change the 40-repository account inventory. It is a distinct hosted-platform learning deliverable and is added to the project catalogue without inflating the repository count.
+
+## Source reconciliation batch — 25 December 2026
+
+| Deliverable | Current source evidence | Attribution / relationship | Remaining work |
+|---|---|---|---|
+| ALI — Beyond the Screen | Current `ali-3d-profile/README.md` re-fetched; Next.js/TypeScript/R3F 3D identity and mobile-first/WebGL fallback principles reaffirmed. | Separate current 3D profile; do not merge with older 3D portfolio. | Build/deployment, mobile/WebGL, accessibility and release QA. |
+| Older 3D Portfolio | Current README re-fetched; it describes a separate interactive 3D portfolio and production deployment pipeline. | Separate older implementation; no deletion/legacy label without deployment/history review. | Check current Pages/deployment, public content/metadata privacy, and whether maintained. |
+| TACO DE PARIS — Website 01 | Parent README re-fetched; root remains static bilingual restaurant site with cart and WhatsApp handoff. | Separate Website 01 canonical record. | Current mobile journey, menu/business detail reconfirmation, restaurant acceptance and live social preview. |
+| TACO DE PARIS — Website 02 | Existing separate `website-02/` record retained; source-level fixes are already logged in professionalization audit. | Separate redesign in same repository; not a second GitHub repository. | Live narrow-Android QA, ES/EN/FR cart flow and stakeholder selection. |
+| Hussain Abbas — Portfolio | Friend-owned repository README re-fetched; root static and React/Vite sources both described. | Friend's deliverable; student projects listed by the recipient as mentored work are not the current user's authorship evidence. | Determine canonical source/build path, approval, handover and maintenance. |
+| Bi’that Boys School Website | Current README re-fetched; Boys campus remains primary, Trust context separate, email corrected, results disabled pending approval. | School/community delivery; not a Trust-wide site. | School content approval, workflow/live QA, image permissions and mobile checks. |
+
+**Scope:** This batch reconciles repository README/source claims against existing canonical records. It does not constitute browser testing, stakeholder approval, deployment verification or a project-quality ranking.
