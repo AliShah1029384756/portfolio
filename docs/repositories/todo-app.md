@@ -2,7 +2,7 @@
 
 ## Role
 
-Small frontend productivity application demonstrating practical CRUD-style UI state management and browser persistence.
+Small frontend productivity application demonstrating practical task-state management and browser persistence.
 
 ## Purpose
 
@@ -11,7 +11,7 @@ Provide a simple task-management workflow while demonstrating core frontend conc
 ## Features
 
 - Add tasks
-- Edit/delete task workflows
+- Delete individual tasks; edit/rename is not implemented
 - Mark tasks complete
 - Filter all/active/completed tasks
 - Clear completed tasks
