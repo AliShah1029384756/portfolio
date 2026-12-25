@@ -72,3 +72,7 @@ The portfolio browser preview uses fictional sample records and localStorage. It
 - Seller passwords are still stored/compared as plain text in this coursework implementation. This is not production authentication.
 - README now documents local-only configuration and warns that previously committed credentials must be rotated/revoked if they were ever valid.
 - **Pending:** confirm credential rotation/revocation where applicable, inspect Git history, compile/run against a disposable Oracle database and verify all forms. No build/runtime test is claimed.
+
+### Archive README cross-check — 25 December 2026
+
+The current archive README documents a C# WinForms/Oracle coursework app with category, product and seller administration plus sales, bills and print preview. It also explicitly identifies an HTML/CSS/JS scaffold labelled EduConnect in this folder as unrelated legacy material; do not attribute that scaffold or its features to the Retail Management System. README-level feature coverage does not establish the user's individual contribution or successful database runtime. Existing security limitations (including plaintext Seller passwords) remain.
