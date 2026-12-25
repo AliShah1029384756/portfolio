@@ -264,3 +264,6 @@ This first register combines source-backed repository inspection, existing proje
 - Rechecked the current default-branch trees for `Fyp-Autismart` and private `AutiSmart-Self-Test-` and inspected their LLM integration, server configuration, email/SMS configuration, authentication service and auth middleware files.
 - In those selected files, no high-confidence hard-coded Gemini/OpenAI token pattern, credential-bearing MongoDB URI or literal JWT-secret fallback was detected. LLM, database, email and JWT configuration is referenced through environment variables in the inspected code.
 - This is a **targeted current-file scan only**. It does not establish that every file, branch, historical commit, deployment variable or connected service is clean. The broader SEC-05/SEC-08 authorization, consent, retention, upload, logging, data-storage and Git-history review remains open.
+
+
+| PUB-13 | `portfolio/01_Profile_and_Hubs/AliShah1029384756/README.md` | Archived profile README still presented old student status, unsupported proficiency badges and unverified student/project metrics as current. | Replaced the README with an archive notice and links to the current canonical profile/CV and master professional profile. Other archived site files were not modified. | README corrected — remaining archived pages require separate review |
