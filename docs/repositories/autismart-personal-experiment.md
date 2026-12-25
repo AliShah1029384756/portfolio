@@ -159,3 +159,11 @@ The final team repository `Fyp-Autismart` was not modified. Keep this personal e
 - Added `backend/tests/chatAccessPolicy.test.js` and backend `npm test` via Node's built-in test runner (no new test dependency).
 - Five tests passed in an isolated Node.js run: approved caregiver/expert access in both directions; pending/rejected denied; non-approved expert ID denied; same-user, missing-user and unrelated roles denied. Files and service integration were read back from the branch.
 - Remaining: MongoDB query integration, REST/Socket.IO end-to-end authorization, attachment participant-only access, upload validation and broader child-data lifecycle checks. PR #3 remains draft and unmerged.
+
+
+## Protected attachment access tests — 25 December 2026
+
+- Added `backend/services/attachmentAccessPolicy.js` for safe filename validation and participant-scoped attachment lookup filters.
+- Updated `backend/routes/chatRoutes.js` to reject unsafe filenames and query only messages where the requesting user is sender or receiver, preserving compatibility with current and legacy attachment URLs.
+- Added three Node built-in tests: safe filename/path traversal, URL+participant filter structure, and requester identity scoping. All three passed in an isolated Node.js run; GitHub read-back confirmed route wiring.
+- Combined with the five chat relationship policy tests, eight focused unit tests now cover chat authorization helpers. They do not prove MongoDB query execution, HTTP response behavior, file existence/serving, Socket.IO delivery or upload content safety.
