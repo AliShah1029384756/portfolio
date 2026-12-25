@@ -55,3 +55,7 @@ The portfolio browser preview is an educational simulation using fictional data.
 ## Change log
 
 - 2026-12-23 — Initial record created from folder README, source listing and selected C++ source inspection.
+
+### Archive README cross-check — 25 December 2026
+
+The current archive README describes a C++ console coursework simulation combining account operations with Round Robin transaction scheduling, process status, memory-map display, FAT allocation tracking, I/O queue processing and System V message-queue notifications. It documents a Linux/WSL build using g++ and pthreads. This verifies the documented feature inventory only; it does not establish individual authorship, team role, successful compilation or correctness of the simulations. Confirm contribution and run the original program before making stronger claims.
