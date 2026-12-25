@@ -61,3 +61,14 @@ A useful personal AI-agent prototype demonstrating tool orchestration, LLM integ
 ## Relationships
 - Related but distinct: [Student Learning Agent](student-learning-agent.md).
 - Browser presentation: portfolio demo is a separate static preview, not the source runtime.
+## Focused source re-audit — 25 December 2026
+
+Re-read `agent/tools.py`, `agent/graph.py` and `requirements.txt`. Additional confirmed concerns:
+- The tool named `run_python_code` uses Python `exec`. Restricting `__builtins__` is not a secure sandbox: untrusted code can still consume CPU or memory (for example, with unbounded loops or very large computations). It must not be exposed to untrusted users as safe code execution.
+- The executor redirects process-global `sys.stdout` and restores it only on the success path. If execution raises, `sys.stdout` is not restored, potentially disrupting later CLI output.
+- Calculator evaluation permits unrestricted exponent sizes and does not bound AST depth, numeric magnitude or execution time; crafted expressions can consume excessive resources.
+- Web and Wikipedia tools return exception text directly to the model; this is useful for debugging but should be reviewed before exposing detailed upstream errors to end users.
+- `MemorySaver` is in-process memory only; conversation state is not durable across process restarts.
+- Requirements use open-ended minimum versions (for example `langgraph>=0.2.0`) without a lockfile, so reproducible dependency resolution is not established.
+
+Recommended priority: remove or isolate arbitrary code execution, impose strict AST/resource limits on calculator inputs, restore stdout in a `finally` block, and pin a tested dependency set. No source files were changed. Runtime, dependency compatibility and adversarial tests were not run.
