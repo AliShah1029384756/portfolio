@@ -24,6 +24,10 @@ Arcade Lab is one personal browser-game collection containing 28 standalone game
 | Accessibility-aware interaction | Native buttons, keyboard-operable controls, focus/state communication and ARIA live/grid semantics in selected games | Memory Match, Tic Tac Toe, Word Quest, Sudoku | Accessibility-aware UI implementation (selected projects) |
 | Responsive interaction design | Adapting game input and canvas/layout behavior for small screens and touch devices | Multiple games; source-level evidence only | Mobile-oriented interaction design |
 
+## Productivity software — tools, not standalone skills
+
+The owner's separately confirmed productivity applications are maintained in the Master Professional Profile and public Tools page: Microsoft Word, Excel, PowerPoint, Outlook, Access, OneNote, Visio and Teams. Microsoft Publisher is excluded because it has not been used. These application names belong in the software/tool inventory; do not duplicate them as skill labels or infer equal proficiency across the suite. Add distinct capabilities (for example, spreadsheet analysis or presentation authoring) only where the work itself supports them.
+
 ## Cross-project technologies to index
 
 The Arcade Lab collection provides additional verified evidence for:
@@ -131,3 +135,7 @@ This section focuses on the owner's own repositories and collaborative/team work
 | E-commerce catalogue organization | Structuring sample products into collections and linking collection destinations through navigation | NEXORA product/collection/menu readbacks | Product catalogue and collection setup |
 
 **Limits:** NEXORA is a fictional, unpublished trial-store learning project. No sales, payment, shipping, tax, fulfilment, customer operations or advanced Shopify development are claimed. Real-device visual QA and user-operated product/menu exercises remain pending.
+
+## Change log — 25 December 2026
+
+- Clarified the boundary between owner-confirmed Microsoft productivity applications (Tools inventory) and evidence-backed capabilities (Skills index); Publisher remains excluded.
