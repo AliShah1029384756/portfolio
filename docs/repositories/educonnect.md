@@ -92,3 +92,12 @@ Working branch: `security/batch-01-educonnect`; draft PR: https://github.com/Ali
 **Scope boundary:** EduConnect remains a learning/prototype codebase with in-memory feature data. This batch did not add MongoDB persistence, email delivery or production architecture. Those are separate decisions, not prerequisites for the targeted security fixes.
 
 **Verification:** GitHub branch comparison shows 7 commits ahead of main and 0 behind. Changed files were fetched/read back and the targeted insecure patterns were absent. No automated tests, runtime/API tests, deployment checks or CI runs were available. Merge/deployment remains pending regression verification.
+
+
+## Security unit tests — 25 December 2026
+
+- Added `npm test` using Node's built-in test runner.
+- `utils/authPolicy.js` centralizes the student-only public signup role; the auth controller now uses this helper.
+- `utils/adminBootstrap.js` validates optional first-admin environment configuration; the in-memory store uses the validated config before hashing the password.
+- `tests/securityPolicy.test.js` covers five cases: public signup cannot request admin/counselor role, optional bootstrap, normalized valid config, incomplete config rejection and minimum password length.
+- All five helper tests passed in an isolated Node.js run; branch files were read back. Full HTTP/JWT/password/login/admin route integration tests remain outstanding. PR #1 remains draft and unmerged.
