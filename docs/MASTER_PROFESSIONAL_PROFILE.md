@@ -90,7 +90,7 @@ Use the companion [Evidence-Based Skills Index](SKILLS_EVIDENCE_INDEX.md) and [T
 - PyTorch/torchvision appear in the personal AutiSmart experiment; do not imply verified model-training expertise without further evidence.
 
 ### Data, storage and integration
-- MongoDB/Mongoose, SQLite, browser localStorage and in-memory application state across different projects.
+- MongoDB/Mongoose in personal/team prototypes, browser localStorage in static apps, and in-memory application state. SQLite appears in student-built/mentored project records and is not counted as personal implementation evidence without contribution proof.
 - API integration and data exchange.
 - Power BI, data modelling and DAX learning.
 
