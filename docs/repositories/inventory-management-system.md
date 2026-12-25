@@ -92,3 +92,7 @@ The portfolio demo uses fictional data and local in-memory state. It does not ex
 - `Person::toStorageRow()` serializes the password field directly into each customer/shopkeeper record; `fromStorageRow()` reads it back, and sign-in compares the entered password directly with the stored value.
 - The checked-in records are synthetic, but this storage design would expose real user passwords if real accounts were used. Treat this as a coursework-only implementation and never populate it with real credentials.
 - A future fix needs a deliberate password-hashing approach and migration plan for existing text records, followed by compile/runtime tests. No untested authentication rewrite was made in this pass.
+
+### Archive README cross-check — 25 December 2026
+
+The current README describes a Visual Studio C++/WinForms-style coursework application with Administrator, Shopkeeper and Customer workflows, file-based persistence, product/cart/checkout operations and OOP concepts. The README explicitly says group roll numbers should be added before final submission, so group attribution is plausible but the actual members and the user's contribution are not verified. Existing source review also confirms plaintext password persistence; keep this labelled coursework-only and do not use real credentials.
