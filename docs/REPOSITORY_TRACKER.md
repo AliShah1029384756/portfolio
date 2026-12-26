@@ -1225,3 +1225,8 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 - Preserved student authorship and mentorship attribution; student project technologies are not automatically counted as the owner's personal implementation skills.
 - Office productivity tools remain complete and closed; no re-audit requested or needed.
 - No student counts, academic outcomes or impact metrics invented.
+
+
+## Mentorship scope clarification — 26 December 2026
+
+Expanded the teaching/mentorship record to include owner-confirmed problem identification and framing with students, guidance on productive AI-tool use, and teaching introductory AI orchestration and workflow automation concepts. These are recorded as mentorship/teaching capabilities, not automatic personal implementation claims for the eight student-owned projects.
