@@ -10,6 +10,8 @@ This repository is the working source of truth for project audits, repository st
 
 0C. [Profile & Skills Evidence Audit](PROFILE_SKILLS_EVIDENCE_AUDIT.md) — crosswalks public CV/GitHub/portfolio claims to project evidence, records safe wording and tracks unmapped tool labels.
 
+0D. [Documentation Finalization Dashboard](DOCUMENTATION_DASHBOARD.md) — current completion snapshot, profile-alignment status and remaining privacy/security gates.
+
 0. [Project Taxonomy & Documentation Architecture](PROJECT_TAXONOMY.md) — how university work, learning hubs, client/friend websites, games, demos, case studies and all other deliverables are categorized without duplication.
 
 1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
