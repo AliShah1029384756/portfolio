@@ -1150,5 +1150,5 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 
 - Updated `docs/GITHUB_PROFESSIONALIZATION_AUDIT.md` SEC-03, SEC-05, SEC-08 and SEC-11 to match the current evidence.
 - EduConnect focused CI: 10/10; team FYP AutiSmart: 13/13; personal AutiSmart: 12/12. All three security PRs remain draft, open and unmerged.
-- The account-wide secret review remains **open**: previous indexed-code searches were targeted, not a full all-branch/history scan. Credential rotation, history review and production security are not claimed complete.
+- Owner confirms the values previously identified in SEC-01 (ECommerce Database), SEC-02 (Retail Management System) and SEC-09 (ClinicOS) were placeholders/demo-only, not real or live passwords, API keys or database credentials; rotation/revocation is therefore not required for those values on current evidence. Git-history review for those repositories and the account-wide all-branch/history secret review remain open. Production security is not claimed complete.
 - No source code, credentials, history, deployments or PR states were changed in this documentation-only pass.
