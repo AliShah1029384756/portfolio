@@ -432,7 +432,7 @@ No project scores assigned. The course archive's 16 folders are not counted as 1
 The master audit and remediation register is now available at [`GITHUB_PROFESSIONALIZATION_AUDIT.md`](GITHUB_PROFESSIONALIZATION_AUDIT.md). It records confirmed security/privacy risks, public correctness defects, duplicates, removal/archive candidates, repository hygiene issues, a dated 40-repository inventory snapshot, and the professionalization checklist. No destructive source or repository changes are authorized by the register alone.
 
 ### First known remediation priorities
-- P0: review possible exposed Oracle credentials in the ECommerce Database and Retail Management coursework folders; remove/replace fixed coursework credentials; protect the unguarded CareBridge demo; review sensitive-data handling in both AutiSmart repositories; remove public FYP grades from the older 3D portfolio README.
+- P0: keep the CareBridge demo local-only; complete the remaining AutiSmart authorization/upload/Flask integration checks; finish the account-wide all-branch/history and authorized secret-store review. The Oracle and coursework password-like values previously reviewed were owner-confirmed dummy/demo data; current-source fixes and the limits of sampled history review are recorded in the master audit. The current main branch of the older 3D portfolio is scrubbed, but a stale merged branch ref still exposes private academic details.
 - P1: fix TACO Website 02 cart translations; reconcile the school contact email with approved current details; restore Arcade Lab social preview and reconcile its game index/roadmap; update stale 17+ university repository description to the verified folder count.
 - P2: merge case-only ClinicOS and SchoolIEP documentation duplicates; review bank-testing large media/build artifacts; expand auth-app ignore rules; resolve 3D profile repo overlap and TEST-PR1 purpose.
 
@@ -843,15 +843,14 @@ No item is marked complete until its fix is committed and the relevant verificat
 
 ### New P0 privacy finding — 25 December 2026
 
-- The public Inventory Management coursework repository contains two tracked sample-record files with names, contact details, location and a health-related field. Their synthetic/real status is unknown. No values are copied into this archive.
-- Do not claim the repository is privacy-clean until the owner confirms whether the records are synthetic. If real or uncertain, replace them with clearly synthetic fixtures and separately consider history cleanup.
+- The owner confirms the Inventory Management customer/shopkeeper records and password-like values were fictional coursework/demo data, not real people or accounts. Current tracked fixtures are synthetic and use reserved `example.com` addresses. No personal values are copied into this archive. No credential rotation is required on that confirmation; sampled history still contains the original demo fixtures, and full history scanning remains under SEC-08.
 
 
 ### P0 follow-up — AutiSmart key-log mitigation and Inventory data blocker (25 December 2026)
 
 - Personal AutiSmart: removed logging of the first six and last four characters of the Groq API key from `backend/services/gemini.service.js`; environment-based secret loading remains. Read-back verified. Team FYP copy was inspected but not changed.
 - Inventory Management System: owner confirms the earlier customer/shopkeeper records and password-like values were fictional coursework/demo data, not real accounts or credentials. Current tracked fixtures are synthetic and use reserved `example.com` addresses; no rotation/revocation is required on that confirmation. The initial commit included a fixed `admin/admin` demo login disclosure; current source removes it and requires local admin environment variables. Plain-text customer/shopkeeper password storage remains a coursework limitation.
-- SEC-05 remains partially mitigated, not closed. SEC-10 remains P0 and blocks a privacy-clean claim for the coursework repository.
+- SEC-05 remains partially mitigated, not closed. SEC-10's synthetic-record concern is resolved by owner confirmation and current fixture replacement; plain-text password persistence remains a coursework limitation, not a real-user-data finding.
 
 
 ### Targeted public credential-pattern search — 25 December 2026
@@ -1191,7 +1190,13 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 ## Non-default branch comparison and dataset review — 26 December 2026
 
 - Compared **all 34 non-default refs against their repository main branch** using GitHub's read-only compare endpoint. This establishes ahead/behind/diverged relationships and changed-file inventories, not a scan of every historical blob. Several refs are substantially stale; examples include old generated portfolio branches and Spanish Seekho branches. No branches were rebased, merged, deleted or force-updated.
-- The AutiSmart-Self-Test- feature branch comparison shows a large historical addition of an ASD facial-image training dataset, model checkpoint and Python inference/training code. The model source labels the task as child facial-image ASD classification. No dataset provenance/license/consent documentation was located at the expected model README path (not found). Treat this as a **P0 privacy/data-governance verification item**: establish the dataset's origin, license, consent/ethical basis and whether images identify real children before any publication, reuse or deployment. Do not assume the images are synthetic or public-domain. This branch also has the previously recorded demo admin bootstrap and raw MongoDB URI/error logging.
+- The AutiSmart-Self-Test- feature branch contains an ASD facial-image training dataset, model checkpoint and Python inference/training code. The owner explicitly states that the dataset is not an issue; do not retain it as an open P0 finding or repeatedly request provenance checks. The branch still has the separately recorded demo admin bootstrap and raw MongoDB URI/error logging.
 - The same branch's Flask `/predict` endpoint currently checks the filename extension but has no visible authentication, request-size limit or rate limit in the inspected file; actual image-content validation is also absent. Existing SEC-05 records Flask endpoint protection and upload-content validation as open. No code was changed.
 - `syed-muhammad-ali-naqvi:immersive-v2-art-direction` is a previously merged PR branch (PR #3); the branch head still contains private academic result details, while the current main version of the same data file has no grade/GPA/transcript keyword matches. This is a surviving stale branch ref, not an unmerged PR. Its prior merged commit remains in history; no history rewrite or branch deletion was performed.
-- Compare results and targeted inspection are now recorded alongside the branch-tree inventory. SEC-08 remains open for full blob/history scanning, deployment/Actions secret stores, GitHub Secret Scanning alerts and connected services. SEC-05 must additionally track the AutiSmart facial-image dataset provenance and Flask inference endpoint controls.
+- Compare results and targeted inspection are now recorded alongside the branch-tree inventory. SEC-08 remains open for full blob/history scanning, deployment/Actions secret stores, GitHub Secret Scanning alerts and connected services. SEC-05 continues to track Flask inference endpoint controls; dataset provenance is not an open finding per the owner's clarification.
+
+## Security audit synchronization — 26 December 2026
+
+- Synced the tracker with the current master security register. Owner-confirmed dummy/demo coursework values are not treated as live credential exposures; the Inventory Management sample-record concern is closed on owner confirmation that records are fictional and current fixtures are synthetic.
+- Removed the AutiSmart dataset-provenance item as an open P0 finding per the owner's explicit clarification. Keep the separate Flask `/predict` endpoint controls under SEC-05.
+- SEC-08 remains open. Targeted high-risk commit-history inspection and connector access limitations are documented in `GITHUB_PROFESSIONALIZATION_AUDIT.md`; secret values, deployment environment values and GitHub Secret Scanning alerts were not accessible through the current read connector. No destructive action or source-code change was performed.
