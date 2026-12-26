@@ -31,6 +31,8 @@ Canonical source: [Master Professional Profile](MASTER_PROFESSIONAL_PROFILE.md).
 | Portfolio Projects / Sites pages | Curated-project vs live-site vs archive distinctions reviewed; not treated as a complete repository inventory. | **Reviewed** |
 | LinkedIn | Canonical headline and public-safe profile facts are recorded in the Master Professional Profile. The available LinkedIn connection is lookup-only and cannot edit the user's profile. | **Owner-side publishing required** |
 
+**LinkedIn publishing draft:** [Open the copy-ready LinkedIn Profile Alignment Pack](LINKEDIN_PROFILE_ALIGNMENT_PACK.md). The external LinkedIn profile remains owner-side because the available connector is lookup-only.
+
 **Canonical public headline:**  
 `Full-Stack Software Engineer | Healthcare & EdTech | FAST-NUCES BSCS Graduate | CS Educator`
 
