@@ -12,6 +12,8 @@ This repository is the working source of truth for project audits, repository st
 
 0D. [Documentation Finalization Dashboard](DOCUMENTATION_DASHBOARD.md) — current completion snapshot, profile-alignment status and remaining privacy/security gates.
 
+0E. [LinkedIn Profile Alignment Pack](LINKEDIN_PROFILE_ALIGNMENT_PACK.md) — copy-ready, public-safe LinkedIn headline, About, experience and project wording; owner-side publication checklist.
+
 0. [Project Taxonomy & Documentation Architecture](PROJECT_TAXONOMY.md) — how university work, learning hubs, client/friend websites, games, demos, case studies and all other deliverables are categorized without duplication.
 
 1. [Central Project Knowledge Base](PROJECT_KNOWLEDGE_BASE.md) — mission, rules, coverage expectations, and how all project information fits together.
