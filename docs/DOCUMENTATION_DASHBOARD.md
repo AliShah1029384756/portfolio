@@ -49,7 +49,9 @@ The following are **not closed** and must remain visible rather than being descr
 2. **SEC-06 — stale public 3D branch:** current `main` no longer contains the private academic detail, but the surviving `immersive-v2-art-direction` branch and merged Git history still contain it. Branch deletion alone would not erase the merged history. No branch deletion or history rewrite was performed.
 3. **SEC-05 — AutiSmart security:** focused tests passed on draft security branches, but the PRs remain unmerged. Flask `/predict` endpoint protection, file-content validation, production configuration and real integration tests remain open. Do not claim production security.
 4. **SEC-12 — SchoolIEP:** current prototype remains fictional-data/local-demo only; identity issuance, roles, school tenancy, record ownership and request validation are incomplete.
-5. **External publishing:** LinkedIn cannot be edited through the currently available read-only connection. The canonical content is ready for owner-side publication.
+5. **AutiSmart attachment authorization:** the personal AutiSmart draft PR now rejects dot-segment and unsafe filenames (added on 26 Dec; latest CI 12/12 passed), but both REST and Socket.IO message creation still accept caller-supplied attachment URLs. A PR review comment requests server-side uploader binding and a cross-user regression test before merge.
+6. **Draft security PRs:** personal AutiSmart #3, team FYP #2 and EduConnect #1 remain draft/unmerged. Their focused checks passed 12/12, 13/13 and 10/10 respectively; none establishes production readiness. The FYP expert block also requires team acceptance because it intentionally blocks expert access across child routes.
+7. **External publishing:** LinkedIn cannot be edited through the currently available read-only connection. The canonical content is ready for owner-side publication.
 
 See [GitHub Professionalization & Remediation Register](GITHUB_PROFESSIONALIZATION_AUDIT.md) for ticket-level evidence and boundaries.
 
@@ -71,4 +73,4 @@ See [GitHub Professionalization & Remediation Register](GITHUB_PROFESSIONALIZATI
 - [ ] LinkedIn profile updated by the account owner using canonical wording.
 - [ ] SEC-08 completed through authorized GitHub/security/deployment access.
 - [ ] SEC-06 privacy/history disposition explicitly approved and carried out safely if required.
-- [ ] Remaining P0 security controls and integration/runtime gates verified.
+- [ ] Remaining P0 security controls and integration/runtime gates verified, including attachment uploader binding in AutiSmart.
