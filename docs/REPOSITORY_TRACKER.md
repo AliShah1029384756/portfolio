@@ -1214,3 +1214,14 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 
 - SchoolIEP: 15 default-branch commits enumerated; initial upload and selected current configuration/auth/model/docs files reviewed. Historical hard-coded JWT fallback and wildcard CORS default are removed from current main. Current prototype still has no token issuer/user model, roles, school tenancy or record ownership; it must remain fictional-data-only/local-demo until those controls are designed. See SEC-12 in the master audit.
 - 3D profile: `immersive-v2-art-direction` remains a public branch, and its merged commit still contains the private FYP grade line in `components/autismart-data.ts`; current main file is clean. Deleting the branch ref alone would not erase the merged commit from history. No branch movement/deletion or history rewrite was performed; coordinated history rewrite requires explicit owner approval.
+
+
+## Teaching & Student Mentorship Profile Update — 26 December 2026
+
+- Updated `docs/MASTER_PROFESSIONAL_PROFILE.md` with owner-confirmed Computer Science teaching for First Year (Class XI), Second Year (Class XII), and a newly introduced/revised course.
+- Recorded the owner's confirmation of complete college Computer Science book/syllabus revision, topic teaching, guided practice and classroom revision.
+- Added PECTAA/Punjab Board 2026–27 Class XI and Class XII unit headings as curriculum references, not as unsupported proficiency or exam-result claims.
+- Added eight named student GitHub project examples to the skills evidence index: SmartAttend AI, Facial Expression Recognition, VisionSpeak Student Project, CareBridge/AI Online Doctor, BODY ATLAS, WordWise, AI Smart IQ Analyzer and Student Result Calculator.
+- Preserved student authorship and mentorship attribution; student project technologies are not automatically counted as the owner's personal implementation skills.
+- Office productivity tools remain complete and closed; no re-audit requested or needed.
+- No student counts, academic outcomes or impact metrics invented.
