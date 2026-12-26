@@ -242,11 +242,19 @@ For each repository, record:
 - Never publish private grades, credentials, child data or unapproved institutional information.
 - Never call a repository “production-ready” without actual build/runtime/security evidence.
 
-## 8. Current audit coverage
+## 8. Current audit coverage — updated 26 December 2026
 
-This first register combines source-backed repository inspection, existing project records and previously reported live-site QA. It is **not yet the final 40-repository source audit**. The inventory is complete only to the connected GitHub search snapshot; per-repository metadata, full file tree, branch history, secret scan, Actions, license and runtime checks still need to be performed.
+The **40/40 repository README/documentation quality pass is complete** (see the dated final batch in `REPOSITORY_TRACKER.md`). This is not a full source/runtime audit of all 40 repositories and must not be described as one.
 
-**Next execution batch:** P0 security/privacy and public-grade cleanup, then P1 live website defects. No destructive cleanup is approved by this document alone.
+Additional read-only security evidence now recorded:
+
+- Connected-account inventory: 40 owner repositories matched to the tracker.
+- Indexed default-branch secret-pattern search: all 40 repositories reported searchable; returned matches were classified, with no live credential identified in the returned snippets. This is not a complete file/blob scan.
+- Branch inventory: 74 refs enumerated (40 default + 34 non-default); all 34 non-default branch trees were returned without truncation. Targeted source/configuration inspections and all-34 compare operations were recorded, but not every blob on every branch was scanned.
+- Targeted history reviews include selected high-risk diffs for the university coursework repository, ClinicOS, Inventory Management, SchoolIEP, EduConnect, both AutiSmart repositories and the stale 3D portfolio branch. These reviews have explicit scope limits and do not amount to a complete all-commit/all-ref scan.
+- The available read connector does not expose repository/Actions/deployment secret values or a complete Secret Scanning alert inventory.
+
+**Still open:** SEC-08 comprehensive all-ref/history and authorized secret-store/alert review; SEC-05 AutiSmart endpoint and integration/security gates; SEC-06 stale public branch/history privacy disposition; SEC-12 SchoolIEP identity, authorization, tenancy and validation design; plus project-specific runtime, deployment, accessibility and device QA. Draft PRs remain unmerged. No destructive cleanup, branch deletion, history rewrite, credential rotation or collaborative PR merge is authorized by this register alone.
 
 
 ## Phase 1 reconciliation notes — 24 December 2026
