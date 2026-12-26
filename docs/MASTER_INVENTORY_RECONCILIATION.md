@@ -143,8 +143,12 @@ No new ownership claim is created by this inventory pass. Where commit-level or 
 - Full runtime/build, live deployment, mobile-device, accessibility, performance, or visual QA.
 - Every external repository's current visibility or ownership beyond the evidence already recorded.
 - Production readiness, security clearance, or portfolio suitability for all projects.
-- Full reconciliation of every demo, case study, and profile/CV claim. These belong to the next evidence/profile phase.
+- Exhaustive reconciliation of every live demo, case study, LinkedIn field and public profile claim. The GitHub README and portfolio CV/About/Skills/Projects/Sites surfaces have since been reviewed against the Master Professional Profile; LinkedIn remains owner-side publishing work.
 
-## 9. Next phase
+## 9. Finalization phase — updated 26 December 2026
 
-With the inventory reconciled, move to **Profile & Skills Evidence Audit**. Use `MASTER_PROFESSIONAL_PROFILE.md`, `SKILLS_EVIDENCE_INDEX.md`, `TECHNOLOGY_STACK_INDEX.md`, the 46-entry project catalogue, and the source-backed project records as inputs. Map each public CV/portfolio/GitHub skill claim to specific verified project evidence and label depth conservatively. Do not restart repetitive repository README audits.
+The Profile & Skills Evidence Audit classification is complete for all **87/87 original Tools-page labels** across six owner-confirmed batches. The Master Professional Profile and Skills/Technology indexes are established. The GitHub profile README and portfolio CV/About/Skills/Projects/Sites surfaces have been read back against the canonical profile; the CV teaching and internship-employer wording and BI coursework qualifiers have been aligned. LinkedIn remains an owner-side publishing step because the available connection is lookup-only.
+
+The 40/40 repository README/documentation quality pass is also complete; do not restart it without a concrete new source change.
+
+Continue with [Documentation Finalization Dashboard](DOCUMENTATION_DASHBOARD.md) and [GitHub Professionalization & Remediation Register](GITHUB_PROFESSIONALIZATION_AUDIT.md). Remaining work is bounded profile publishing plus the explicitly open privacy/security and runtime/deployment/accessibility gates. The main portfolio website redesign is separate.
