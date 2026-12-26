@@ -1243,3 +1243,12 @@ Expanded the teaching/mentorship record to include owner-confirmed problem ident
 - Main portfolio website redesign remains a separate project and is excluded from this documentation workstream.
 
 - Refreshed `GITHUB_PROFESSIONALIZATION_AUDIT.md` current coverage and `MASTER_INVENTORY_RECONCILIATION.md` next-phase status so neither implies the 40/40 documentation pass or 87/87 skills classification is still pending. The dashboard keeps SEC-08, SEC-06, SEC-05 and SEC-12 explicitly open.
+
+
+## Security branch follow-up — 26 December 2026
+
+- Reviewed open draft security PRs: personal AutiSmart #3, team FYP AutiSmart #2 and EduConnect #1. Their latest observed focused CI results are 12/12, 13/13 and 10/10 respectively; all remain draft/unmerged and are not production-security certification.
+- Personal AutiSmart PR #3: tightened the attachment filename policy with a strict allowlist, explicit dot-segment rejection, separator rejection, and a 255-character bound; added regression cases. Updated head ad3181f444869d744e79ce2bc773a28d4e66b5a9 passed GitHub Actions job 51912027424: 12 tests passed, 0 failed.
+- Review found a further attachment ownership gap in PR #3: REST and Socket.IO message creation trust client-supplied fileUrl; the download lookup can then be satisfied by a message created by the requester that references another user's known file URL. A PR review comment requests server-side uploader binding and a cross-user regression test before merge. Do not merge until resolved.
+- Team FYP PR #2 received a review comment documenting that the temporary expert gate blocks all expert access across the caregiver/child router, including /all-children; team sign-off and real JWT/database integration tests remain necessary.
+- No security PR was merged, no branch was deleted, and no production deployment or secret/history operation was performed.
