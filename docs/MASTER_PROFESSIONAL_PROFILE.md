@@ -2,7 +2,7 @@
 
 > **Purpose:** Canonical, evidence-aware professional profile source for CV, GitHub, LinkedIn, portfolio pages, applications and project case studies.
 >
-> **Review date:** 25 December 2026  
+> **Review date:** 26 December 2026  
 > **Visibility:** Internal working document. Public-facing material must use only the public-safe facts and wording below. Private academic records, grades, credentials and personal/student data are intentionally excluded.
 
 ## 1. Professional identity
