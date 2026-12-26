@@ -1237,7 +1237,7 @@ Expanded the teaching/mentorship record to include owner-confirmed problem ident
 - Created `docs/DOCUMENTATION_DASHBOARD.md` as the central progress view and linked it from `docs/README.md`.
 - Reconciled the documentation quality-pass count: the dated final batch records **40/40 repositories reviewed**. Earlier 20/40 and 30/40 figures are intermediate snapshots and must not be presented as current.
 - Confirmed the 87-label Skills/Tools classification is complete; corrected the stale remaining-work list in `PROFILE_SKILLS_EVIDENCE_AUDIT.md`.
-- Confirmed the GitHub profile README, portfolio CV, About, Skills, Projects and Sites surfaces against `MASTER_PROFESSIONAL_PROFILE.md`. Updated the CV teaching wording to reflect confirmed Class XI/Class XII teaching, syllabus revision, topic explanation, classroom revision and guided practice; changed “Lead college-student projects” to “Mentor college-student projects”. Aligned the employer name to Atlas Honda Cars (Pakistan) Ltd. across README/CV and qualified Power BI as coursework/learning on README/About.
+- Confirmed the GitHub profile README, portfolio CV, About, Skills, Projects and Sites surfaces against `MASTER_PROFESSIONAL_PROFILE.md`. Updated the CV teaching wording to reflect confirmed Class XI/Class XII teaching, syllabus revision, topic explanation, classroom revision and guided practice; changed “Lead college-student projects” to “Mentor college-student projects”. At the time, aligned the employer name to Atlas Honda Cars (Pakistan) Ltd. across README/CV; this employer label is superseded by the owner correction recorded below. Qualified Power BI as coursework/learning on README/About.
 - LinkedIn remains an owner-side publishing action because the available LinkedIn connector supports profile lookup only, not profile editing.
 - Final privacy/security audit is deliberately **not marked complete**: SEC-08 remains limited by unavailable secret-store/alert access and incomplete all-blob/history coverage; SEC-06 retains a stale public branch with private academic detail in merged history; SEC-05 and SEC-12 retain documented security/runtime gates. See the dashboard and master security register.
 - Main portfolio website redesign remains a separate project and is excluded from this documentation workstream.
@@ -1254,3 +1254,12 @@ Expanded the teaching/mentorship record to include owner-confirmed problem ident
 - No security PR was merged, no branch was deleted, and no production deployment or secret/history operation was performed.
 
 - Created `docs/LINKEDIN_PROFILE_ALIGNMENT_PACK.md` with copy-ready headline, About summary, experience entries, education, selected projects, skill priorities and a public-privacy checklist; indexed it in `docs/README.md` and linked it from the dashboard. The external LinkedIn profile itself was not edited.
+
+
+## Atlas Honda internship employer correction — 26 December 2026
+
+- The owner clarified that the internship was **not** with Atlas Honda Cars (Pakistan) Ltd.
+- Correct employer and business context: **Atlas Honda Limited — Motorcycle (Bikes) Business**, Head Office, **MacLeod Road, Lahore**.
+- Role and dates remain **Digital Marketing Intern, 27 June–7 August 2026**.
+- Updated the canonical MASTER_PROFESSIONAL_PROFILE.md and LINKEDIN_PROFILE_ALIGNMENT_PACK.md to reflect this correction.
+- Any older README/CV or profile wording that identifies the employer as Atlas Honda Cars (Pakistan) Ltd. is stale and must be corrected before reuse. Do not infer campaign metrics or additional internship duties from this employer correction.
