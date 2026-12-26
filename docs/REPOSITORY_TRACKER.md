@@ -1262,4 +1262,4 @@ Expanded the teaching/mentorship record to include owner-confirmed problem ident
 - Correct employer and business context: **Atlas Honda Limited — Motorcycle (Bikes) Business**, Head Office, **MacLeod Road, Lahore**.
 - Role and dates remain **Digital Marketing Intern, 27 June–7 August 2026**.
 - Updated the canonical MASTER_PROFESSIONAL_PROFILE.md and LINKEDIN_PROFILE_ALIGNMENT_PACK.md to reflect this correction.
-- Any older README/CV or profile wording that identifies the employer as Atlas Honda Cars (Pakistan) Ltd. is stale and must be corrected before reuse. Do not infer campaign metrics or additional internship duties from this employer correction.
+- Updated the profile repository's README.md, cv.html, about.html and index.html to use the corrected employer, motorcycle-business context and MacLeod Road Head Office location. Do not infer campaign metrics or additional internship duties from this employer correction.
