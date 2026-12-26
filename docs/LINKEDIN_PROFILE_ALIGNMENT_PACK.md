@@ -30,11 +30,13 @@ I value practical problem-solving, responsible use of AI tools, clear technical 
 - Carry school, college and hostel responsibilities, including hostel supervision.
 
 ### Digital Marketing Intern
-**Atlas Honda Cars (Pakistan) Ltd.**  
-**Head Office, Lahore | 27 June – 7 August 2026**
+**Atlas Honda Limited — Motorcycle (Bikes) Business**  
+**Head Office, MacLeod Road, Lahore | 27 June – 7 August 2026**
 
-- Completed an internship with the digital marketing team.
-- Gained exposure to digital channels, reporting and business context, including motorcycle/bikes-related activity.
+- Completed an internship with the digital marketing team in the motorcycle business.
+- Gained exposure to digital channels, reporting and business context.
+
+Do not identify this internship as an Atlas Honda Cars (Pakistan) Ltd. role.
 
 ## Education
 
