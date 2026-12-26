@@ -36,7 +36,7 @@ The original 57/87 figure is historical text-match triage only; it is superseded
 | Interactive 3D frontend | ALI — Beyond the Screen: Next.js, React, TypeScript, Three.js, React Three Fiber and Drei | Interactive 3D web development; real-device/WebGL QA remains pending |
 | Analytics / BI learning | Owner-confirmed PL-300 coursework, Power BI, Power Query, DAX and Microsoft Fabric learning | Power BI coursework / BI learning; no PL-300 certification claim |
 | Shopify | NEXORA Admin readbacks: 15 sample products, two collections and five menu destinations; Horizon theme changes | Basic practical Shopify store setup and theme customization; fictional, unpublished trial store, not commercial operations |
-| Teaching / mentorship | Owner-confirmed CS teaching and hostel responsibilities; student project guidance | CS education, practical lab guidance and mentorship; keep student authorship separate |
+| Teaching / mentorship | Owner-confirmed Class XI and Class XII Computer Science teaching, full-book/syllabus revision, new/revised course delivery and guidance of eight named student GitHub projects | CS education, syllabus planning/revision, topic explanation, guided practice and student project mentorship; keep student authorship separate |
 
 ## 2. Ownership and evidence boundaries
 
@@ -334,3 +334,16 @@ The Microsoft Office suite label is expanded into eight individually owner-confi
 | Microsoft Teams | Owner-confirmed use |
 
 **Microsoft Publisher is explicitly excluded** because the owner has not used it. The five applications added after the original Batch 6 table (Outlook, Access, OneNote, Visio and Teams) are owner-confirmed through this clarification. Keep the Tools page focused on software/platforms, while capabilities such as document writing, spreadsheet analysis and presentation design belong on the Skills page.
+
+
+## 7. Teaching and student mentorship evidence update — 26 December 2026
+
+The owner confirms Computer Science teaching for both First Year (Class XI) and Second Year (Class XII) college students, including a new/revised course. The owner also confirms revising and teaching the complete college Computer Science book/syllabus and guiding students through its topics and practice.
+
+The curriculum topic reference is the PECTAA/Punjab Board Computer Science & Entrepreneurship 2026–27 syllabus:
+- **Class XI:** Software Development, Python Programming, Algorithms and Problem Solving, Computational Structures, Data Analytics, Emerging Technologies, Legal/Ethical Computing, Online Research/Digital Literacy, and Entrepreneurship in the Digital Age.
+- **Class XII:** Computer Networks, Computational Thinking and Algorithms, OOP using Python, GUI Development, Code Testing and Debugging, Data and Analytics, Hypothesis Testing, Applications of Computer Science, and Cybersecurity/Safe Digital Collaboration.
+
+Eight named student GitHub project examples are included in the Student Projects & Mentorship collection: SmartAttend AI, Facial Expression Recognition, VisionSpeak Student Project, CareBridge/AI Online Doctor, BODY ATLAS, WordWise, AI Smart IQ Analyzer, and Student Result Calculator. These are student-owned/mentored works, not personal implementation claims. Existing project records and source ownership boundaries remain authoritative.
+
+Teaching capabilities may be listed as Computer Science instruction (Class XI–XII), syllabus coverage and revision, topic explanation, guided practice, student support, and student project mentorship. No student counts or outcome metrics are inferred. The curriculum unit list is a reference for breadth; PECTAA's 2026–27 Smart Syllabus/ALP examination exclusions must be respected when describing exam-specific coverage. Official reference: https://pectaa.edu.pk/curriculum-compliance/.
