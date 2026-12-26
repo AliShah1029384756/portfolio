@@ -55,6 +55,17 @@ The following are **not closed** and must remain visible rather than being descr
 
 See [GitHub Professionalization & Remediation Register](GITHUB_PROFESSIONALIZATION_AUDIT.md) for ticket-level evidence and boundaries.
 
+
+## Security remediation branches — live review links
+
+| Project | Draft PR | Latest verified focused CI |
+|---|---|---|
+| Personal AutiSmart | [PR #3](https://github.com/AliShah1029384756/AutiSmart-Self-Test-/pull/3) | [Run 51912027424 — 12/12 passed](https://github.com/AliShah1029384756/AutiSmart-Self-Test-/actions/runs/51912027424) |
+| Team FYP AutiSmart | [PR #2](https://github.com/AliShah1029384756/Fyp-Autismart/pull/2) | [Run 51772784205 — 13/13 passed](https://github.com/AliShah1029384756/Fyp-Autismart/actions/runs/51772784205) |
+| EduConnect | [PR #1](https://github.com/AliShah1029384756/EduConnect/pull/1) | [Run 51772409686 — 10/10 passed](https://github.com/AliShah1029384756/EduConnect/actions/runs/51772409686) |
+
+All three PRs are still open drafts. Passing focused policy/unit tests does not equal production integration or security certification. Personal AutiSmart PR #3 has an outstanding server-side attachment-uploader binding finding recorded in its review; do not merge until addressed. Team FYP PR #2 needs team acceptance of the temporary expert access restriction.
+
 ## Operating rules
 
 - Do not repeat the completed 40/40 README quality pass or the 28/28 Arcade Lab source audits without a concrete new source change.
