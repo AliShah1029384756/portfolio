@@ -1,6 +1,6 @@
 # Project Catalogue
 
- > Canonical index for all meaningful project and delivery work, not only repositories. Categorization and relationship rules: [PROJECT_TAXONOMY.md](PROJECT_TAXONOMY.md). This remains a reconciliation worklist, not a final quality ranking. The 46 names below were read from the original portfolio registry; duplicates, collections, and related projects still need source-level reconciliation.
+ > Canonical index for all meaningful project and delivery work, not only repositories. Categorization and relationship rules: [PROJECT_TAXONOMY.md](PROJECT_TAXONOMY.md). The inventory/identity reconciliation is complete: all 46 original entries now have a canonical record or an explicit relationship/attribution disposition. This remains an evidence-completeness and ranking worklist; record-file coverage does not certify every implementation, live link, contribution or runtime behavior.
 
 **Last inventory source:** original portfolio repository, projects-data.js.  
 **Current rule:** no project receives a quality rank until its ownership, implementation, current links, and evidence have been inspected. Repository cleanup and professionalization actions are tracked separately in [GITHUB_PROFESSIONALIZATION_AUDIT.md](GITHUB_PROFESSIONALIZATION_AUDIT.md).
@@ -75,7 +75,7 @@ Add these as separate records only after confirming their canonical repository, 
 
 ## Completion checklist
 
-- [ ] Reconcile all 46 entries against GitHub repositories and live demos.
+- [x] Reconcile all 46 original entries to canonical records or explicit relationship/attribution dispositions. Deeper source, live-demo and individual-contribution verification remains tracked per record.
 - [x] Resolve AutiSmart identity boundary: final team FYP and personal experimental repository have separate canonical records. Individual contribution and runtime evidence still require deeper validation.
 - [x] Consolidate ClinicOS duplicate records: ClinicOS.md is canonical; clinicOS.md is retained as a legacy pointer.
 - [x] Consolidate SchoolIEP duplicate records: schooliep.md is canonical; schoolIEP.md is retained as a legacy pointer.
@@ -84,7 +84,7 @@ Add these as separate records only after confirming their canonical repository, 
 - [x] Create initial records for all 46 original registry entries, including relationship/attribution records where an entry is a collection item or third-party source; continue improving evidence and completeness.
 - [ ] Verify links, features, technology, status, and attribution.
 - [ ] Apply evidence-based ranking after documentation.
-- [ ] Update REPOSITORY_TRACKER.md and archive README after reconciliation.
+- [x] Update REPOSITORY_TRACKER.md and archive README after inventory reconciliation; maintain them alongside future meaningful changes.
 
 
 ## Additional known work beyond the original 46-entry registry
