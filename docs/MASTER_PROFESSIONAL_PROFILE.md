@@ -41,8 +41,13 @@ Use this as a positioning draft, not as a claim that every project is production
 ### Al-Bi’that Boys School & College
 - **Role:** Educator / Computer Science educator and Hostel Warden.
 - **Period:** August 2022–Present (owner-confirmed).
-- **Scope wording:** School, college and hostel responsibilities; teaching, student support and hostel supervision.
-- **Evidence boundary:** Exact subjects, class levels, student counts, measurable outcomes and formal employment title should be added only when separately confirmed.
+- **Teaching scope (owner-confirmed):** Computer Science teaching for First Year (Class XI) and Second Year (Class XII) college students, plus a newly introduced/revised Computer Science course. The user reports revising and teaching the complete college Computer Science book/syllabus, including topic explanation, classroom revision and guided student practice.
+- **Class XI — PECTAA/Punjab Board Computer Science & Entrepreneurship (2026–27):** Introduction to Software Development; Python Programming; Algorithms and Problem Solving; Computational Structures; Data Analytics; Emerging Technologies; Legal and Ethical Aspects of Computing Systems; Online Research and Digital Literacy; Entrepreneurship in the Digital Age.
+- **Class XII — PECTAA/Punjab Board Computer Science & Entrepreneurship (2026–27):** Computer Networks; Computational Thinking and Algorithms; Object-Oriented Programming using Python; Development of Graphical User Interfaces; Code Testing and Debugging; Data and Analytics; Hypothesis Testing; Applications of Computer Science; Cybersecurity and Safe Digital Collaboration.
+- **Teaching activities:** Syllabus planning/revision, topic explanation, guided exercises/practice, classroom revision and student support. Do not infer exam results, student counts or measurable outcomes.
+- **Student project mentorship:** Guided students whose GitHub-hosted projects are documented separately in the Student Projects & Mentorship portfolio section. Eight named GitHub project examples are recorded in the companion skills audit; preserve student ownership and do not present these as the user's own authored products.
+- **Other responsibilities:** School, college and hostel responsibilities, including hostel supervision.
+- **Evidence boundary:** Exact student counts, measurable outcomes and formal employment title remain unconfirmed. The 2026–27 unit list is a curriculum reference, not a claim that every optional/deleted examination topic was assessed.
 
 ### Atlas Honda Cars (Pakistan) Ltd.
 - **Role:** Digital Marketing Intern.
