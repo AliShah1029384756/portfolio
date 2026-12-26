@@ -1208,3 +1208,9 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 - Historical Oracle connection literals and the fixed P2P development encryption key were dummy/development values; owner confirms previously identified credential-like values were not real. Current Oracle config uses placeholders/local environment setup; the Inventory fixtures are synthetic and the admin login is environment-configured.
 - P2P's passphrase-derived AES-GCM helper exists in current source, but its own code comment says the chat UI does not call it. Do not claim active end-to-end encryption.
 - No releases were returned. Tags and workflow endpoints were inaccessible through the current read connector. This was targeted diff review, not a complete 134-commit blob scan. SEC-08 remains open; no code, branches or history were changed.
+
+
+## SchoolIEP and stale 3D branch security follow-up — 26 December 2026
+
+- SchoolIEP: 15 default-branch commits enumerated; initial upload and selected current configuration/auth/model/docs files reviewed. Historical hard-coded JWT fallback and wildcard CORS default are removed from current main. Current prototype still has no token issuer/user model, roles, school tenancy or record ownership; it must remain fictional-data-only/local-demo until those controls are designed. See SEC-12 in the master audit.
+- 3D profile: `immersive-v2-art-direction` remains a public branch, and its merged commit still contains the private FYP grade line in `components/autismart-data.ts`; current main file is clean. Deleting the branch ref alone would not erase the merged commit from history. No branch movement/deletion or history rewrite was performed; coordinated history rewrite requires explicit owner approval.
