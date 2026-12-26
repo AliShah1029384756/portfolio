@@ -347,3 +347,10 @@ The curriculum topic reference is the PECTAA/Punjab Board Computer Science & Ent
 Eight named student GitHub project examples are included in the Student Projects & Mentorship collection: SmartAttend AI, Facial Expression Recognition, VisionSpeak Student Project, CareBridge/AI Online Doctor, BODY ATLAS, WordWise, AI Smart IQ Analyzer, and Student Result Calculator. These are student-owned/mentored works, not personal implementation claims. Existing project records and source ownership boundaries remain authoritative.
 
 Teaching capabilities may be listed as Computer Science instruction (Class XI–XII), syllabus coverage and revision, topic explanation, guided practice, student support, and student project mentorship. No student counts or outcome metrics are inferred. The curriculum unit list is a reference for breadth; PECTAA's 2026–27 Smart Syllabus/ALP examination exclusions must be respected when describing exam-specific coverage. Official reference: https://pectaa.edu.pk/curriculum-compliance/.
+
+
+## Student project mentorship scope clarification — 26 December 2026
+
+The owner further confirms that their guidance for student GitHub projects went beyond reviewing project topics. They helped students identify/frame problems, explained productive use of AI tools, introduced AI orchestration and workflow automation concepts, and discussed how such approaches could be applied to project work.
+
+This supports the following public capability wording: **problem identification and project framing; AI-assisted learning/development guidance; introductory AI orchestration concepts; workflow automation concepts; and technical project mentorship.** Treat these as teaching and conceptual-guidance evidence. Do not infer personal authorship of student code, deployment of automation, or AI-agent implementation in every mentored repository.
