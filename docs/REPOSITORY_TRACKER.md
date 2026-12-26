@@ -850,7 +850,7 @@ No item is marked complete until its fix is committed and the relevant verificat
 ### P0 follow-up — AutiSmart key-log mitigation and Inventory data blocker (25 December 2026)
 
 - Personal AutiSmart: removed logging of the first six and last four characters of the Groq API key from `backend/services/gemini.service.js`; environment-based secret loading remains. Read-back verified. Team FYP copy was inspected but not changed.
-- Inventory Management System: read-only review found person-like contact/location/health fields and password-like values in two tracked data files. Synthetic-vs-real status is unknown; files remain untouched pending owner confirmation. Treat any active/reused password-like values as compromised and rotate them.
+- Inventory Management System: owner confirms the earlier customer/shopkeeper records and password-like values were fictional coursework/demo data, not real accounts or credentials. Current tracked fixtures are synthetic and use reserved `example.com` addresses; no rotation/revocation is required on that confirmation. The initial commit included a fixed `admin/admin` demo login disclosure; current source removes it and requires local admin environment variables. Plain-text customer/shopkeeper password storage remains a coursework limitation.
 - SEC-05 remains partially mitigated, not closed. SEC-10 remains P0 and blocks a privacy-clean claim for the coursework repository.
 
 
@@ -1159,3 +1159,9 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 - `university-course-projects`: reviewed a sample of the 30 most recent commits for ECommerce Database and Retail Management System. Historical local Oracle connection literals were visible in deletion diffs; owner confirms they were dummy/coursework-only and never connected to a live service. No rotation/revocation is required. Full all-commit/all-branch review remains open.
 - `ClinicOS`: reviewed all 20 commits returned by repository commit search. Historical demo login details and example/local database configuration were found in initial docs/frontend; no real/live credential was identified, consistent with owner confirmation. Current report remains sanitized. No history rewrite or credential rotation was performed.
 - This does not close SEC-08's account-wide secret scan, Inventory Management historical review, or runtime/database QA. Never claim the account is fully secret-clean based on this targeted review.
+
+
+## Inventory Management System history review — 26 December 2026
+
+- Reviewed all four commits returned by an Inventory-focused commit search. The initial import contained the fixed `admin/admin` demo login disclosure and fictional customer/shopkeeper fixture rows with password-like strings; later commits documented synthetic sample data and removed the fixed default admin login from the current source.
+- Owner confirms these values were dummy/demo-based, not real credentials or live accounts. No rotation/revocation is required. The review is limited to the four commits returned by the focused search, not a complete all-commit/all-branch scan. SEC-08 remains open; no history rewrite was performed. Plain-text password storage and compile/runtime QA remain separate limitations.
