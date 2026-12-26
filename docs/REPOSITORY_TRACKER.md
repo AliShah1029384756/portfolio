@@ -1252,3 +1252,5 @@ Expanded the teaching/mentorship record to include owner-confirmed problem ident
 - Review found a further attachment ownership gap in PR #3: REST and Socket.IO message creation trust client-supplied fileUrl; the download lookup can then be satisfied by a message created by the requester that references another user's known file URL. A PR review comment requests server-side uploader binding and a cross-user regression test before merge. Do not merge until resolved.
 - Team FYP PR #2 received a review comment documenting that the temporary expert gate blocks all expert access across the caregiver/child router, including /all-children; team sign-off and real JWT/database integration tests remain necessary.
 - No security PR was merged, no branch was deleted, and no production deployment or secret/history operation was performed.
+
+- Created `docs/LINKEDIN_PROFILE_ALIGNMENT_PACK.md` with copy-ready headline, About summary, experience entries, education, selected projects, skill priorities and a public-privacy checklist; indexed it in `docs/README.md` and linked it from the dashboard. The external LinkedIn profile itself was not edited.
