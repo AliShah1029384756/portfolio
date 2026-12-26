@@ -753,7 +753,7 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Inventory Management coursework: removed the fixed `admin/admin` source check and README disclosure; administrator credentials now require local `IMS_ADMIN_USERNAME` and `IMS_ADMIN_PASSWORD` environment variables.
 - Bubble Blast attribution and full MIT license file were verified in the current Arcade Lab tree.
 - Arcade Lab PUB-04/PUB-05 are resolved by the verified 28-game README and rewritten roadmap. PUB-06 now distinguishes owner-confirmed basic operation from extended device/accessibility/performance QA.
-- **Not claimed complete:** no C#/C++ compile or runtime tests were run; any previously valid Oracle credentials still need rotation/revocation, Git-history review remains pending, Seller passwords remain plain text, and the Inventory Management environment-based login is not production authentication.
+- **Not claimed complete:** no C#/C++ compile or runtime tests were run; owner confirms the ECommerce/Retail historical Oracle values were dummy-only, so rotation/revocation is not required. A 30-commit history sample was reviewed, but the full all-commit/all-branch scan remains open. Seller passwords remain plain text, and the Inventory Management environment-based login is not production authentication.
 
 
 ### Phase 4 — P1 public correctness batch (24 December 2026)
@@ -815,7 +815,7 @@ No item is marked complete until its fix is committed and the relevant verificat
 - Targeted account-wide code search found a MongoDB cloud URI and demo account email/password in the public `ClinicOS/CLINICOS_COMPLETION_REPORT.md`.
 - Removed the cloud URI and demo identifiers/password from the current report; replaced the database example with a local-only URI and clarified that no demo login is configured.
 - Confirmed current backend configuration reads `MONGODB_URI` from process environment and the checked-in `.env.example` uses local MongoDB.
-- **Pending:** rotate/revoke the old database credential if it was ever valid, inspect Git history, and complete the wider account-wide secret scan. No history rewrite or database rotation was performed.
+- **Resolved on owner confirmation:** the URI and demo account details were dummy/example-only, not live credentials; no rotation/revocation is required. All 20 returned ClinicOS commits were reviewed and showed only sample/demo configuration. Historical demo text remains in old commits; no history rewrite was performed. The wider account-wide secret scan remains open.
 
 
 ## Phase 3 — Master professional profile consolidation (25 December 2026)
@@ -1152,3 +1152,10 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 - EduConnect focused CI: 10/10; team FYP AutiSmart: 13/13; personal AutiSmart: 12/12. All three security PRs remain draft, open and unmerged.
 - Owner confirms the values previously identified in SEC-01 (ECommerce Database), SEC-02 (Retail Management System) and SEC-09 (ClinicOS) were placeholders/demo-only, not real or live passwords, API keys or database credentials; rotation/revocation is therefore not required for those values on current evidence. Git-history review for those repositories and the account-wide all-branch/history secret review remain open. Production security is not claimed complete.
 - No source code, credentials, history, deployments or PR states were changed in this documentation-only pass.
+
+
+## Read-only Git-history review — 26 December 2026
+
+- `university-course-projects`: reviewed a sample of the 30 most recent commits for ECommerce Database and Retail Management System. Historical local Oracle connection literals were visible in deletion diffs; owner confirms they were dummy/coursework-only and never connected to a live service. No rotation/revocation is required. Full all-commit/all-branch review remains open.
+- `ClinicOS`: reviewed all 20 commits returned by repository commit search. Historical demo login details and example/local database configuration were found in initial docs/frontend; no real/live credential was identified, consistent with owner confirmation. Current report remains sanitized. No history rewrite or credential rotation was performed.
+- This does not close SEC-08's account-wide secret scan, Inventory Management historical review, or runtime/database QA. Never claim the account is fully secret-clean based on this targeted review.
