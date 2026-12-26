@@ -100,11 +100,14 @@ No visual redesign of the Skills page was required in this evidence pass.
 
 ## 6. Remaining work
 
-1. Map the 87 labels without direct central-index matches to named records, owner-confirmed learning, student mentorship, or removal.
-2. Reconcile every CV project stack and project description against its canonical record, especially team contribution and prototype limitations.
-3. Add missing confirmed project-to-technology associations to `TECHNOLOGY_STACK_INDEX.md`; do not add technologies based only on a dependency declaration.
-4. Add only defensible capability statements to `SKILLS_EVIDENCE_INDEX.md`; do not assign proficiency levels without an explicit rubric.
-5. Recheck LinkedIn separately when that public surface is in scope; no LinkedIn content was changed in this pass.
+The original **87-label classification is complete** across six owner-confirmed batches. Do not reopen that queue or ask the owner to repeat confirmations. Classification is not equivalent to advanced proficiency or project-specific attribution.
+
+1. Keep CV project stacks and descriptions synchronized with canonical project records; preserve team/student attribution and prototype limitations.
+2. Add new project-to-technology associations only when source or owner evidence supports them; dependency declarations alone are insufficient.
+3. Add only defensible capability statements to `SKILLS_EVIDENCE_INDEX.md`; do not assign proficiency levels without an explicit rubric.
+4. The GitHub profile README and portfolio CV have been read back against the Master Professional Profile. The CV teaching section is aligned to confirmed Class XI/Class XII teaching, syllabus revision and guided practice.
+5. LinkedIn remains an owner-side publishing step: the available LinkedIn connection is lookup-only and cannot edit profile content. Use the canonical headline and public-safe facts from `MASTER_PROFESSIONAL_PROFILE.md`.
+6. Continue the separate privacy/security gates in `GITHUB_PROFESSIONALIZATION_AUDIT.md`; do not treat this profile audit as a full security or runtime certification.
 
 ## 7. Verification log
 
