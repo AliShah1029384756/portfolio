@@ -50,11 +50,13 @@ Use this as a positioning draft, not as a claim that every project is production
 - **Other responsibilities:** School, college and hostel responsibilities, including hostel supervision.
 - **Evidence boundary:** Exact student counts, measurable outcomes and formal employment title remain unconfirmed. The 2026–27 unit list is a curriculum reference, not a claim that every optional/deleted examination topic was assessed.
 
-### Atlas Honda Cars (Pakistan) Ltd.
+### Atlas Honda Limited — Motorcycle Business
+- **Employer:** Atlas Honda Limited.
+- **Business division:** Motorcycles (bikes); this was not an Atlas Honda Cars (Pakistan) Ltd. internship.
 - **Role:** Digital Marketing Intern.
-- **Location:** Head Office, Lahore, Pakistan.
+- **Location:** Head Office, MacLeod Road, Lahore, Pakistan.
 - **Period:** 27 June–7 August 2026.
-- **Scope:** Internship with the digital marketing team; work context included motorcycle/bikes-related activity.
+- **Scope:** Internship with the digital marketing team in the motorcycle business context.
 - **Evidence boundary:** Do not invent campaign metrics, reach, conversion impact, named campaigns or responsibilities not documented by the owner or internship evidence.
 
 ## 4. Professional development
