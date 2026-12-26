@@ -1200,3 +1200,11 @@ Each repository now has GitHub Actions CI running its backend `npm test` suite o
 - Synced the tracker with the current master security register. Owner-confirmed dummy/demo coursework values are not treated as live credential exposures; the Inventory Management sample-record concern is closed on owner confirmation that records are fictional and current fixtures are synthetic.
 - Removed the AutiSmart dataset-provenance item as an open P0 finding per the owner's explicit clarification. Keep the separate Flask `/predict` endpoint controls under SEC-05.
 - SEC-08 remains open. Targeted high-risk commit-history inspection and connector access limitations are documented in `GITHUB_PROFESSIONALIZATION_AUDIT.md`; secret values, deployment environment values and GitHub Secret Scanning alerts were not accessible through the current read connector. No destructive action or source-code change was performed.
+
+
+## University coursework history review — 26 December 2026
+
+- Enumerated all 134 commits returned across both pages of the `university-course-projects` default-branch commit list and inspected selected initial-import and remediation diffs for Oracle configuration, Inventory Management sample data/admin login, and P2P encryption.
+- Historical Oracle connection literals and the fixed P2P development encryption key were dummy/development values; owner confirms previously identified credential-like values were not real. Current Oracle config uses placeholders/local environment setup; the Inventory fixtures are synthetic and the admin login is environment-configured.
+- P2P's passphrase-derived AES-GCM helper exists in current source, but its own code comment says the chat UI does not call it. Do not claim active end-to-end encryption.
+- No releases were returned. Tags and workflow endpoints were inaccessible through the current read connector. This was targeted diff review, not a complete 134-commit blob scan. SEC-08 remains open; no code, branches or history were changed.
