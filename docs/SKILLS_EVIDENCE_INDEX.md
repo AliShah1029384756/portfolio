@@ -194,3 +194,15 @@ The user's role is teaching, guidance and mentorship. Keep each student's author
 - Explaining programming, software and computing concepts to learners.
 
 No student counts, pass rates, grades, learning gains or other impact metrics are claimed.
+
+
+## Expanded student project mentorship capabilities — owner-confirmed (26 December 2026)
+
+In addition to teaching Class XI/XII Computer Science and guiding eight student GitHub projects, the owner confirms providing project-direction mentorship that included:
+- **Problem identification and framing:** helping students recognize problems, define what needs solving and connect a project idea to a practical use case.
+- **AI literacy and assisted development:** explaining how students can use AI tools as learning, ideation, coding and problem-solving support, with the student retaining understanding and responsibility for their work.
+- **AI orchestration concepts:** introducing the idea of coordinating AI models/tools and multi-step tasks into a purposeful workflow.
+- **Workflow automation concepts:** explaining how repetitive or multi-step processes can be structured and automated.
+- **Project application guidance:** discussing where these concepts may fit into student projects and helping students reason about possible implementation approaches.
+
+**Attribution boundary:** These are owner-confirmed teaching/mentorship activities and conceptual guidance. They do not establish that every student project contains AI orchestration or automation, nor that the owner personally implemented each student's AI features. Keep these skills under teaching, technical mentorship, AI literacy and workflow-concept guidance unless separate implementation evidence exists.
