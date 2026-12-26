@@ -139,3 +139,58 @@ This section focuses on the owner's own repositories and collaborative/team work
 ## Change log — 25 December 2026
 
 - Clarified the boundary between owner-confirmed Microsoft productivity applications (Tools inventory) and evidence-backed capabilities (Skills index); Publisher remains excluded.
+
+
+## Computer Science teaching and student project mentorship — owner-confirmed (26 December 2026)
+
+The owner confirms teaching Computer Science to both First Year (Class XI) and Second Year (Class XII) college students, including a newly introduced/revised course. The owner reports revising and teaching the complete college Computer Science book/syllabus, explaining topics, revising content with students and guiding practice.
+
+### Curriculum topic coverage reference — PECTAA/Punjab Board 2026–27
+
+**Class XI — Computer Science & Entrepreneurship**
+- Introduction to Software Development
+- Python Programming
+- Algorithms and Problem Solving
+- Computational Structures
+- Data Analytics
+- Emerging Technologies
+- Legal and Ethical Aspects of Computing Systems
+- Online Research and Digital Literacy
+- Entrepreneurship in the Digital Age
+
+**Class XII — Computer Science & Entrepreneurship**
+- Computer Networks
+- Computational Thinking and Algorithms
+- Object-Oriented Programming using Python
+- Development of Graphical User Interfaces
+- Code Testing and Debugging
+- Data and Analytics
+- Hypothesis Testing
+- Applications of Computer Science
+- Cybersecurity and Safe Digital Collaboration
+
+The unit lists are curriculum references for documenting teaching breadth. The 2026–27 PECTAA Smart Syllabus/ALP notices specify selected examination exclusions; do not imply excluded topics were assessed in board preparation. Official curriculum reference: [PECTAA Curriculum & Compliance](https://pectaa.edu.pk/curriculum-compliance/); Class XI notification reference: [PECTAA Grade 11 Smart Syllabus notification](https://cti.ac.pk/files/pectaa-smart-syllabus-grade-11-2026-2027.pdf).
+
+### Student GitHub projects — mentorship, not personal authorship
+
+Eight named student GitHub project examples are recorded in the portfolio's Student Projects & Mentorship collection:
+1. SmartAttend AI
+2. Facial Expression Recognition
+3. VisionSpeak — Student Project
+4. CareBridge / AI Online Doctor
+5. BODY ATLAS
+6. WordWise
+7. AI Smart IQ Analyzer
+8. Student Result Calculator
+
+The user's role is teaching, guidance and mentorship. Keep each student's authorship, repository ownership and actual contribution distinct. Do not count these as the user's personal software products or use their stacks as personal implementation evidence without separate contribution proof.
+
+### Evidence-backed teaching capabilities
+
+- Computer Science instruction for Class XI and Class XII.
+- Syllabus coverage, topic explanation and structured revision.
+- Guided student practice and academic support.
+- Student project supervision, technical guidance and GitHub project mentorship.
+- Explaining programming, software and computing concepts to learners.
+
+No student counts, pass rates, grades, learning gains or other impact metrics are claimed.
